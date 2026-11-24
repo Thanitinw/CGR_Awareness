@@ -57,7 +57,7 @@ summary .m small{display:block;font-size:12px}
 .yr-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:14px 18px;background:var(--accent);color:var(--on-accent)}
 .yr-h b{font-family:var(--font-display);font-size:20px;font-weight:600}
 .yr-h span{font-family:var(--font-data);font-size:12px;opacity:.8}
-.tl-head,.tl-row{display:grid;grid-template-columns:120px repeat(2,minmax(0,1fr));gap:0}
+.tl-head,.tl-row{display:grid;grid-template-columns:110px repeat(5,minmax(0,1fr));gap:0}
 .tl-head div{padding:8px 14px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);background:var(--sunk);font-family:var(--font-data)}
 .tl-head div b{font-family:var(--font-body);color:var(--fg);font-weight:600;font-size:13px;margin-right:6px}
 .tl-row{border-bottom:1px solid var(--line)}
@@ -395,6 +395,7 @@ li,dd,td,th,small,h4,.cown,.gmeta{text-wrap:pretty}
 .sb-filter .muted{font-size:13px;color:var(--muted);margin-right:2px}
 .sb-row .lbl.c{color:var(--fg)}
 .sb-row[data-k="scene"] .sb-t{margin:0}
+.sb.drama table.sbt th.no,.sb.drama table.sbt td.no{width:150px!important;min-width:0!important}.sb.drama table.sbt [data-k="audio"]{width:auto!important}.sb.drama .au-v{display:none}
 .sb.hide-scene [data-k="scene"],.sb.hide-audio [data-k="audio"],.sb.hide-visual [data-k="visual"],.sb.hide-screen [data-k="screen"]{display:none}
 .sb-body .sb-row{margin-top:0;margin-bottom:8px}.sb-body .sb-row:last-child{margin-bottom:0}
 .tl-date .clip.sp{flex:none;margin-top:6px;font-size:12px;padding:6px 8px;background:var(--sunk)}
@@ -561,6 +562,31 @@ li,dd,td,th,small,h4,.cown,.gmeta{text-wrap:pretty}
 #dlg-seq .lead{color:var(--muted);font-size:13px;margin:0 0 16px}
 #dlg-seq .seqlist>li.span{column-span:all}
 .seqtbl-wrap{overflow-x:auto;margin-top:8px}
+.done-tag{display:inline-block;margin-left:6px;padding:0 7px;border-radius:999px;background:var(--ok,#1e7d4f);color:#fff;font-family:var(--font-body);font-size:11px;font-weight:600;line-height:18px;letter-spacing:.02em}
+.clip.is-done{opacity:.85}
+.cal-hint{font-size:13px;color:var(--muted);margin:6px 0 10px}.cal-hint b{color:var(--fg);font-weight:600}
+#cal.dnd .clip{cursor:grab}#cal .clip.src{opacity:.35}#cal .clip.tgt{outline:3px solid var(--accent);outline-offset:2px}
+.dnd-ghost{position:fixed;z-index:9999;pointer-events:none;max-width:240px;padding:8px 10px;border-radius:6px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;transform:translate(-50%,-120%)}
+
+.ovc.nx{cursor:default;border:1px dashed var(--line);border-left:4px dashed var(--muted);background:transparent;--c:var(--muted)}
+.clip.nx{cursor:default;border:1px dashed var(--line);border-left:4px dashed var(--muted);--c:var(--muted);color:var(--muted)}
+.ord-bar{display:flex;align-items:center;gap:10px;margin:10px 0}.ord-bar .sp{flex:1}.ord-sys{font-size:13px;color:var(--muted)}
+.ord{list-style:none;margin:0;padding:0;max-height:70vh;overflow-y:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface);overscroll-behavior:contain}
+.ord li{display:grid;grid-template-columns:36px 64px 70px minmax(0,1fr) auto;align-items:center;gap:8px;padding:6px 8px;border-bottom:1px solid var(--line);font-size:13px;background:var(--surface)}
+.ord li:last-child{border-bottom:0}
+.ord .hd{all:unset;cursor:grab;touch-action:none;width:32px;height:32px;display:grid;place-items:center;border-radius:6px;color:var(--muted);font-size:18px}
+.ord .hd:focus-visible{outline:2px solid var(--accent)}
+.ord.ro .hd,.ord li.lock .hd{cursor:default;opacity:.35}
+.ord .ep{font-family:var(--font-data);font-weight:600}.ord .dt{font-family:var(--font-data);color:var(--muted);white-space:nowrap}
+.ord .tt{min-width:0}.ord .tt b{display:block;font-weight:500;overflow-wrap:anywhere}.ord .tt small{color:var(--muted)}
+.ord .nw{font-size:11px;border:1px dashed var(--muted);border-radius:999px;padding:0 6px;margin-left:6px;color:var(--muted);font-weight:400}
+.ord .mv{display:flex;gap:2px}.ord .mv button{all:unset;cursor:pointer;width:28px;height:28px;display:grid;place-items:center;border-radius:6px;color:var(--muted)}
+.ord .mv button:hover{background:var(--sunk)}.ord .mv button:focus-visible{outline:2px solid var(--accent)}.ord .mv button[disabled]{opacity:.3;cursor:default}
+.ord li.drag{background:var(--sunk);box-shadow:0 2px 10px rgba(0,0,0,.15);position:relative;z-index:1}.ord li.drag .hd{cursor:grabbing}
+@media (max-width:640px){.ord li{grid-template-columns:32px 52px minmax(0,1fr) auto}.ord .dt{display:none}}
+
+.seqtbl td.nx{white-space:nowrap}#next-eps .nxt{display:block;font-weight:500;margin-bottom:2px}#next-eps .seqtbl td .eps{display:block}
+
 .seqtbl{border-collapse:collapse;width:100%;font-size:13px;color:var(--fg)}
 .seqtbl th,.seqtbl td{border-bottom:1px solid var(--line);padding:6px 12px;text-align:left;vertical-align:top}
 .seqtbl thead th{font-weight:600;font-size:13px;background:var(--sunk)}
@@ -666,6 +692,8 @@ pre.fl-p,pre.cs-p{display:none}
 .fl2-tag{margin-left:auto;font-size:11px;border-radius:999px;padding:1px 8px;background:var(--line)}
 .fl2-v{margin:0;font-size:12.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .fl2-plate{margin:0;font-size:12.5px}
+.fl2-line{margin:10px 0;padding:10px 14px;border:1px solid var(--line,#dde3ea);border-radius:12px;background:color-mix(in srgb,#06c755 6%,transparent)}.fl2-line summary{cursor:pointer;font-weight:600;font-size:13.5px}.fl2-ltx{white-space:pre-wrap;font:inherit;font-size:13.5px;line-height:1.65;margin:10px 0;padding:12px 14px;border-radius:10px;background:var(--card,#fff);border:1px solid var(--line,#dde3ea)}.fl2-lbar{display:flex;justify-content:flex-end}
+.fl2-syl{font-size:11.5px;padding:1px 7px;border-radius:9px;background:color-mix(in srgb,#2e9e5b 14%,transparent);white-space:nowrap}.fl2-syl.bad{background:color-mix(in srgb,#d9534f 18%,transparent);white-space:normal}
 .fl2-shot{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:5px 0;border-top:1px dashed var(--line)}
 .fl2-f{font-family:var(--font-data);font-weight:600;font-size:13px;min-width:2.6em}
 .fl2-len{font-size:12px;color:var(--muted);min-width:3em}
@@ -688,7 +716,7 @@ pre.fl-p,pre.cs-p{display:none}
     <h1>Governance in Action</h1>
     <p class="tagline">การกำกับดูแลกิจการที่ดีและความยั่งยืน ในงานทุกวัน</p>
     <p class="lead">คลิปสั้นส่งทาง LINE ทุก 2 สัปดาห์ เล่าสถานการณ์จริงในงาน ให้พนักงานทุกคนในกลุ่มบริษัทรู้ว่าเรื่องสัญญา ข้อมูล กฎหมาย และจรรยาบรรณ ต้องทำอย่างไร</p>
-    <span class="period">เริ่ม อ. 3 พ.ย. 2569 · อังคารที่ 1 และ 3 ของเดือน 17:00 น. · ถึง ต.ค. 2572</span>
+    <span class="period">เริ่ม อ. 3 พ.ย. 2569 · ทุกวันอังคาร 17:00 น. · ถึง ก.ย. 2572</span>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="ส่วนของแผน">
@@ -723,8 +751,9 @@ pre.fl-p,pre.cs-p{display:none}
         <div class="panel new">
           <h3>Governance in Action</h3>
           <dl>
-            <dt>ความยาว</dt><dd>ประมาณ 2 นาทีต่อคลิป ไม่เกิน 14 ช็อต (YouTube Shorts แนวตั้ง)</dd>
-            <dt>จำนวน</dt><dd>เดือนละ 1 ธีม 2 คลิป ส่งอังคารที่ 1 และ 3 เวลา 17:00 น.</dd>
+            <dt>ความยาว</dt><dd>ประมาณ 2 นาทีต่อคลิป ไม่เกิน 2:30 และไม่เกิน 15 ช็อต (YouTube Shorts แนวตั้ง)</dd>
+            <dt>จำนวน</dt><dd>สัปดาห์ละ 1 คลิป ส่งทุกวันอังคาร 17:00 น.</dd>
+            <dt>โทนการสื่อสาร</dt><dd>ให้เอะใจและคิดต่อ ไม่ใช่ให้กลัว: ทุกตอนชวนคิดว่า "ความเสี่ยงอยู่ตรงไหน" แล้วบอก "ทำอะไรเพื่อป้องกันความเสียหาย" ตัวละครทำผิดเพราะตั้งใจดี ไม่ใช่คนเลว · เป็นมิตร ชวนดูแลกัน ไม่ขู่ ไม่ negative ทั้งในคลิปและข้อความ LINE · เล่าเคสจริงได้แต่เบา ๆ ไม่เน้นบทลงโทษ · บอกทางออกและคนที่ช่วยได้ (เช่น "ปรึกษาเลขาฯ บริษัทได้") แทนคำว่า "ผิด/ถูกลงโทษ"</dd>
             <dt>ช่องทาง</dt><dd>ลิงก์ YouTube ส่งทาง LINE ดูจบได้บนมือถือ</dd>
             <dt>วัดผล</dt><dd>3 ชั้น: เปิดอ่าน LINE → ยอดดู YouTube → แบบทดสอบ พ.ย. ทุกปี</dd>
           </dl>
@@ -738,10 +767,10 @@ pre.fl-p,pre.cs-p{display:none}
     </section>
 
     <section>
-      <div class="sec-head"><span class="eyebrow">จังหวะต่อเดือน</span><h2>1 เดือน · 2 คลิป · คนละเรื่อง</h2><p class="muted">ส่งทาง LINE อังคารที่ 1 และอังคารที่ 3 ของเดือน เวลา 17:00 น.</p></div>
+      <div class="sec-head"><span class="eyebrow">จังหวะการปล่อย</span><h2>ทุกวันอังคาร · สัปดาห์ละ 1 คลิป · ติดกันไม่ซ้ำเรื่อง</h2><p class="muted">ส่งทาง LINE ทุกวันอังคาร เวลา 17:00 น. (EP1 3 พ.ย. · EP2 10 พ.ย. 2569 แล้วทุกสัปดาห์)</p></div>
       <div class="rhythm r2">
-        <div class="wk on main"><span class="lbl">อังคารที่ 1 · ไม่เกิน 3 นาที</span><b>คลิปที่ 1 ของเดือน</b><p>เล่าสถานการณ์ในงาน หยุดให้คิด แล้วเฉลยว่าควรทำอย่างไร</p></div>
-        <div class="wk on main"><span class="lbl">อังคารที่ 3 · ไม่เกิน 3 นาที</span><b>คลิปที่ 2 ของเดือน</b><p>หัวข้อต่างจากคลิปก่อนหน้า รูปแบบเดียวกัน ทุกหัวข้อกลับมาอีกครั้งในมุมใหม่ภายใน 1–2 เดือน</p></div>
+        <div class="wk on main"><span class="lbl">ทุกอังคาร · ประมาณ 2 นาที</span><b>ตอนใหม่ทุกสัปดาห์</b><p>เล่าสถานการณ์ในงาน หยุดให้คิด แล้วเฉลยว่าควรทำอย่างไร</p></div>
+        <div class="wk on main"><span class="lbl">ไม่เกิน 2:30 · ไม่เกิน 15 ช็อต</span><b>สลับหัวข้อทุกตอน</b><p>หัวข้อต่างจากคลิปก่อนหน้า รูปแบบเดียวกัน ทุกหัวข้อกลับมาอีกครั้งในมุมใหม่ภายใน 1–2 เดือน</p></div>
       </div>
     </section>
 
@@ -765,7 +794,7 @@ pre.fl-p,pre.cs-p{display:none}
       <div class="steps">
         <div class="step"><h3>1. ตรวจสคริปต์</h3><p>เปิดสคริปต์ทั้ง 2 คลิปของเดือนจากหน้า Action Plan ปรับถ้อยคำ แล้วส่งเจ้าของเนื้อหาของธีมนั้นตรวจ (ดูชื่อได้ในสคริปต์แต่ละคลิป) (<span id="rv" class="num"></span> เรื่องมีหมายเหตุให้ตรวจเป็นพิเศษ)</p></div>
         <div class="step"><h3>2. ผลิตด้วย AI</h3><p>ภาพ การแสดง และเสียงพูดภาษาไทยสร้างใน Google Flow แล้ว Claude Code ตัดต่อ ใส่ซับ โลโก้ และเพลงตามคำสั่งตัดต่อของแต่ละตอน ไม่ใช้ข้อมูลภายในกับ Public AI และให้เจ้าของเนื้อหาตรวจความถูกต้องก่อนเผยแพร่</p></div>
-        <div class="step"><h3>3. ส่งลิงก์</h3><p>อัปโหลด YouTube แบบ Unlisted จัดเป็น Playlist รายปี แล้วส่งลิงก์ในกลุ่ม LINE ของพนักงาน อังคารที่ 1 และ 3 ของเดือน เวลา 17:00 น.</p></div>
+        <div class="step"><h3>3. ส่งลิงก์</h3><p>อัปโหลด YouTube แบบ Unlisted จัดเป็น Playlist รายปี แล้วส่งลิงก์ในกลุ่ม LINE ของพนักงาน ทุกวันอังคาร เวลา 17:00 น.</p></div>
         <div class="step"><h3>4. ดูผล</h3><p>จดตัวเลข "อ่านแล้ว" ในกลุ่ม LINE และสรุปสถิติ YouTube Studio ทุกเดือน และวัดความเข้าใจด้วยแบบทดสอบทุกเดือนพฤศจิกายน (รายละเอียดในแท็บ Measurement)</p></div>
       </div>
     </section>
@@ -780,7 +809,7 @@ pre.fl-p,pre.cs-p{display:none}
         <dt>การเรียกตัวละคร</dt><dd>เรียกตามหน้าที่ในตอนนั้น เช่น พี่ HR พี่จัดซื้อ พี่เซลส์ หัวหน้าไซต์ น้องใหม่ ไม่ใช้ชื่อ หน้าตาคงเดิมทุกตอน นิสัยและหน้าตาของทุกตัวละครอยู่ในแท็บ <a href="#chars" class="go-chars">Character sheet</a></dd>
         <dt>โทน</dt><dd>ดราม่าสมจริง แทรกขำเบา ๆ จากนิสัยตัวละคร</dd>
         <dt>ผู้อธิบายกติกา</dt><dd>พี่ Compliance อธิบายในเรื่องที่มุมกาแฟ ผู้บรรยายนอกจอใช้แค่เปิดเรื่อง หยุดคิด และปิดท้าย</dd>
-        <dt>ความยาว</dt><dd>ประมาณ 2 นาทีต่อตอน เกินได้นิดหน่อย (EP3 เป็นต้นไปยาว 1:42–2:08 นับคลิปเต็ม) · ไม่เกิน 14 ช็อต ส่วนใหญ่ฉากละช็อตเดียว เดินเรื่องเร็ว เนื้อหาครบ: เคสจริง หยุดคิด นโยบาย 3 ขั้นตอน ถ้าพลาดไปแล้ว และสัญญาณเตือน · ไม่มีฉากคุยโทรศัพท์ที่ต้องได้ยินเสียงปลายสาย (ใช้คุยต่อหน้า อีเมล หรือข้อความบนจอแทน) · EP1–EP2 ที่ผลิตแล้วยาวตามเดิม</dd>
+        <dt>ความยาว</dt><dd>EP5 เป็นต้นไป ไม่ล็อกความยาว แต่ล็อกจังหวะพูดราว 3.85 พยางค์/วินาทีทุกช็อตทุกตอน (ความยาวคลิป 4/6/8/10 วิ เลือกตามจำนวนพยางค์ของบท บทยาวเกิน 10 วิให้แยกช็อต) · EP4 ราว 2:30 (ช็อตละ 10 วิ) เนื้อหาครบ เห็นภาพการทำงานประจำวัน · EP1–EP3 ราว 2 นาที (EP3 เป็นต้นไปยาว 1:42–2:08 นับคลิปเต็ม) · ไม่เกิน 15 ช็อต · ประหยัด token Flow: บางช็อตใช้ภาพนิ่ง + เสียงจากคลิป 360p ส่วนใหญ่ฉากละช็อตเดียว เดินเรื่องเร็ว เนื้อหาครบ: เคสจริง หยุดคิด นโยบาย 3 ขั้นตอน ถ้าพลาดไปแล้ว และสัญญาณเตือน · ไม่มีฉากคุยโทรศัพท์ที่ต้องได้ยินเสียงปลายสาย (ใช้คุยต่อหน้า อีเมล หรือข้อความบนจอแทน) · EP1–EP2 ที่ผลิตแล้วยาวตามเดิม</dd>
         <dt>ลำดับตอน</dt><dd>ตอนที่ออกติดกันไม่ใช้หัวข้อเดียวกัน สลับเรื่องไปมา</dd>
         <dt>โครงแต่ละตอน</dt><dd>เปิดเรื่อง → สถานการณ์ → เคสจริง / ลองนึกต่อ → <b>ผลที่ตามมา</b> → หยุดคิด (ช็อตนิ่งที่สร้างใน Flow ผู้บรรยายถามคำถามชวนคิด) → พี่ Compliance อธิบาย → <b>ทำตามขั้นตอน 3 ข้อตามนโยบาย</b> → <b>ถ้าพลาดไปแล้วทำอย่างไร</b> → สัญญาณเตือน → สิ่งที่ควรทำ → ปิดท้ายพร้อมมุกท้ายตอน (ตั้งแต่ EP2 เพิ่ม 3 ฉากตัวหนา ให้สาระครบขึ้น)</dd>
         <dt>อิงเคสจริง</dt><dd>ทุกตอนปรับร่างจากเคสที่เกิดขึ้นจริง ใช้เคสไทยก่อน ถ้าไม่มีจึงใช้เคสต่างประเทศ ในคลิปเล่าแบบไม่ระบุชื่อบริษัท ชื่อเคสและแหล่งข้อมูลอยู่ในช่อง "อ้างอิงเคสจริง" ของสตอรีบอร์ด</dd>
@@ -801,6 +830,29 @@ pre.fl-p,pre.cs-p{display:none}
         <article class="srs-yr"><span class="lno">ปีที่ 3 · พ.ย. 71 – ต.ค. 72</span><h3>ส่งไม้ต่อ</h3><p>คนที่เคยพลาดกลายเป็นคนสอน</p>
           <ul class="srs-beats"><li><b>เริ่ม · พ.ย. 71</b>น้องใหม่รุ่นถัดไปเข้าทีม น้องใหม่ของปีแรกซึ่งตอนนี้เป็นพี่ดิจิทัล เป็นพี่เลี้ยง</li><li><b>จุดพีค · ก.พ. 72</b>มีเรื่องร้องเรียนในทีม คนในทีมอยากรู้ว่าใครแจ้ง</li><li><b>จบปี · ต.ค. 72</b>ทุกโต๊ะมีโน้ตคำถามก่อนตัดสินใจ แก้วกาแฟของหัวหน้ามีคำว่า "...อย่างถูกต้อง"</li></ul></article>
       </div>
+    </section>
+
+    <section id="order">
+      <div class="sec-head"><span class="eyebrow">ลำดับตอน · ทุกวันอังคาร 17:00 น.</span><h2>ลากเพื่อเปลี่ยนลำดับตอน</h2><p class="muted">ลากที่จุดจับ ⠿ หรือกดลูกศรขึ้น/ลง เลข EP และวันปล่อยทั้งเว็บเปลี่ยนตาม (ปฏิทิน สถานะการผลิต สตอรี่บอร์ด) บท prompt และสถานะการผลิตติดไปกับตอน · EP1–EP2 ปล่อยแล้ว ล็อกไว้</p></div>
+      <div class="ord-bar"><span id="ord-sys" class="ord-sys">กำลังโหลดลำดับ…</span><span class="sp"></span><button type="button" class="sbe-btn" id="ord-reset" hidden>คืนลำดับเดิม</button></div>
+      <ol class="ord" id="ord-list" aria-label="ลำดับตอน"></ol>
+    </section>
+
+    <section id="next-eps">
+      <div class="sec-head"><span class="eyebrow">ร่างหัวข้อ 9 พ.ย. 69 · ยังไม่มีสตอรี่บอร์ด</span><h2>ตอนใหม่ 79 ตอน ต่อจาก 72 ตอนเดิม</h2><p class="muted">ปล่อยทุกอังคารถึง 18 ก.ย. 72 ตามแผนโครงการ · เลข EP และวันที่ด้านล่างเปลี่ยนตามลำดับที่ลากไว้</p></div>
+      <dl class="srs-dl">
+        <dt>ความยาว</dt><dd>ไม่ล็อกความยาว (ราว 2–2:30 ตามเนื้อหา) แต่ล็อกจังหวะพูดราว 3.85 พยางค์/วินาที เท่ากันทุกช็อตทุกตอน เนื้อหาครบ เห็นภาพการทำงานประจำวัน</dd>
+        <dt>ช็อต</dt><dd>ไม่เกิน 15 ช็อต เดินเรื่องเร็ว สาระครบ ฟังครั้งเดียวเข้าใจ</dd>
+        <dt>ประหยัด token</dt><dd>ช็อตที่ไม่ต้องขยับ (ภาพใกล้จอ ภาพจำลองข่าว ช็อตหยุดคิด) ใช้ภาพนิ่ง + เสียงจากคลิป 360p ของ Flow</dd>
+        <dt>ข้อห้าม</dt><dd>ไม่มีฉากคุยโทรศัพท์ ไม่มีฮุกต้นคลิป ไม่มีคำชวนคอมเมนต์ · ตอนติดกันไม่ใช้หมวดเดียวกัน · ไม่ซ้ำ 72 ตอนเดิม</dd>
+        <dt>หมวดใหม่</dt><dd>บริษัทย่อย รายการเกี่ยวโยงกัน การเปิดเผยข้อมูล การบริหารความเสี่ยง Data Governance การรายงานส่วนได้เสีย การจัดซื้ออย่างยั่งยืน การบริหารทรัพยากรบุคคล</dd>
+      </dl>
+      <div class="srs-yrs">
+        <article class="srs-yr"><span class="lno" id="nx-ra"></span><h3>บริษัทย่อยแห่งใหม่</h3><p>ทีมชั้น 12 ถูกส่งไปช่วยงานบริษัทย่อย เจอรายการเกี่ยวโยง การเปิดเผยข้อมูล และกติกาที่ต่างกันระหว่างบริษัทแม่กับบริษัทย่อย</p></article>
+        <article class="srs-yr"><span class="lno" id="nx-rb"></span><h3>น้องใหม่เป็นพี่เลี้ยง</h3><p>น้องใหม่ที่ไม่ใหม่แล้วได้ดูแลน้องฝึกงาน ในยุคที่ AI และข้อมูลอยู่ในทุกงาน ปิดซีรีส์ด้วย 3 คำถามก่อนตัดสินใจ</p></article>
+      </div>
+      <details class="ps-more" open><summary>บริษัทย่อยแห่งใหม่ (40 ตอน)</summary><div class="seqtbl-wrap"><table class="seqtbl"><thead><tr><th>EP</th><th>วันปล่อย</th><th>หัวข้อ<small>หมวด · นโยบายอ้างอิง</small></th></tr></thead><tbody id="nx-a"></tbody></table></div></details>
+      <details class="ps-more" open><summary>น้องใหม่เป็นพี่เลี้ยง (39 ตอน)</summary><div class="seqtbl-wrap"><table class="seqtbl"><thead><tr><th>EP</th><th>วันปล่อย</th><th>หัวข้อ<small>หมวด · นโยบายอ้างอิง</small></th></tr></thead><tbody id="nx-b"></tbody></table></div></details>
     </section>
 
     <section>
@@ -911,7 +963,7 @@ pre.fl-p,pre.cs-p{display:none}
           <li><b>ฉากประจำ</b>เปิดแท็บ <a href="#chars">Character sheet</a> เลือกตัวกรอง "ฉากประจำ" สร้างภาพอ้างอิงสถานที่ทีละฉาก (ออฟฟิศชั้น 12 มุมกาแฟ ห้องประชุมกระจก หน้าลิฟต์ ฯลฯ) เลือกฉากละ 1 ภาพ ตั้งชื่อตามหัวการ์ด เริ่มจากมุมกาแฟกับออฟฟิศชั้น 12 ก่อน เพราะใช้แทบทุกตอน</li>
         </ol>
                 <div class="cs-common">
-          <div><h3>น้องใหม่ชุดปีที่ 3 (ทำแยกอีกภาพ)</h3><pre class="cs-p" id="fg-n3">Vertical 9:16 portrait orientation, taller than wide. Same single person as the attached reference image, identical face and hairstyle, now one year older and more confident, wearing a light-grey blazer over the same mint-green shirt, black trousers, white sneakers, holding a laptop covered with small stickers. Full body, front view, standing relaxed, plain light-grey studio background, soft even lighting, photorealistic, fictional person, no logos, no text.</pre><button type="button" class="sb-copy cs-copy" data-for="fg-n3">คัดลอก</button></div>
+          <div><h3>น้องใหม่ชุดปีที่ 3 (ทำแยกอีกภาพ)</h3><pre class="cs-p" id="fg-n3">Vertical 9:16 portrait orientation, taller than wide. Same single person as the attached reference image, identical face and hairstyle, now one year older and more confident, wearing a light-grey blazer over the same mint-green shirt, black trousers, plain all-white canvas sneakers, holding a laptop covered with small stickers. Full body, front view, standing relaxed, plain light-grey studio background, soft even lighting, photorealistic, fictional person, no logos, no text.</pre><button type="button" class="sb-copy cs-copy" data-for="fg-n3">คัดลอก</button></div>
         </div>
         <div class="fg-box">
           <h4>เลือกภาพอย่างไร</h4>
@@ -1007,15 +1059,16 @@ pre.fl-p,pre.cs-p{display:none}
 
   <div class="tabpanel" id="plan" role="tabpanel" aria-labelledby="tab-plan" hidden>
     <section>
-      <div class="sec-head"><span class="eyebrow">ปฏิทินเผยแพร่</span><h2><span id="nclips">71</span> คลิป · อังคารที่ 1 และ 3 ของเดือน 17:00 น.</h2><p class="muted">เริ่ม อ. 3 พ.ย. 2569 · เดือนละ 2 คลิป คนละหัวข้อ</p><p class="muted small">กดที่คลิปเพื่อเปิดสคริปต์</p></div>
+      <div class="sec-head"><span class="eyebrow">ปฏิทินเผยแพร่</span><h2><span id="nclips">71</span> คลิป · ทุกวันอังคาร 17:00 น.</h2><p class="muted">เริ่ม อ. 3 พ.ย. 2569 · ทุกสัปดาห์ · กรอบเส้นประ = ตอนใหม่ EP73+ ที่ยังไม่มีสตอรี่บอร์ด · เปลี่ยนลำดับได้ในแท็บซีรีส์</p><p class="muted small">กดที่คลิปเพื่อเปิดสคริปต์</p></div>
       <div class="viewsw" role="group" aria-label="มุมมอง">
-        <button class="vs" data-v="detail" aria-pressed="true">รายเดือน (2 คลิป)</button>
+        <button class="vs" data-v="detail" aria-pressed="true">รายเดือน (ทุกอังคาร)</button>
         <button class="vs" data-v="ov" aria-pressed="false">ภาพรวม 3 ปี</button>
       </div>
       <div class="legend" id="legend"></div>
       <div id="ov" hidden></div>
       <div id="detail">
         <div class="filters" id="yearf"></div>
+        <p class="cal-hint" id="cal-hint">กำลังตรวจสิทธิ์จัดลำดับ…</p>
         <div class="tl" id="cal"></div>
       </div>
     </section>
@@ -1200,6 +1253,25 @@ const SHORT={"สิ่งแวดล้อมและสภาพภูมิ
 const shortCat=c=>SHORT[c]||c;
 const el=(t,a={},...k)=>{const e=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==="style")e.style.cssText=v;else if(x==="text")e.textContent=v;else e.setAttribute(x,v)}k.forEach(c=>c!=null&&e.append(c));return e};
 GROUPS.forEach(g=>g.cats.forEach(c=>OWNER[c]=ownerList(c).join(" · ")));
+/* ---- schedule (review 9 พ.ย. 2569): weekly every Tuesday 17:00 from EP1 3 พ.ย. 2569 (EP2 10 พ.ย.); order set by drag & drop (db prod/_order). d.date stays the episode id; d.pub is the release date ---- */
+const NEXT=[{"id": "n073", "topic": "ถูกส่งไปช่วยงานบริษัทย่อย ต้องใช้ระเบียบของที่ไหน?", "cat": "การกำกับดูแลบริษัทย่อย", "policy": "นโยบายกำกับดูแลการดำเนินงานของบริษัทย่อยและบริษัทร่วม 2569", "arc": "a"}, {"id": "n074", "topic": "ของขวัญเกิน 3,000 บาท รับมาแล้ว ต้องทำอะไรภายใน 7 วัน?", "cat": "การต่อต้านการทุจริตคอร์รัปชัน", "policy": "นโยบายต่อต้านทุจริตคอร์รัปชั่น 2569 + ระเบียบปฏิบัติต่อต้านทุจริต", "arc": "a"}, {"id": "n075", "topic": "ไฟล์ลูกค้ามีหลายเวอร์ชัน อันไหนตัวจริง ใครเป็นเจ้าของข้อมูล?", "cat": "การกำกับดูแลข้อมูล (Data Governance)", "policy": "นโยบายการกำกับดูแลข้อมูล (Data Governance)", "arc": "a"}, {"id": "n076", "topic": "บริษัทของญาติกรรมการเสนอราคาต่ำสุด เลือกได้เลยไหม?", "cat": "รายการที่เกี่ยวโยงกัน/รายการระหว่างกัน", "policy": "นโยบายการทำรายการที่เกี่ยวโยงกัน / รายการระหว่างกัน 2569", "arc": "a"}, {"id": "n077", "topic": "เจอเครื่องมือ AI ใหม่ใช้ฟรี ทีมอยากใช้เลย ต้องขออนุมัติ Use Case ไหม?", "cat": "การใช้งาน AI", "policy": "ระเบียบการใช้งาน AI", "arc": "a"}, {"id": "n078", "topic": "ผู้รับเหมาทำงานบนที่สูงไม่เกี่ยวเข็มขัดนิรภัย ไม่ใช่คนของเรา สั่งหยุดได้ไหม?", "cat": "ความปลอดภัย อาชีวอนามัย", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (ความปลอดภัย)", "arc": "a"}, {"id": "n079", "topic": "นักข่าวดักถามเรื่องดีลใหม่ในงานอีเวนต์ ตอบสั้น ๆ ได้ไหม?", "cat": "การเปิดเผยข้อมูลและความโปร่งใส", "policy": "นโยบายการเปิดเผยข้อมูลและความโปร่งใส 2569", "arc": "a"}, {"id": "n080", "topic": "งานที่เราทำทุกวัน ใครคือ Risk Owner?", "cat": "การบริหารความเสี่ยง", "policy": "Risk Management Policy & Guideline 2026", "arc": "a"}, {"id": "n081", "topic": "คู่สมรสถือหุ้นบริษัทคู่ค้า ต้องรายงานส่วนได้เสียไหม?", "cat": "การรายงานการมีส่วนได้เสีย", "policy": "นโยบายการรายงานการมีส่วนได้เสีย 2569", "arc": "a"}, {"id": "n082", "topic": "Supplier ราคาดี แต่ทิ้งเศษวัสดุไม่ถูกที่ เป็นเรื่องของเราไหม?", "cat": "การจัดซื้อจัดจ้างอย่างยั่งยืน", "policy": "นโยบายการจัดซื้อจัดจ้างอย่างยั่งยืน", "arc": "a"}, {"id": "n083", "topic": "ถ่ายรูปทีมลงเพจบริษัท มีหน้าคนอื่นติดมา ต้องขออนุญาตไหม?", "cat": "การคุ้มครองข้อมูลส่วนบุคคล", "policy": "นโยบายคุ้มครองข้อมูลส่วนบุคคล 2569", "arc": "a"}, {"id": "n084", "topic": "ใบเสร็จค่าเดินทางหาย ทำใบแทนเองได้ไหม?", "cat": "การควบคุมภายใน", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (การควบคุมภายใน/DOA)", "arc": "a"}, {"id": "n085", "topic": "รู้ว่าบริษัทจะซื้อที่ดินแปลงใหญ่ก่อนประกาศ บอกใครได้บ้าง?", "cat": "ข้อมูลภายในและหลักทรัพย์", "policy": "นโยบายการรายงานการถือครองหลักทรัพย์และการใช้ข้อมูลภายใน 2569", "arc": "a"}, {"id": "n086", "topic": "หัวหน้าประเมินผลงานตามความชอบ ลูกน้องควรทำอย่างไร?", "cat": "การบริหารทรัพยากรบุคคล", "policy": "นโยบายการบริหารและพัฒนาทรัพยากรบุคคล", "arc": "a"}, {"id": "n087", "topic": "ดึงภาพจากอินเทอร์เน็ตมาใส่สไลด์เสนองานลูกค้า ได้ไหม?", "cat": "ทรัพย์สินทางปัญญา", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (ทรัพย์สินทางปัญญา)", "arc": "a"}, {"id": "n088", "topic": "ลูกค้าขอให้ช่วยเขียนสเปกให้คู่แข่งเข้าไม่ได้ ช่วยได้ไหม?", "cat": "การแข่งขันทางการค้า", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (การแข่งขันที่เป็นธรรม)", "arc": "a"}, {"id": "n089", "topic": "หัวหน้าติดประชุม เซ็นสัญญาแทนไปก่อนได้ไหม?", "cat": "การบริหารสัญญา", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (DOA) + จรรยาบรรณ", "arc": "a"}, {"id": "n090", "topic": "ผู้รับเหมาเก็บพาสปอร์ตแรงงานข้ามชาติไว้ เราเกี่ยวด้วยไหม?", "cat": "สิทธิมนุษยชน", "policy": "นโยบายสิทธิมนุษยชน 2569", "arc": "a"}, {"id": "n091", "topic": "เจ้าหน้าที่ขอ \"ค่าน้ำร้อนน้ำชา\" ให้ใบอนุญาตออกเร็วขึ้น", "cat": "การต่อต้านการทุจริตคอร์รัปชัน", "policy": "นโยบายต่อต้านทุจริตคอร์รัปชั่น 2569 + ระเบียบปฏิบัติต่อต้านทุจริต", "arc": "a"}, {"id": "n092", "topic": "สารเคมีหมดอายุ ทิ้งรวมขยะทั่วไปเพื่อประหยัดค่ากำจัด", "cat": "สิ่งแวดล้อม", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (สิ่งแวดล้อม)", "arc": "a"}, {"id": "n093", "topic": "ให้ AI สร้างภาพโฆษณาสไตล์ศิลปินดัง ได้ไหม?", "cat": "การใช้งาน AI", "policy": "ระเบียบการใช้งาน AI", "arc": "a"}, {"id": "n094", "topic": "บริษัทย่อยขอยืมเงินบริษัทแม่ด่วน อนุมัติกันเองในทีมได้ไหม?", "cat": "การกำกับดูแลบริษัทย่อย", "policy": "นโยบายกำกับดูแลการดำเนินงานของบริษัทย่อยและบริษัทร่วม 2569", "arc": "a"}, {"id": "n095", "topic": "ลูกน้องเป็นญาติ ต้องประเมินผลงานเขาเอง ทำอย่างไร?", "cat": "ความขัดแย้งทางผลประโยชน์", "policy": "นโยบายต่อต้านทุจริต 2569 (COI) + นโยบายการรายงานการมีส่วนได้เสีย", "arc": "a"}, {"id": "n096", "topic": "ช่วงห้ามซื้อขายก่อนประกาศงบ ซื้อหุ้นผ่านพอร์ตแฟนได้ไหม?", "cat": "ข้อมูลภายในและหลักทรัพย์", "policy": "นโยบายการรายงานการถือครองหลักทรัพย์และการใช้ข้อมูลภายใน 2569", "arc": "a"}, {"id": "n097", "topic": "ส่งไฟล์ Confidential เข้าอีเมลส่วนตัว เพื่อทำงานที่บ้าน", "cat": "การกำกับดูแลข้อมูล (Data Governance)", "policy": "นโยบายการกำกับดูแลข้อมูล (Data Governance)", "arc": "a"}, {"id": "n098", "topic": "เห็นเพื่อนสนิททำผิด ต้องแจ้งไหม?", "cat": "การแจ้งเบาะแส", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (การแจ้งเบาะแส)", "arc": "a"}, {"id": "n099", "topic": "ตัวชี้วัดความเสี่ยงเริ่มแดง แต่ยังไม่ถึงรอบรายงาน", "cat": "การบริหารความเสี่ยง", "policy": "Risk Management Policy & Guideline 2026", "arc": "a"}, {"id": "n100", "topic": "ประชุมแล้วไม่มีใครจดมติ ผ่านไปเดือนเดียวเถียงกันว่าอนุมัติหรือยัง", "cat": "ธรรมาภิบาลและจรรยาบรรณ", "policy": "นโยบายกำกับดูแลกิจการที่ดี + คู่มือจรรยาบรรณธุรกิจ 2569", "arc": "a"}, {"id": "n101", "topic": "ผลตรวจสุขภาพพนักงาน ส่งให้หัวหน้าทุกคนดูได้ไหม?", "cat": "การคุ้มครองข้อมูลส่วนบุคคล", "policy": "นโยบายคุ้มครองข้อมูลส่วนบุคคล 2569", "arc": "a"}, {"id": "n102", "topic": "Supplier ชวนไปดูงานต่างประเทศ ออกค่าใช้จ่ายให้ทั้งหมด", "cat": "การต่อต้านการทุจริตคอร์รัปชัน", "policy": "นโยบายต่อต้านทุจริตคอร์รัปชั่น 2569 + ระเบียบปฏิบัติต่อต้านทุจริต", "arc": "a"}, {"id": "n103", "topic": "Supplier ท้องถิ่นแพงกว่า 5% แต่ดีต่อชุมชน เลือกได้ไหม?", "cat": "การจัดซื้อจัดจ้างอย่างยั่งยืน", "policy": "นโยบายการจัดซื้อจัดจ้างอย่างยั่งยืน", "arc": "a"}, {"id": "n104", "topic": "รอรถยกนาน ยกของหนักคนเดียวไปก่อน", "cat": "ความปลอดภัย อาชีวอนามัย", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (ความปลอดภัย)", "arc": "a"}, {"id": "n105", "topic": "สร้าง Vendor ใหม่ในระบบเอง แล้วอนุมัติจ่ายเอง", "cat": "การควบคุมภายใน", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (การควบคุมภายใน/DOA)", "arc": "a"}, {"id": "n106", "topic": "AI ร่างอีเมลตอบลูกค้าให้แล้ว ส่งเลยไม่ต้องอ่านได้ไหม?", "cat": "การใช้งาน AI", "policy": "ระเบียบการใช้งาน AI", "arc": "a"}, {"id": "n107", "topic": "ซื้อจากบริษัทในเครือแพงกว่าตลาดนิดหน่อย เงินอยู่ในกลุ่มเดียวกัน ไม่เป็นไรใช่ไหม?", "cat": "รายการที่เกี่ยวโยงกัน/รายการระหว่างกัน", "policy": "นโยบายการทำรายการที่เกี่ยวโยงกัน / รายการระหว่างกัน 2569", "arc": "a"}, {"id": "n108", "topic": "สัมภาษณ์งานแล้วถามว่ามีแผนจะมีลูกไหม", "cat": "สิทธิมนุษยชน", "policy": "นโยบายสิทธิมนุษยชน 2569", "arc": "a"}, {"id": "n109", "topic": "ลูกค้าขอแก้แบบด้วยปากเปล่าระหว่างเดินตรวจไซต์", "cat": "การบริหารสัญญา", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (DOA) + จรรยาบรรณ", "arc": "a"}, {"id": "n110", "topic": "ลูกค้าเผลอส่งราคาคู่แข่งมา ใช้ปรับราคาเราได้ไหม?", "cat": "การแข่งขันทางการค้า", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (การแข่งขันที่เป็นธรรม)", "arc": "a"}, {"id": "n111", "topic": "โพสต์ภาพไซต์โครงการใหญ่ลงโซเชียลก่อนบริษัทประกาศ", "cat": "การเปิดเผยข้อมูลและความโปร่งใส", "policy": "นโยบายการเปิดเผยข้อมูลและความโปร่งใส 2569", "arc": "a"}, {"id": "n112", "topic": "หลักฐานยังไม่ครบ แจ้งเบาะแสได้ไหม?", "cat": "การแจ้งเบาะแส", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (การแจ้งเบาะแส)", "arc": "a"}, {"id": "n113", "topic": "AI Agent สั่งซื้อของให้เองอัตโนมัติ ถ้าสั่งผิดใครรับผิดชอบ?", "cat": "การใช้งาน AI", "policy": "ระเบียบการใช้งาน AI", "arc": "b"}, {"id": "n114", "topic": "น้องฝึกงานขอ Export รายชื่อพนักงานไปทำโปรเจกต์มหาวิทยาลัย", "cat": "การคุ้มครองข้อมูลส่วนบุคคล", "policy": "นโยบายคุ้มครองข้อมูลส่วนบุคคล 2569", "arc": "b"}, {"id": "n115", "topic": "สั่งงานน้องฝึกงานทาง LINE ทุกคืน", "cat": "การบริหารทรัพยากรบุคคล", "policy": "นโยบายการบริหารและพัฒนาทรัพยากรบุคคล", "arc": "b"}, {"id": "n116", "topic": "ลูกค้าขอให้ออกใบเสนอราคาสูงกว่าจริง แล้วแบ่งส่วนต่าง", "cat": "การต่อต้านการทุจริตคอร์รัปชัน", "policy": "นโยบายต่อต้านทุจริตคอร์รัปชั่น 2569 + ระเบียบปฏิบัติต่อต้านทุจริต", "arc": "b"}, {"id": "n117", "topic": "ลบข้อมูลเก่าทิ้งเองเพื่อเคลียร์พื้นที่ได้ไหม?", "cat": "การกำกับดูแลข้อมูล (Data Governance)", "policy": "นโยบายการกำกับดูแลข้อมูล (Data Governance)", "arc": "b"}, {"id": "n118", "topic": "ใกล้เส้นตาย เปิดเครื่องจักรโดยถอดการ์ดป้องกันออก", "cat": "ความปลอดภัย อาชีวอนามัย", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (ความปลอดภัย)", "arc": "b"}, {"id": "n119", "topic": "เห็นตัวเลขบนไวท์บอร์ดห้องประชุมที่ยังไม่ลบ", "cat": "ข้อมูลภายในและหลักทรัพย์", "policy": "นโยบายการรายงานการถือครองหลักทรัพย์และการใช้ข้อมูลภายใน 2569", "arc": "b"}, {"id": "n120", "topic": "ระบบล่มวันส่งงาน ใครรู้บ้างว่าต้องทำอะไร?", "cat": "การบริหารความเสี่ยง", "policy": "Risk Management Policy & Guideline 2026", "arc": "b"}, {"id": "n121", "topic": "น้ำล้างเครื่องจักรไหลลงท่อสาธารณะ แค่น้ำนิดเดียว", "cat": "สิ่งแวดล้อม", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (สิ่งแวดล้อม)", "arc": "b"}, {"id": "n122", "topic": "รับเป็นที่ปรึกษาให้บริษัทอื่นช่วงลาพักร้อน", "cat": "ความขัดแย้งทางผลประโยชน์", "policy": "นโยบายต่อต้านทุจริต 2569 (COI) + นโยบายการรายงานการมีส่วนได้เสีย", "arc": "b"}, {"id": "n123", "topic": "ประเมินคู่ค้าประจำปี กรอกให้ผ่าน ๆ ไปได้ไหม?", "cat": "การจัดซื้อจัดจ้างอย่างยั่งยืน", "policy": "นโยบายการจัดซื้อจัดจ้างอย่างยั่งยืน", "arc": "b"}, {"id": "n124", "topic": "ลาออกไปแล้ว ยังเข้าโฟลเดอร์ทีมได้อยู่", "cat": "ความมั่นคงปลอดภัยสารสนเทศ", "policy": "นโยบาย Data Governance + ระเบียบการใช้งาน AI (Security)", "arc": "b"}, {"id": "n125", "topic": "แชตบอตบริษัทตอบราคาลูกค้าผิด ใครต้องรับผิดชอบ?", "cat": "การใช้งาน AI", "policy": "ระเบียบการใช้งาน AI", "arc": "b"}, {"id": "n126", "topic": "ผู้บริหารสั่งด้วยวาจาให้ข้ามขั้นตอน ไม่มีเอกสาร", "cat": "ธรรมาภิบาลและจรรยาบรรณ", "policy": "นโยบายกำกับดูแลกิจการที่ดี + คู่มือจรรยาบรรณธุรกิจ 2569", "arc": "b"}, {"id": "n127", "topic": "ติดกล้อง CCTV ในห้องพักพนักงานได้ไหม?", "cat": "การคุ้มครองข้อมูลส่วนบุคคล", "policy": "นโยบายคุ้มครองข้อมูลส่วนบุคคล 2569", "arc": "b"}, {"id": "n128", "topic": "สัญญาหมดอายุแล้ว แต่ยังทำงานต่อไปก่อน", "cat": "การบริหารสัญญา", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (DOA) + จรรยาบรรณ", "arc": "b"}, {"id": "n129", "topic": "บริจาคให้วัดที่ผู้มีอำนาจอนุมัติใบอนุญาตเป็นกรรมการ", "cat": "การต่อต้านการทุจริตคอร์รัปชัน", "policy": "นโยบายต่อต้านทุจริตคอร์รัปชั่น 2569 + ระเบียบปฏิบัติต่อต้านทุจริต", "arc": "b"}, {"id": "n130", "topic": "ทีมไปประชุมนอกสถานที่ ไม่ชวนเพื่อนที่ใช้วีลแชร์", "cat": "สิทธิมนุษยชน", "policy": "นโยบายสิทธิมนุษยชน 2569", "arc": "b"}, {"id": "n131", "topic": "นับสต็อกไม่ตรงระบบ ปรับยอดให้ตรงไปก่อน", "cat": "การควบคุมภายใน", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (การควบคุมภายใน/DOA)", "arc": "b"}, {"id": "n132", "topic": "นักลงทุนถามในงาน Opportunity Day ตอบแทนผู้บริหารได้ไหม?", "cat": "การเปิดเผยข้อมูลและความโปร่งใส", "policy": "นโยบายการเปิดเผยข้อมูลและความโปร่งใส 2569", "arc": "b"}, {"id": "n133", "topic": "บริษัทย่อยต่างประเทศ ธรรมเนียมให้ของขวัญแพง ทำตามได้ไหม?", "cat": "การกำกับดูแลบริษัทย่อย", "policy": "นโยบายกำกับดูแลการดำเนินงานของบริษัทย่อยและบริษัทร่วม 2569", "arc": "b"}, {"id": "n134", "topic": "เพื่อนชวนลงทุนในสตาร์ทอัปที่กำลังจะเป็นคู่ค้า", "cat": "ความขัดแย้งทางผลประโยชน์", "policy": "นโยบายต่อต้านทุจริต 2569 (COI) + นโยบายการรายงานการมีส่วนได้เสีย", "arc": "b"}, {"id": "n135", "topic": "รู้ว่าแผนเสี่ยง แต่ไม่กล้าค้านในที่ประชุม", "cat": "การบริหารความเสี่ยง", "policy": "Risk Management Policy & Guideline 2026", "arc": "b"}, {"id": "n136", "topic": "ตัวเลขในแดชบอร์ดผิด แต่ไม่ใช่งานเรา ต้องแจ้งใคร?", "cat": "การกำกับดูแลข้อมูล (Data Governance)", "policy": "นโยบายการกำกับดูแลข้อมูล (Data Governance)", "arc": "b"}, {"id": "n137", "topic": "เพื่อนร่วมงานดื่มมาก่อนเข้ากะ", "cat": "ความปลอดภัย อาชีวอนามัย", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (ความปลอดภัย)", "arc": "b"}, {"id": "n138", "topic": "ใช้ AI สรุปประชุมที่มีข้อมูลส่วนบุคคล", "cat": "การใช้งาน AI", "policy": "ระเบียบการใช้งาน AI", "arc": "b"}, {"id": "n139", "topic": "ร่วมประมูลกับพันธมิตร คุยแบ่งงานกันก่อนยื่น ต่างจากฮั้วตรงไหน?", "cat": "การแข่งขันทางการค้า", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (การแข่งขันที่เป็นธรรม)", "arc": "b"}, {"id": "n140", "topic": "ลูกค้าขอเลิกรับข่าวสารแล้ว แต่ระบบยังส่ง", "cat": "การคุ้มครองข้อมูลส่วนบุคคล", "policy": "นโยบายคุ้มครองข้อมูลส่วนบุคคล 2569", "arc": "b"}, {"id": "n141", "topic": "หัวหน้าบอกให้เก็บเรื่องไว้ในทีม ไม่ต้องรายงาน", "cat": "การแจ้งเบาะแส", "policy": "นโยบายกำกับดูแลกิจการที่ดี 2569 (การแจ้งเบาะแส)", "arc": "b"}, {"id": "n142", "topic": "ตัวแทนขายต่างประเทศขอค่าคอมมิชชันสูงผิดปกติ", "cat": "การต่อต้านการทุจริตคอร์รัปชัน", "policy": "นโยบายต่อต้านทุจริตคอร์รัปชั่น 2569 + ระเบียบปฏิบัติต่อต้านทุจริต", "arc": "b"}, {"id": "n143", "topic": "ลาป่วยแต่ไปเที่ยว แค่วันเดียว", "cat": "การบริหารทรัพยากรบุคคล", "policy": "นโยบายการบริหารและพัฒนาทรัพยากรบุคคล", "arc": "b"}, {"id": "n144", "topic": "ต้นไม้ในไซต์ขวางทาง ตัดเลยไม่ต้องขออนุญาต", "cat": "สิ่งแวดล้อม", "policy": "คู่มือจรรยาบรรณธุรกิจ 2569 (สิ่งแวดล้อม)", "arc": "b"}, {"id": "n145", "topic": "ได้รับเชิญเป็นวิทยากรภายนอก ค่าตอบแทนเป็นของใคร?", "cat": "ความขัดแย้งทางผลประโยชน์", "policy": "นโยบายต่อต้านทุจริต 2569 (COI) + นโยบายการรายงานการมีส่วนได้เสีย", "arc": "b"}, {"id": "n146", "topic": "ซื้อคอนโดจากผู้รับเหมาของบริษัทในราคาพิเศษ", "cat": "การรายงานการมีส่วนได้เสีย", "policy": "นโยบายการรายงานการมีส่วนได้เสีย 2569", "arc": "b"}, {"id": "n147", "topic": "ญาติผู้บริหารขอเช่าพื้นที่ของบริษัท", "cat": "รายการที่เกี่ยวโยงกัน/รายการระหว่างกัน", "policy": "นโยบายการทำรายการที่เกี่ยวโยงกัน / รายการระหว่างกัน 2569", "arc": "b"}, {"id": "n148", "topic": "ได้ USB จากงานสัมมนา เสียบเครื่องบริษัทได้ไหม?", "cat": "ความมั่นคงปลอดภัยสารสนเทศ", "policy": "นโยบาย Data Governance + ระเบียบการใช้งาน AI (Security)", "arc": "b"}, {"id": "n149", "topic": "ถ้าไม่มีใครเห็น ทำได้ไหม?", "cat": "ธรรมาภิบาลและจรรยาบรรณ", "policy": "นโยบายกำกับดูแลกิจการที่ดี + คู่มือจรรยาบรรณธุรกิจ 2569", "arc": "b"}, {"id": "n150", "topic": "AI แปลสัญญาลูกค้าภาษาต่างประเทศให้ เชื่อได้แค่ไหน?", "cat": "การใช้งาน AI", "policy": "ระเบียบการใช้งาน AI", "arc": "b"}, {"id": "n151", "topic": "ตอนจบ: 3 คำถามก่อนตัดสินใจ ที่ชั้น 12 ใช้มาตลอด", "cat": "ธรรมาภิบาลและจรรยาบรรณ", "policy": "นโยบายกำกับดูแลกิจการที่ดี + คู่มือจรรยาบรรณธุรกิจ 2569", "arc": "b"}];
+const TMON=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
+const thS=s=>{if(!s)return "";const[y,m,d]=s.split("-").map(Number);return `${d} ${TMON[m-1]} ${String(y+543).slice(2)}`};
+const FIXED=["2026-11-03","2026-11-17"];
+const slotOf=n=>new Date(Date.UTC(2026,10,3+7*(n-1))).toISOString().slice(0,10);   // EP1 3 พ.ย. 2569, then every Tuesday (EP2 10 พ.ย.)
+const SCH={};
+DATA.forEach(d=>{d.m0=d.m;if(d.date&&d.slot!=="กิจกรรมประจำปี")SCH[d.date]=d});
+NEXT.forEach(x=>{x.next=true;SCH[x.id]=x});
+const ORDER0=[...Object.keys(SCH).filter(k=>!SCH[k].next).sort(),...NEXT.map(x=>x.id)];
+let ORDER=ORDER0.slice();
+function normOrder(ids){const seen=new Set(FIXED),out=FIXED.slice();[...(ids||[]),...ORDER0].forEach(k=>{if(SCH[k]&&!seen.has(k)){seen.add(k);out.push(k)}});return out}
+function applyOrder(ids){ORDER=normOrder(ids);ORDER.forEach((k,i)=>{const d=SCH[k],p=slotOf(i+1),[y,m,dd]=p.split("-").map(Number);
+  d.ep=i+1;d.pub=p;d.m=`${TMON[m-1]} ${y+543}`;d.date_th=`อ. ${dd} ${TMON[m-1]} ${y+543} · 17:00 น.`;d.holiday=null;d.off=null;
+  d.mi=MONTHS.indexOf(TMON[m-1]);d.fy=d.mi<=1?y+543:y+542})}
+applyOrder(ORDER0);
+const released=d=>!!d.pub&&Date.now()>=Date.parse(d.pub+"T10:00:00Z");   // ปล่อยแล้วเมื่อผ่าน อ. 17:00 น. เวลาไทยของวันปล่อย
+const doneTag=d=>released(d)?el("span",{class:"done-tag",title:"ปล่อยแล้ว",text:"✓ Done"}):null;
+const sortKey=d=>d.pub||(()=>{const[mo,yr]=d.m.split(" ");return `${yr-543}-${String(TMON.indexOf(mo)+1).padStart(2,"0")}-00`})();
 DATA.forEach((d,i)=>{
   d.i=i; const[mon,yr]=d.m.split(" "); d.mi=MONTHS.indexOf(mon);
   d.fy=d.mi<=1?+yr:+yr-1;   // ปีของแผนนับ พ.ย.–ต.ค. ตั้งชื่อตามปีที่เริ่ม: พ.ย. 2569 – ต.ค. 2570 = ปีที่ 1 (fy 2569)
@@ -1214,7 +1286,7 @@ DATA.forEach((d,i)=>{
   d.keyMsg=k[0].replace(/^Micro Reminder:\s*/,"").trim(); d.action=(k[1]||"").trim();
 });
 const CLIPS=DATA.filter(d=>d.kind!=="assess");
-CLIPS.slice().sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0).forEach((d,i)=>d.ep=i+1);
+// EP numbers come from the schedule order (applyOrder)
 const EP=d=>d&&d.ep?"EP"+d.ep:"";
 const MAINS=DATA.filter(d=>d.kind==="main");
 // theme pairing: main + "อีกมุม" of the same category, same month first; a story left alone (after a swap) joins the latest earlier main of its category that has no pair
@@ -1228,11 +1300,11 @@ const FYS=[...new Set(DATA.map(d=>d.fy))];
 const YL=fy=>"ปีที่ "+(FYS.indexOf(fy)+1), YR=fy=>`พ.ย. ${fy} – ต.ค. ${fy+1}`;
 const LBL=d=>d.fmt&&d.fmt.includes("เปิดตัว")?"คลิปเปิดตัว":d.kind==="special"?"คลิปพิเศษ":d.kind==="assess"?"Assessment":"";   // review 27 ต.ค. 2569: no "เคสหลัก / อีกมุม" labels
 const KIND={special:"คลิปพิเศษ",overview:"ภาพรวม CG",main:"เคสหลัก",myth:"เข้าใจผิดบ่อย",story:"อีกมุมของเรื่อง",rule:"กติกาที่ต้องจำ",assess:"Assessment"};
-const WKS=[1,3];
+const WKS=[1,2,3,4,5];
 const monthOf=d=>DATA.filter(x=>x.m===d.m&&x.w).sort((a,b)=>a.w-b.w);
 
 // KPIs
-[[CLIPS.length,"คลิปตลอด 3 ปี"],[new Set(CLIPS.map(d=>d.cat)).size,"หัวข้อ · ตอนที่ติดกันไม่ซ้ำเรื่อง"],["อ. 17:00 น.","อังคารที่ 1 และ 3 · เริ่ม 3 พ.ย. 2569"],[DATA.filter(d=>d.kind==="assess").length,"รอบ CGR Awareness Assessment"]]
+[[CLIPS.length,"คลิปตลอด 3 ปี"],[new Set(CLIPS.map(d=>d.cat)).size,"หัวข้อ · ตอนที่ติดกันไม่ซ้ำเรื่อง"],["อ. 17:00 น.","ทุกวันอังคาร · เริ่ม 3 พ.ย. 2569"],[DATA.filter(d=>d.kind==="assess").length,"รอบ CGR Awareness Assessment"]]
   .forEach(([n,l])=>document.getElementById("kpis").append(el("div",{class:"kpi"},el("b",{text:n}),el("span",{text:l}))));
 
 [[GROUPS.length,"หมวด","จัดตามว่าเรื่องนี้ปกป้องใคร"],[GROUPS.reduce((a,g)=>a+g.cats.length,0),"กลุ่ม","แบ่งตามหัวข้อ/นโยบายที่เกี่ยวข้องในแต่ละหมวด"],[MAINS.length,"ธีม","ธีมละ 2 คลิป"],[CLIPS.length,"คลิป","สลับหัวข้อทุกตอน ตอนที่ติดกันไม่ซ้ำเรื่องเดียวกัน (EP1 เปิดตัวด้วย CG และจรรยาบรรณ)"]]
@@ -1253,7 +1325,7 @@ GROUPS.forEach(g=>{
     el("p",{class:"gmeta num",text:`${tot} ธีม · ${CLIPS.filter(d=>d.g===g.id).length} คลิป · ${Math.round(CLIPS.filter(d=>d.g===g.id).length/CLIPS.length*100)}% ของคลิปทั้งหมด`}),
     el("p",{class:"gprot"},el("b",{text:"ปกป้อง: "}),g.protects));
   g.cats.map(c=>[c,MAINS.filter(d=>d.cat===c).length]).sort((a,b)=>b[1]-a[1]).forEach(([c,n])=>{
-    const th=[...MAINS.filter(d=>d.cat===c),...CLIPS.filter(d=>d.cat===c&&d.kind==="special")].sort((a,b)=>a.date<b.date?-1:1);
+    const th=[...MAINS.filter(d=>d.cat===c),...CLIPS.filter(d=>d.cat===c&&d.kind==="special")].sort((a,b)=>a.ep-b.ep);
     const tl=el("div",{class:"thl"});
     th.forEach(d=>{
       const pair=PAIR.get(d);
@@ -1321,14 +1393,15 @@ function drawOv(){
   MONTHS.forEach((m,mi)=>{
     g.append(el("div",{class:"mh",text:m}));
     FYS.forEach(fy=>{
-      const mo=CLIPS.filter(x=>x.fy===fy&&x.mi===mi).sort((a,b)=>a.date<b.date?-1:1);
+      const mo=[...CLIPS,...NEXT].filter(x=>x.fy===fy&&x.mi===mi).sort((a,b)=>a.ep-b.ep);
       if(!mo.length){g.append(el("div"));return}
       const yr=mi<=1?fy:fy+1,as=DATA.find(x=>x.fy===fy&&x.mi===mi&&x.kind==="assess");
       const c=el("div",{style:"display:flex;flex-direction:column;gap:4px;min-width:0"});
-      mo.forEach((d,k)=>{const kick=d.fmt.includes("เปิดตัว");
+      mo.forEach((d,k)=>{if(d.next){c.append(el("div",{class:"ovc nx",title:`${EP(d)} · ${thS(d.pub)} · ตอนใหม่ (ยังไม่มีสตอรี่บอร์ด): ${d.topic}`},el("span",{class:"k",text:EP(d)+" · ตอนใหม่"}),el("span",{class:"tp",text:d.topic})));return}
+        const kick=d.fmt.includes("เปิดตัว");
         const b=el("button",{class:"ovc",style:`--c:${colorOf(d.cat)}`,title:`${m} ${yr}\n${EP(d)} · ${d.date_th.split(" · ")[0]}${LBL(d)?" · "+LBL(d):""}: ${d.topic}`,
           "aria-label":`${m} ${yr} ${EP(d)} ${kick?"คลิปเปิดตัว":shortCat(d.cat)}: ${d.topic}`},
-          el("span",{class:"k",text:EP(d)+" · "+(kick?"เปิดตัว: CG & CoC":shortCat(d.cat))}),el("span",{class:"tp",text:d.topic}));
+          el("span",{class:"k",text:EP(d)+" · "+(kick?"เปิดตัว: CG & CoC":shortCat(d.cat))},doneTag(d)),el("span",{class:"tp",text:d.topic}));
         if(k===0&&as)b.append(el("span",{class:"as",text:"Assessment"}));
         if(ovG!=="all"&&d.g!==ovG)b.classList.add("dim");
         b.addEventListener("click",()=>showScript(d.i));c.append(b)});
@@ -1341,7 +1414,7 @@ function drawOv(){
     GROUPS.forEach(gr=>{const n=ms.filter(d=>d.g===gr.id).length;if(n)bar.append(el("span",{style:`width:${n/ms.length*100}%;background:var(--${gr.id})`}))});
     g.append(bar);
   });
-  ov.append(g,el("p",{class:"ov-note",text:"แต่ละเดือนมี 2 คลิป (อังคารที่ 1 และ 3) คนละหัวข้อเสมอ · กดที่คลิปเพื่อเปิดสคริปต์"}));
+  ov.append(g,el("p",{class:"ov-note",text:"ปล่อยทุกวันอังคาร 17:00 น. ตอนที่ติดกันไม่ซ้ำหัวข้อ · กรอบเส้นประ = ตอนใหม่ที่ยังไม่มีสตอรี่บอร์ด · กดที่คลิปเพื่อเปิดสคริปต์"}));
 }
 document.querySelectorAll(".viewsw .vs").forEach(btn=>btn.addEventListener("click",()=>{
   document.querySelectorAll(".viewsw .vs").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));
@@ -1359,9 +1432,9 @@ function renderStatus(){
   const MON=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."],th=s=>{if(!s)return "";const[y,m,d]=s.split("-").map(Number);return `${d} ${MON[m-1]} ${String(y+543).slice(2)}`};
   const today=new Date(Date.now()+7*36e5).toISOString().slice(0,10),addD=(s,n)=>{const t=new Date(s+"T00:00:00Z");t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)};
   const days=s=>Math.round((new Date(s+"T00:00:00Z")-new Date(today+"T00:00:00Z"))/864e5);
-  const E=CLIPS.filter(d=>d.drama).slice().sort((a,b)=>a.date<b.date?-1:1),P=d=>d.prod||{},n=E.length,pub=E.filter(d=>P(d).publish==="done").length;
-  const due=(d,s)=>s[4]==null?null:addD(d.date,s[4]);
-  const health=d=>{const p=P(d);if((today>=addD(d.date,-3)&&p.approve!=="done")||(today>d.date&&p.publish!=="done"))return["bad","ล่าช้า"];
+  const E=CLIPS.filter(d=>d.drama).slice().sort((a,b)=>a.ep-b.ep),P=d=>d.prod||{},n=E.length,pub=E.filter(d=>P(d).publish==="done").length;
+  const due=(d,s)=>s[4]==null?null:addD(d.pub,s[4]);
+  const health=d=>{const p=P(d);if((today>=addD(d.pub,-3)&&p.approve!=="done")||(today>d.pub&&p.publish!=="done"))return["bad","ล่าช้า"];
     const late=STEPS.filter(s=>p[s[0]]!=="done"&&due(d,s)&&due(d,s)<today),blk=STEPS.filter(s=>p[s[0]]==="blocked");return late.length||blk.length?["warn","เสี่ยง"]:["ok","ตามแผน"]};
   const nextStep=d=>STEPS.find(s=>P(d)[s[0]]!=="done");
   const dot=h=>el("span",{class:"ps-dot "+h[0],title:h[1]});
@@ -1370,15 +1443,15 @@ function renderStatus(){
   document.getElementById("ps-fill").style.width=(pub/n*100)+"%";
   const nx=E.find(d=>P(d).publish!=="done");
   if(nx){const h=health(nx),s=nextStep(nx),dd=s&&due(nx,s);
-    document.getElementById("ps-next").replaceChildren(dot(h),` ${EP(nx)} · ${th(nx.date)} (อีก ${days(nx.date)} วัน) · ${nx.drama.title} · `,el("b",{text:h[1]}),s?` · ขั้นถัดไป: ${s[1]}`+(dd?` (ควรเสร็จ ${th(dd)})`:""):"");
+    document.getElementById("ps-next").replaceChildren(dot(h),` ${EP(nx)} · ${th(nx.pub)} (อีก ${days(nx.pub)} วัน) · ${nx.drama.title} · `,el("b",{text:h[1]}),s?` · ขั้นถัดไป: ${s[1]}`+(dd?` (ควรเสร็จ ${th(dd)})`:""):"");
     document.getElementById("ps-steps").replaceChildren(...STEPS.map(s=>{const v=P(nx)[s[0]]||"todo",dd=due(nx,s),late=v!=="done"&&dd&&dd<today;
       return el("li",{class:"ps-step "+v+(late?" late":"")},el("b",{text:s[1]}),el("span",{text:STW[v]+(dd?` · ${th(dd)}`:"")}))}));}
   else document.getElementById("ps-next").textContent="ครบทุกตอนแล้ว";
   const watch=E.map(d=>[d,health(d)]).filter(([d,h])=>h[0]!=="ok");
-  document.getElementById("ps-watch").replaceChildren(...(watch.length?watch.map(([d,h])=>{const s=nextStep(d);return el("li",{},dot(h),` ${EP(d)} · ${th(d.date)} · ${h[1]}`+(s?` · ค้างที่ ${s[1]}`:"")+(P(d).note?` · ${P(d).note}`:""))}):[el("li",{text:"ไม่มี ทุกตอนตามแผน"})]));
+  document.getElementById("ps-watch").replaceChildren(...(watch.length?watch.map(([d,h])=>{const s=nextStep(d);return el("li",{},dot(h),` ${EP(d)} · ${th(d.pub)} · ${h[1]}`+(s?` · ค้างที่ ${s[1]}`:"")+(P(d).note?` · ${P(d).note}`:""))}):[el("li",{text:"ไม่มี ทุกตอนตามแผน"})]));
   const todo=SETUP.filter(r=>r[2]!=="done");
   document.getElementById("ps-todo").replaceChildren(...(todo.length?todo.map(r=>el("li",{},r[1],r[3]?el("span",{class:"muted",text:" · ภายใน "+th(r[3])}):null)):[el("li",{text:"ไม่มี"})]));
-  document.getElementById("ps-all").replaceChildren(...E.map(d=>{const h=health(d),s=nextStep(d);return el("tr",{},el("td",{text:EP(d)}),el("td",{text:th(d.date)}),el("td",{text:d.drama.title}),el("td",{},dot(h),` ${h[1]}`),el("td",{text:s?`${s[1]} (${STW[P(d)[s[0]]||"todo"]})`:"ครบ"}),el("td",{class:"muted",text:P(d).note||""}))}));
+  document.getElementById("ps-all").replaceChildren(...E.map(d=>{const h=health(d),s=nextStep(d);return el("tr",{},el("td",{text:EP(d)}),el("td",{text:th(d.pub)}),el("td",{text:d.drama.title}),el("td",{},dot(h),` ${h[1]}`),el("td",{text:s?`${s[1]} (${STW[P(d)[s[0]]||"todo"]})`:"ครบ"}),el("td",{class:"muted",text:P(d).note||""}))}));
   document.getElementById("ps-def").replaceChildren(...STEPS.map((s,k)=>el("tr",{},el("td",{text:String(k+1)}),el("td",{text:s[1]}),el("td",{text:s[2]}),el("td",{text:s[3]}),el("td",{text:s[4]==null?"ก่อนเริ่มผลิต":s[4]===0?"วันออกอากาศ":(s[4]>0?"D+":"D")+s[4]}))));
 }
 renderStatus();
@@ -1390,23 +1463,24 @@ function drawCal(){
   FYS.filter(fy=>fYear==="all"||fy===fYear).forEach(fy=>{
     const blk=el("div",{class:"yr"});
     blk.append(el("div",{class:"yr-h"},el("b",{text:YL(fy)}),el("span",{text:`${YR(fy)} · ${CLIPS.filter(x=>x.fy===fy).length} คลิป`})));
-    blk.append(el("div",{class:"tl-head"},el("div",{text:"เดือน / ปี"}),...WKS.map(w=>el("div",{},el("b",{text:"อังคารที่ "+w})," · ไม่เกิน 3 นาที"))));
+    blk.append(el("div",{class:"tl-head"},el("div",{text:"เดือน / ปี"}),...WKS.map(w=>el("div",{},el("b",{text:"อังคารที่ "+w})))));
     MONTHS.forEach((m,mi)=>{
-      const items=DATA.filter(d=>d.fy===fy&&d.mi===mi);
+      const items=[...DATA,...NEXT].filter(d=>d.fy===fy&&d.mi===mi);
       if(!items.length)return;
       const yr=mi<=1?fy:fy+1;
       const date=el("div",{class:"tl-date"},el("span",{class:"mm",text:m}),el("span",{class:"yy",text:String(yr)}));
       const as=items.find(d=>d.kind==="assess");
       if(as){const b=el("button",{class:"as",text:"CGR Awareness Assessment"});b.addEventListener("click",()=>openRow(as));date.append(b)}
       const off=items.find(x=>x.off);if(off)date.append(el("span",{class:"off",text:`${off.off.replace(/ \d{4}$/,"")} เว้น`}));
-      const sp=items.find(x=>x.w===5&&+x.date.slice(8,10)>28);if(sp){const bt=el("button",{class:"clip micro sp",style:`--c:${colorOf(sp.cat)}`,"data-g":sp.g,"data-k":sp.kind},el("span",{class:"dt",text:EP(sp)+" · "+sp.date_th.split(" · ")[0].replace(/ \d{4}$/,"")}),el("span",{class:"ct",text:"คลิปพิเศษ · อังคารที่ 5"}),el("span",{text:sp.topic}));bt.addEventListener("click",()=>showScript(sp.i));date.append(bt)}
+      const sp=null;if(sp){const bt=el("button",{class:"clip micro sp",style:`--c:${colorOf(sp.cat)}`,"data-g":sp.g,"data-k":sp.kind},el("span",{class:"dt",text:EP(sp)+" · "+sp.date_th.split(" · ")[0].replace(/ \d{4}$/,"")}),el("span",{class:"ct",text:"คลิปพิเศษ · อังคารที่ 5"}),el("span",{text:sp.topic}));bt.addEventListener("click",()=>showScript(sp.i));date.append(bt)}
       const row=el("div",{class:"tl-row"},date);
       WKS.forEach(w=>{
-        const d=items.find(x=>x.date&&Math.ceil(+x.date.slice(8,10)/7)===w);const cell=el("div",{class:"tl-cell"});
-        if(d){
-          const b=el("button",{class:"clip "+d.cls,style:`--c:${colorOf(d.cat)}`,"data-g":d.g,"data-k":d.kind,"aria-label":`${m} ${yr} สัปดาห์ที่ ${w} ${d.topic}`},
+        const d=items.find(x=>x.pub&&Math.ceil(+x.pub.slice(8,10)/7)===w);const cell=el("div",{class:"tl-cell"});
+        if(d&&d.next)cell.append(el("div",{class:"clip nx","data-id":d.id,tabindex:"-1"},el("span",{class:"dt"},el("b",{class:"ep",text:EP(d)}),thS(d.pub)),el("span",{class:"ct",text:"ตอนใหม่ · ยังไม่มีสตอรี่บอร์ด"}),el("span",{text:d.topic})));
+        else if(d){
+          const b=el("button",{class:"clip "+d.cls,"data-id":d.date,style:`--c:${colorOf(d.cat)}`,"data-g":d.g,"data-k":d.kind,"aria-label":`${m} ${yr} สัปดาห์ที่ ${w} ${d.topic}`},
             el("span",{class:"wkl",text:`อังคารที่ ${w}`+(LBL(d)?" · "+LBL(d):"")}),
-            el("span",{class:"dt"},el("b",{class:"ep",text:EP(d)}),d.date_th.split(" · ")[0].replace(/ \d{4}$/,""),d.holiday?el("span",{class:"hol",text:d.holiday}):null),
+            el("span",{class:"dt"},el("b",{class:"ep",text:EP(d)}),d.date_th.split(" · ")[0].replace(/ \d{4}$/,""),d.holiday?el("span",{class:"hol",text:d.holiday}):null,doneTag(d)),
             LBL(d)?el("span",{class:"ct",text:LBL(d)}):null,el("span",{text:d.topic.replace(/^(เข้าใจผิดบ่อย|กติกาที่ต้องจำ):\s*/,"")}));
           b.addEventListener("click",()=>showScript(d.i));cell.append(b);
         }
@@ -1433,7 +1507,7 @@ function render(){
   chips("yearf",[["all",yl("ทั้ง 3 ปี",`พ.ย. ${FYS[0]} – ต.ค. ${FYS[FYS.length-1]+1}`)],...FYS.map(f=>[f,yl(YL(f),YR(f))])],()=>fYear,v=>fYear=v);
   chips("fmtf",[["all","ทุกรูปแบบ"],["special","คลิปพิเศษ"],["assess","Assessment"]],()=>fFmt,v=>fFmt=v);
   const list=document.getElementById("list");list.innerHTML="";
-  const rows=DATA.filter(d=>(fYear==="all"||d.fy===fYear)&&(fFmt==="all"||d.kind===fFmt)&&(ovG==="all"||d.g===ovG||d.kind==="assess"));
+  const rows=DATA.filter(d=>(fYear==="all"||d.fy===fYear)&&(fFmt==="all"||d.kind===fFmt)&&(ovG==="all"||d.g===ovG||d.kind==="assess")).sort((a,b)=>sortKey(a)<sortKey(b)?-1:1);
   rows.forEach(d=>{
     const s=el("summary",{style:`--c:${colorOf(d.cat)}`},el("span",{class:"m"},d.m,el("small",{text:d.date_th?(d.ep?EP(d)+" · ":"")+d.date_th.split(" · ")[0]:d.slot})),el("span",{class:"stripe"}),
       el("span",{class:"t"},el("small",{text:d.cat}),d.topic),
@@ -1487,7 +1561,7 @@ const CS=(function(){
    {l:"พี่บัญชี",per:{"k": "ละเอียด อบอุ่น เป็นเหมือนแม่ของออฟฟิศ", "f": "ไว้ใจคนที่รู้จักมานาน เกรงใจ", "q": "“พี่ทำงานกับเขามาสิบปีแล้วนะ”", "gr": "เรียนรู้ว่าความไว้ใจกับการตรวจสอบไปด้วยกันได้", "gag": "แปะโน้ต “สิบปีก็ยังต้องเทียบราคา” ไว้ข้างจอ", "lab": "พี่จัดซื้อ · พี่การเงิน · พี่วางแผนผลิต · พี่ Audit", "n": "ตัวเอก 11 ตอน"},m:"หญิง · 51 · บัญชีและจัดซื้ออาวุโส (เป็น พี่จัดซื้อ / พี่การเงิน ฯลฯ ในบางตอน)",c:"#d98aa6",col:"ชมพูพาสเทล",look:"ผมสั้นดัดลอน แว่นสายตาห้อยสร้อยลูกปัด หน้าอบอุ่นแบบแม่ของออฟฟิศ",wear:"คาร์ดิแกนสีชมพูพาสเทลทับเสื้อขาว กางเกงสแล็กสีกรม",props:"แฟ้มสีชมพู กล่องขนมแบ่งเพื่อน",face:"ยิ้มใจดี · เกรงใจ · มั่นใจ",
     p:"A fictional Thai woman, 51, warm motherly face, short permed black hair, reading glasses on a beaded chain, pastel-pink cardigan over a white blouse, navy trousers, holding a tablet in a pink case.",t:"the senior accountant: Thai woman, 51, short permed hair, reading glasses on a beaded chain, pastel-pink cardigan, tablet in a pink case"},
    {l:"น้องใหม่ → พี่ดิจิทัล",per:{"k": "ฉลาด ไว ช่างถาม ชอบลองเครื่องมือใหม่", "f": "ใช้ทางลัดด้วยเทคโนโลยีโดยไม่คิดเรื่องข้อมูล", "q": "“เดี๋ยวให้ AI ช่วย”", "gr": "จากเด็กใหม่ที่ต้องถาม กลายเป็นพี่เลี้ยงของน้องใหม่ในปีที่ 3", "gag": "เปลี่ยนชื่อโฟลเดอร์เป็น “ถามพี่ Compliance ก่อน”", "lab": "น้องวิศวกร · น้อง IT · น้อง HR · น้องธุรการ · พี่วิศวกร · พี่ประสานงาน · พี่ธุรการ · พี่การตลาด · หัวหน้าทีม", "n": "ตัวเอก 9 ตอน"},m:"หญิง · 24 · พนักงานใหม่ฝ่ายดิจิทัล (ปีที่ 3 เป็นพี่เลี้ยง)",c:"#5bb5a2",col:"มินต์",look:"ผมดำตรงมัดหางม้า หน้าตาสดใส ตาไว ช่างสังเกต",wear:"เสื้อเชิ้ตสีมินต์ กางเกงสแล็กสีดำ รองเท้าผ้าใบขาว ปีที่ 3 เพิ่มเบลเซอร์สีเทาอ่อน",props:"แล็ปท็อปติดสติกเกอร์ โพสต์อิทมีสติกเกอร์แมว",face:"สงสัย · ตื่นเต้น · ยิ้มภูมิใจ",
-    p:"A fictional Thai woman, 24, bright curious eyes, straight black hair in a high ponytail, mint-green button-up shirt, black trousers, white sneakers, holding a laptop covered with small stickers.",t:"the new hire: Thai woman, 24, black high ponytail, mint-green shirt, black trousers, white sneakers, sticker-covered laptop"},
+    p:"A fictional Thai woman, 24, bright curious eyes, straight black hair in a high ponytail, mint-green button-up shirt, black trousers, plain all-white canvas sneakers, holding a laptop covered with small stickers.",t:"the new hire: Thai woman, 24, black high ponytail, mint-green shirt, black trousers, white canvas sneakers, sticker-covered laptop"},
    {l:"พี่ HR",per:{"k": "อารมณ์ดี รู้จักทุกคนในบริษัท เป็นที่ปรึกษาทั้งเรื่องงานและเรื่องชีวิต", "f": "อยากช่วยคนจนเผลอเปิดเผยข้อมูลส่วนตัว หรือเร่งเรื่องจนข้ามขั้นตอน", "q": "“เรื่องคน พี่จัดให้”", "gr": "ปีที่ 3 รักษาความลับเรื่องร้องเรียนและข้อมูลสุขภาพ กลายเป็นคนที่ทุกคนไว้ใจเรื่องข้อมูล", "gag": "รดน้ำต้นไม้บนโต๊ะที่ตั้งชื่อว่า “น้องนโยบาย”", "lab": "ใช้ป้ายนี้ทุกตอน", "n": "ตัวเอก 2 ตอน · ร่วมแสดง 5 ตอน"},m:"ชาย · 37 · ฝ่ายทรัพยากรบุคคล",c:"#2a5fc4",col:"น้ำเงิน (โปโลบริษัท) + ดำ",look:"ร่างท้วม ผมหวีแสกข้างเรียบร้อย หน้ายิ้มแย้ม",wear:"เสื้อโปโลสีน้ำเงินของบริษัท กางเกงสแล็กสีดำ",props:"กระถางต้นไม้เล็กบนโต๊ะ (น้องนโยบาย) คู่มือ HR",face:"อารมณ์ดี · ตั้งใจรับฟัง · จริงจังเรื่องความลับ",
     p:"A fictional Thai man, 37, slightly chubby, neat side-parted black hair, friendly smile, royal-blue company polo shirt without logo, black trousers, holding a small potted plant.",t:"the HR officer: Thai man, 37, slightly chubby, neat side part, royal-blue company polo, black trousers, small potted plant"},
    {l:"น้องเซลส์",per:{"k": "กระตือรือร้น อยากพิสูจน์ตัวเอง", "f": "เอางานหรือข้อมูลจากที่เก่ามาใช้โดยไม่คิดว่าเป็นของใคร", "q": "–", "gr": "ปีที่ 1 เรียนรู้ว่าข้อมูลของบริษัทเก่าใช้ไม่ได้ ปีที่ 2 รู้ว่างานที่ทำให้บริษัทเอาไปไม่ได้เมื่อลาออก", "gag": "ผูกเชือกรองเท้าหนังคู่ใหม่ แล้ววิ่งตามทีมไปประชุม", "lab": "น้องเซลส์ · น้องวิศวกร", "n": "ตัวเอก 2 ตอน (พ.ค. 70 · ต.ค. 71)"},m:"ชาย · 31 · เซลส์ใหม่ ย้ายมาจากบริษัทอื่น (ตัวละครหมุนเวียน)",c:"#7fb3e0",col:"ฟ้า + เทาเข้ม",look:"ผอมสูง หน้ายาว กรามชัด ผิวแทนนิด ๆ แว่นกรอบโลหะทรงเหลี่ยม ผมทำสีน้ำตาลหม่น หวีเสยแสกข้าง เคราบาง ๆ ที่คาง ท่าทางมั่นใจ นาฬิกาสายเงิน",wear:"เสื้อเชิ้ตสีฟ้าแขนยาว ใส่ในกางเกง เข็มขัดดำ กางเกงสแล็กสีเทาเข้มเข้ารูป รองเท้าหนังสีน้ำตาลคู่ใหม่",props:"กระเป๋าเอกสารหนังสีดำ มือถือ",face:"มั่นใจเกินตัว · ลังเล · รู้สึกผิด",
@@ -1650,7 +1724,9 @@ function renderSB(d){
   const mode=el("div",{class:"sb-ver sb-mode",role:"group","aria-label":"เลือกมุมมอง"});
   [["table","สตอรีบอร์ด"],["flow","Prompt สำหรับ Flow"]].forEach(([k,l])=>{const b=el("button",{type:"button","aria-pressed":String((drama&&V.fl?sbMode:"table")===k),text:l});b.disabled=k==="flow"&&!(drama&&V.fl);if(b.disabled)b.title=d.drama?"ตอนนี้ยังไม่มีคำสั่ง":"มีเฉพาะเวอร์ชันละคร \"ชั้น 12\"";b.addEventListener("click",()=>{if(sbMode===k)return;sbMode=k;box.replaceWith(renderSB(d))});mode.append(b)});
   const box=el("div",{class:"sb"+(drama?" drama":"")},el("div",{class:"sb-h"},el("h3",{text:"โครงสร้างเนื้อหา"}),el("div",{class:"sb-sw"},d.drama?mode:ver)),el("details",{class:"sb-metaw"},el("summary",{text:"▸ ข้อมูลตอน · ความยาว ตัวละคร เคสจริงที่อ้างอิง"}),meta));
-  const F=[["visual","ภาพ"],["screen","Keyword บนจอ"],["audio","เสียง"]];
+  // review 8 พ.ย. 2569: drama storyboard shows only scene order + speech/narration
+  const F=drama?[["audio","เสียง"]]:[["visual","ภาพ"],["screen","Keyword บนจอ"],["audio","เสียง"]];
+  if(drama){box.classList.add("hide-visual","hide-screen");sbShow.clear();sbShow.add("audio")}
   const fb=el("div",{class:"sb-filter",role:"group","aria-label":"เลือกคอลัมน์ที่จะแสดงและคัดลอก"},el("span",{class:"muted",text:"แสดง:"}));
   const apply=()=>{F.forEach(([k])=>box.classList.toggle("hide-"+k,!sbShow.has(k)));fb.querySelectorAll("button[data-f]").forEach(x=>x.setAttribute("aria-pressed",String(sbShow.has(x.dataset.f))))};
   F.forEach(([k,l])=>{const x=el("button",{class:"chip f-"+k,"data-f":k,text:l});x.addEventListener("click",()=>{if(sbShow.has(k)&&F.filter(([q])=>sbShow.has(q)).length>1)sbShow.delete(k);else sbShow.add(k);apply()});fb.append(x)});
@@ -1661,7 +1737,8 @@ function renderSB(d){
   fb.append(el("span",{class:"sp"}),edb,cp);
   if(SAVED[d.i])box.append(el("p",{class:"sbe-saved",text:`บันทึกขึ้น Git แล้ว (${SAVED[d.i]} น.) · หน้าเว็บบน GitHub อัปเดตภายใน 1–2 นาที`}));
   if(drama&&V.fl&&sbMode==="flow"){box.append(renderFlow(d));return box}
-  box.append(fb);apply();
+  if(drama){fb.querySelectorAll("button.chip").forEach(b=>b.remove());fb.querySelector(".muted").remove()}
+  box.append(fb);apply();if(drama)box.classList.add("hide-visual","hide-screen");
   const AI=drama&&typeof FLW!=="undefined"?FLW.audioInfo(d):null;
   s.parts.forEach((p,k)=>{
     const a=p.scenes[0].no,z=p.scenes[p.scenes.length-1].no;
@@ -1719,9 +1796,10 @@ function renderSB(d){
     gov:"a Thai government service counter: queue desks, plastic chairs, fluorescent light, no readable signs",
     desk:"a light wood office desk on the 12th floor"};
   const SFX={office:"soft office ambience, quiet keyboard clicks, air-conditioning hum",glass:"quiet meeting-room ambience, muffled office beyond the glass",coffee:"coffee-corner ambience, espresso machine hum, cups clinking",lift:"elevator-lobby ambience",lobby:"lobby ambience, footsteps on stone",exec:"quiet office ambience, clock ticking",board:"quiet boardroom ambience",wh:"warehouse ambience, distant forklift beeps",site:"construction-site ambience, distant hammering and machinery",plant:"factory-floor ambience, steady machine hum",lab:"quiet lab ambience, soft instrument beeps",yard:"outdoor ambience, distant traffic, a truck engine idling",car:"muffled street traffic outside the car",rest:"restaurant chatter, cutlery",home:"quiet evening at home, a ceiling fan",sitebox:"site-office ambience, a standing fan whirring, distant machinery",hotel:"conference coffee-break chatter, cups and saucers",cafe:"coffee-shop chatter, cups clinking, soft espresso hiss",street:"birds, a distant motorbike, a quiet neighbourhood",breakroom:"quiet break-room ambience, a water cooler bubbling",carpark:"car-park ambience, a distant engine starting",expo:"trade-show crowd ambience",assoc:"quiet meeting-room murmur, a projector fan",itroom:"server fans humming, keyboard clicks",client:"quiet meeting-room ambience",gov:"busy service-counter ambience, a queue-number chime",desk:"soft office ambience"};
-  const CAM={wide:["tall vertical wide shot showing the full figures from head to toe with the room rising above them","tall vertical wide shot with a slow, gentle push-in"],full:["full-body shot from head to toe filling the tall frame","full-body shot filling the tall frame, static camera"],med:["medium shot from the waist up at eye level, the subject filling the tall frame","medium shot at eye level, subject filling the tall frame, subtle handheld movement"],two:["two-shot staged in depth, one person slightly behind the other so both faces fit the tall frame","two-shot staged in depth so both faces fit the tall frame, static camera with a slight drift"],cu:["close-up of the head and shoulders filling the tall frame, shallow depth of field","close-up of the head and shoulders filling the tall frame, very slow push-in"],ecu:["extreme close-up framed vertically","extreme close-up framed vertically, static camera"],ots:["over-the-shoulder shot framed tall, the near shoulder along the lower edge","over-the-shoulder shot framed tall with a slow drift"],ins:["vertical insert close-up on hands and objects, shallow depth of field","vertical insert close-up with a slow push-in on the detail"],trk:["medium-wide shot framed tall, the walking characters mid-stride and anyone they are heading to already in place","smooth tracking shot that follows only the people who are walking; anyone they walk up to is already in place from the first frame and stays there"],high:["high-angle shot looking down, framed tall","high-angle shot with a slow crane down, framed tall"],pull:["tall close shot that will widen","the camera starts close, then pulls back and rises to reveal the wider space in a tall frame"],pov:["vertical point-of-view shot","handheld vertical point-of-view shot"]};
-  const LOOK={c:"Thai woman, 39, shoulder-length straight black bob, thin round gold-rimmed glasses, navy blazer over a white blouse, black slacks",h:"Thai man, 43, sturdy build, very short crew cut greying at the temples, white short-sleeve shirt with pens in the breast pocket, black trousers",f:"Thai man, 34, tanned skin, short slightly messy black hair, cheerful wide smile, royal-blue polo shirt without logo, black cargo trousers, safety boots",s:"Thai woman, 29, long wavy dark-brown hair in a half-up style, coral blouse, cream pencil skirt",a:"Thai woman, 51, warm motherly face, short permed black hair, reading glasses on a beaded chain, pastel-pink cardigan over a white blouse",n:"Thai woman, 24, bright curious eyes, straight black hair in a high ponytail, mint-green button-up shirt, black trousers, white sneakers",r:"Thai man, 37, slightly chubby, neat side-parted black hair, friendly smile, royal-blue company polo shirt without logo, black trousers",j:"Thai man, 31, lean build, long narrow face with a sharp jawline and high cheekbones, slightly tanned skin, thin metal-rimmed rectangular glasses, ash-brown dyed hair slicked back with a neat side part, light neat stubble on the chin, confident grin, thin silver wristwatch, neatly pressed sky-blue long-sleeve shirt tucked in, black belt, slim charcoal-grey trousers, brand-new brown leather shoes",p:"Thai man, 21, fair skin, Thai-Chinese features with single-lidded eyes, boyish friendly face, easy smile, very short buzz-cut black hair cropped almost to the scalp, no glasses, white button-up shirt neatly tucked into black trousers with a black belt, sleeves neatly rolled to the elbows, white sneakers, black backpack"};
+  const CAM={wide:["tall vertical wide shot showing the full figures from head to toe with the space rising above them","tall vertical wide shot with a slow, gentle push-in"],full:["full-body shot from head to toe filling the tall frame","full-body shot filling the tall frame, static camera"],med:["medium shot from the waist up at eye level, the subject filling the tall frame","medium shot at eye level, subject filling the tall frame, subtle handheld movement"],two:["two-shot staged in depth, one person slightly behind the other so both faces fit the tall frame","two-shot staged in depth so both faces fit the tall frame, static camera with a slight drift"],cu:["close-up of the head and shoulders filling the tall frame, shallow depth of field","close-up of the head and shoulders filling the tall frame, very slow push-in"],ecu:["extreme close-up framed vertically","extreme close-up framed vertically, static camera"],ots:["over-the-shoulder shot framed tall, the near shoulder along the lower edge","over-the-shoulder shot framed tall with a slow drift"],ins:["vertical insert close-up on hands and objects, shallow depth of field","vertical insert close-up with a slow push-in on the detail"],trk:["medium-wide shot framed tall, the walking characters mid-stride and anyone they are heading to already in place","smooth tracking shot that follows only the people who are walking; anyone they walk up to is already in place from the first frame and stays there"],high:["high-angle shot looking down, framed tall","high-angle shot with a slow crane down, framed tall"],pull:["tall close shot that will widen","the camera starts close, then pulls back and rises to reveal the wider space in a tall frame"],pov:["vertical point-of-view shot","handheld vertical point-of-view shot"]};
+  const LOOK={c:"Thai woman, 39, shoulder-length straight black bob, thin round gold-rimmed glasses, navy blazer over a white blouse, black slacks",h:"Thai man, 43, sturdy build, very short crew cut greying at the temples, white short-sleeve shirt with pens in the breast pocket, black trousers",f:"Thai man, 34, tanned skin, short slightly messy black hair, cheerful wide smile, royal-blue polo shirt without logo, black cargo trousers, safety boots",s:"Thai woman, 29, long wavy dark-brown hair in a half-up style, coral blouse, cream pencil skirt",a:"Thai woman, 51, warm motherly face, short permed black hair, reading glasses on a beaded chain, pastel-pink cardigan over a white blouse",n:"Thai woman, 24, bright curious eyes, straight black hair in a high ponytail, mint-green button-up shirt, black trousers, white canvas sneakers",r:"Thai man, 37, slightly chubby, neat side-parted black hair, friendly smile, royal-blue company polo shirt without logo, black trousers",j:"Thai man, 31, lean build, long narrow face with a sharp jawline and high cheekbones, slightly tanned skin, thin metal-rimmed rectangular glasses, ash-brown dyed hair slicked back with a neat side part, light neat stubble on the chin, confident grin, thin silver wristwatch, neatly pressed sky-blue long-sleeve shirt tucked in, black belt, slim charcoal-grey trousers, brand-new brown leather shoes",p:"Thai man, 21, fair skin, Thai-Chinese features with single-lidded eyes, boyish friendly face, easy smile, very short buzz-cut black hair cropped almost to the scalp, no glasses, white button-up shirt neatly tucked into black trousers with a black belt, sleeves neatly rolled to the elbows, white sneakers, black backpack"};
   const GEAR={site:", wearing a white safety helmet, a high-visibility vest and safety boots",plant:", wearing a white safety helmet, a high-visibility vest and safety boots",yard:", wearing a white safety helmet, a high-visibility vest and safety boots",wh:", wearing a high-visibility vest"};
+  const gearOf=l=>GEAR[l]||(typeof l==="string"&&/^~(?:the |a |an )?(?:[\w-]+ ){0,4}(?:solar farm|construction site|rooftop|transformer yard|substation)/i.test(l)?GEAR.site:"");
   const MOVE={cu:"moves in to a close-up",ecu:"moves in to an extreme close-up",ins:"moves in to a close-up",med:"settles on a medium shot",two:"settles on a two-shot",ots:"moves behind one shoulder",wide:"pulls back to a wide view",full:"pulls back to a full-body view",pull:"pulls back and rises",trk:"tracks alongside",high:"rises to a high angle",pov:"shifts to a point-of-view angle"};
   const ALT={wide:"med",trk:"med",pull:"med",high:"med",full:"med",med:"cu",two:"cu",ots:"cu",pov:"cu",cu:"med",ins:"med",ecu:"med"};
   const CLOOK="Colour look (identical in every still and every video of the series): natural daylight colour, neutral white balance around 5200K with only a slight warm tint, soft even contrast, gentle highlights, natural skin tones, medium saturation, no teal-orange grading, no heavy filter, no film grain, no vignette, clean digital-cinema look.";
@@ -1741,12 +1819,13 @@ function renderSB(d){
     const role0=k=>k in CH?(ROLE[F.lab[k]]||F.lab[k]||"a colleague"):(F.x[k]?F.x[k][0]:"a colleague");
     const role=k=>FLMODE==="chars"&&k in CH?"@"+FCH[k].h:role0(k);
     const y=d.date<"2027-11"?1:d.date<"2028-11"?2:3;
-    const look=(k,loc)=>{if(k in CH){let l=LOOK[k];if(k==="n"&&y>1)l=l.replace("Thai woman, 24","Thai woman, "+(23+y))+(y3?", now with a light-grey blazer over the mint-green shirt":"");return l+(GEAR[loc]||((k==="f"||k==="h")&&loc?", no safety vest and no helmet":""))}return F.x[k]?F.x[k][1]:""};
+    const look=(k,loc)=>{if(k in CH){let l=LOOK[k];if(k==="n"&&y>1)l=l.replace("Thai woman, 24","Thai woman, "+(23+y))+(y3?", now with a light-grey blazer over the mint-green shirt":"");return l+(gearOf(loc)||((k==="f"||k==="h")&&loc?", no safety vest and no helmet":""))}return F.x[k]?F.x[k][1]:""};
     const fill=t=>t.replace(/\{(\w+)\}/g,(m,k)=>role(k)).replace(/(^|[.!?]\s+)(the|a|an) /g,(m,p,w)=>p+cap(w)+" ");
     const thLab=k=>k in CH?F.lab[k]:(Object.keys(F.sp).find(w=>F.sp[w][0]===k)||(F.x[k]?cap(F.x[k][0].replace(/^(the|a|an) /,"")):k));
     return {F,role,role0,look,fill,thLab,y3};
   }
-  const KBX={"2026-11-17":[15]};   // review 8 พ.ย. 2569: narration shots forced to still + 360p audio (Flow credits)
+  const KBX={"2026-11-17":[15]};
+  const KBSET={"2027-05-04":[6,8,14]};   // review 22 พ.ย. 2569: exact still + clip-audio shots chosen at the edit (overrides the narration rule)   // review 8 พ.ย. 2569: narration shots forced to still + 360p audio (Flow credits)
   function shots(d,V,s,o,C){
     const [a,b]=s.time.split("–"),dur=Math.max(1,sec(b)-sec(a));
     const DC=(s.audio||[]).filter(([w])=>!w.includes("ผู้บรรยาย")).reduce((n,[w,x])=>n+clean(x).replace(/\s/g,"").length,0);
@@ -1764,7 +1843,8 @@ function renderSB(d){
       if(i<0){B=[B[0],B[B.length-1]];break}
       B=[...B.slice(0,i),[B[i][0],B[i][1],B[i][2].replace(/[.\s]*$/,".")+" "+thenCam(B[i+1]),stOf(B[i])],...B.slice(i+2)]}
     const NLIM=o.np?MAXC*1.15:MAXC;   // a scene marked n:1+ keeps one clip even if its narration runs ~15% over
-    const N=Math.min(2,o.n&&NC<=NLIM*o.n?Math.min(o.n,B.length)||1:B.length===1&&(dur<=10||(!DC&&dur<=12))&&DC<=MAXC&&NC<=MAXC?1:Math.max(B.length,Math.ceil(dur/10),B.length===1&&DC>MAXC?2:1,Math.ceil(NC/MAXC))),len=o.n||N===1?Math.min(10,dur/N):dur/N;   // a merged narration scene of 11-12 s holds its last frame for the rest
+    const SYS=paceOn(d)?(s.audio||[]).reduce((n,[w,x])=>n+sylOf(clean(x)),0):99;   // review 17 พ.ย. 2569: with the pace lock a one-beat scene up to 38 syllables stays one 10 s clip
+    const N=paceOn(d)&&B.length===1&&SYS<=38?1:Math.min(2,o.n&&NC<=NLIM*o.n?Math.min(o.n,B.length)||1:B.length===1&&(dur<=10||(!DC&&dur<=12))&&DC<=MAXC&&NC<=MAXC?1:Math.max(B.length,Math.ceil(dur/10),B.length===1&&DC>MAXC?2:1,Math.ceil(NC/MAXC))),len=o.n||N===1?Math.min(10,dur/N):dur/N;   // a merged narration scene of 11-12 s holds its last frame for the rest
     const B2=o.n&&B.length>N?B.slice(0,N):B;
     let S=[];
     for(let k=0;k<N;k++){
@@ -1788,14 +1868,14 @@ function renderSB(d){
       split(e.x,use.length).forEach((t,j)=>{if(t)S[use[j]].say.push({w:e.w,id,th:m?m[1]:0,t,to})});
       ptr=use[use.length-1];
     });
-    if(S.some(x=>nch(x.say)>MAXC))S=pack2(S);   // speech that overflows a clip is rebalanced across the (at most) two shots
+    if(!(paceOn(d)&&S.length===1&&SYS<=38)&&S.some(x=>nch(x.say)>MAXC))S=pack2(S);   // speech that overflows a clip is rebalanced across the (at most) two shots
     const bal=(t,n)=>{const w=t.split(" "),tot=t.replace(/\s/g,"").length,G=[[]];let acc=0;w.forEach(x=>{if(G.length<n&&G[G.length-1].length&&acc+x.length/2>=tot*G.length/n)G.push([]);G[G.length-1].push(x);acc+=x.length});while(G.length<n)G.push([]);return G.map(g=>g.join(" "))};
     if(narr.length){let P=narr.length===S.length&&S.length>1?narr.map(e=>e.x):split(narr.map(e=>e.x).join(" "),S.length);
       if(P.some(t=>t&&t.replace(/\s/g,"").length>MAXC))P=bal(narr.map(e=>e.x).join(" "),S.length);   // keep every shot's narration within one clip
       P.forEach((t,k)=>{if(t)S[k].say.push({narr:1,t})})}   // one narrator line per shot when the script gives exactly that many
     S.forEach(x=>{const dc=x.say.filter(y=>!y.narr).reduce((n,y)=>n+y.t.replace(/\s/g,"").length,0),nc=x.say.filter(y=>y.narr).reduce((n,y)=>n+y.t.replace(/\s/g,"").length,0);
       if(nc&&dc+nc>NLIM){x.say=x.say.filter(y=>!y.narr);x.narrOut=1}});
-    S.forEach(x=>{x.phone=PHONE.test(s.visual);x.chars=x.say.reduce((n,y)=>n+y.t.replace(/\s/g,"").length,0);x.len=Math.max(x.len,x.chars/CPS)*LENK;x.gen=gen(x.len);x.kb=x.say.length>0&&x.say.every(y=>y.narr)&&((KBX[d.date]||[]).includes(s.no)||x.cam==="ins"||!x.ids.some(k=>"chfsanrjp".includes(k)&&k.length===1));x.say.forEach(y=>{y.ph=!DUB&&x.phone&&!y.narr&&!y.th&&!x.ids.includes(y.id)});x.img=imgPrompt(x.st0?Object.assign({},x,x.st0):x,o,C);x.vid=vidPrompt(x,o,C);x.pv=phonePrompt(x,C)});
+    S.forEach(x=>{x.phone=PHONE.test(s.visual);x.chars=x.say.reduce((n,y)=>n+y.t.replace(/\s/g,"").length,0);x.len=Math.max(x.len,x.chars/CPS)*LENK;if(!["2026-11-03","2026-11-17","2026-12-01"].includes(d.date)&&x.say.length)x.len=Math.max(x.len,9.4);x.gen=gen(x.len);if(paceOn(d)&&x.say.length){x.pace=pace(x);x.gen=x.pace.g;x.len=x.gen}   /* review 16 พ.ย. 2569: EP4 on, every spoken shot is a full 10 s clip (≈2:15–2:30 per episode, unhurried Thai) */x.kb=KBSET[d.date]?KBSET[d.date].includes(s.no):x.say.length>0&&x.say.every(y=>y.narr)&&((KBX[d.date]||[]).includes(s.no)||x.cam==="ins"||!x.ids.some(k=>"chfsanrjp".includes(k)&&k.length===1));x.say.forEach(y=>{y.ph=!DUB&&x.phone&&!y.narr&&!y.th&&!x.ids.includes(y.id)});x.serious=isSerious(x,s);if(x.serious){x.t=noSmile(x.t);if(x.st0&&x.st0.t)x.st0=Object.assign({},x.st0,{t:noSmile(x.st0.t)})}x.img=imgPrompt(x.st0?Object.assign({},x,x.st0):x,o,C);x.vid=vidPrompt(x,o,C);x.pv=phonePrompt(x,C)});
     return S;
   }
   const MAXC=110, CPS=11;
@@ -1803,10 +1883,21 @@ function renderSB(d){
   const EPMAX=175;
   // review 3 พ.ย. 2569: Flow mispronounces Thai with abbreviations, digits and English — the prompt gets the line as it should be spoken; subtitles keep the written form
   const THPRON_EN="All dialogue is spoken in natural, clear English at a relaxed conversational pace, only to drive realistic lip movement and acting; the final Thai dubbing replaces all audio later. Each line starts and ends inside its time window, one speaker at a time with a short pause between lines, never overlapping. Natural micro-expressions and timing. No narrator or voice-over in this clip.";
-  const THPRON=DUB?THPRON_EN:"Pronunciation: standard Central Thai, every syllable clear with correct tones, unhurried; each quoted line is spelled exactly as it should be spoken, so read it as written. Each line is spoken inside its time window, one speaker at a time with a short pause between lines, never overlapping. Natural micro-expressions and timing.";
-  const SPW=[["pcc_dpo@precise.co.th","พีซีซี อันเดอร์สกอร์ ดีพีโอ แอท พรีไซซ ดอท ซีโอ ดอท ทีเอช"],["02-910-9700","ศูนย์สอง เก้าหนึ่งศูนย์ เก้าเจ็ดศูนย์ศูนย์"],["56-1 One Report","ห้าสิบหก ขีด หนึ่ง วันรีพอร์ต"],["Subject to Contract","ซับเจ็กต์ ทู คอนแทร็กต์"],["ใจเย็น ๆ","ใจเย็นเย็น"],["GT200","จีทีสองร้อย"],["One Report","วันรีพอร์ต"],["CO2ZERO","ซีโอทู ซีโร่"],
+  const THPRON=DUB?THPRON_EN:"Pronunciation: standard Central Thai, every syllable clear with correct tones, unhurried; each quoted line is spelled exactly as it should be spoken, so read it as written. Each line is spoken inside its time window, one speaker at a time with a short pause between lines, never overlapping. Natural micro-expressions and timing. Body language: calm and natural like real colleagues at work; listeners stay mostly still with relaxed eye contact and small changes of expression; no repeated or bobbing nods (each person nods at most once, and only slightly), no exaggerated hand gestures. Facial expressions follow the meaning of each line: while anyone talks about a mistake, a loss, a risk or a problem, everyone on screen looks serious, concerned or thoughtful, with no smiling or grinning; a small warm smile is allowed only on lines that are clearly relieved, grateful or happy.";
+  // review 18 พ.ย. 2569: no smiling while a shot talks about a mistake, a loss or a risk — strip smiles from the action and say so in the prompt
+  const SERIOUS=/เสี่ยง|ผิด|พลาด|หายไป|เสียหาย|ทุจริต|โกง|ขาด|ปัญหา|ระวัง|รั่ว|ปลอม|คดี|โทษ|ถูกยึด|ล้ม|หนี้|ไม่ตรง|ห้าม|เตือน|สงสัย|ไม่มีใคร|ไม่เคย|เอาไป|ร้องเรียน|เบาะแส|ฟ้อง|ค่าปรับ|ความลับ|ไม่ได้ขอ|หยุดคิด|เคยเกิดขึ้นจริง/;
+  const isSerious=(x,s)=>{const L=(x.say||[]).filter(y=>!y.narr&&!y.ph);return (L.length>0||/หยุดคิด|เคยเกิดขึ้นจริง/.test((s&&s.title)||""))&&SERIOUS.test([(s&&s.title)||"",...L.map(y=>y.t)].join(" "))};   // narrator recaps over a happy ending do not count
+  const noSmile=t=>String(t||"").replace(/,?\s*with an? (?:[\w-]+,?\s+){0,4}smile\b(?! (?:slowly )?fad)/gi,"").replace(/\b(?:a |an )?(?:[\w-]+,?\s+){0,3}smile (?:and|while) /gi,"").replace(/\bsmiles?\s+(?:back\s+)?(?:calmly|kindly|gently|warmly|softly|slightly|faintly|politely|reassuringly)?\s*(?:and\s+)?/gi,"").replace(/,?\s*(?:and\s+)?(?:breaks into a smile|grins(?:\s+\w+ly)?)\b/gi,"").replace(/,?\s*smiling(?:\s+(?:calmly|kindly|gently|warmly|softly|slightly|faintly|politely))?\b/gi,"").replace(/\s{2,}/g," ").replace(/\s+([,.;])/g,"$1");
+  const SER_LINE="Facial expression: this shot is about a mistake, a loss or a risk, so everyone on screen looks serious, concerned or thoughtful for the whole clip; nobody smiles or grins, mouths stay relaxed and neutral; warmth shows only through calm, respectful eyes.";
+  // review 16 พ.ย. 2569: Flow says ข้อมูล as "ท่อมูล" — lines with tricky syllables get an explicit pronunciation note
+  const PRH=[[/ข้อ/,w=>`Pronunciation note: every "ข้อ" (as in ${w}) is "khâw" — starts with a breathy K sound like English "k" in "key", falling tone; NEVER a T/TH sound. "ข้อมูล" is "khâw-muun", it must NOT sound like "ท่อมูล".`],
+   [/ประสบการณ์/,()=>`Pronunciation note: "ประสบการณ์" is "bpra-sop-gaan" (three syllables: bpra · sop · gaan — "sop" with an S sound and a short O, ending in P); it must NOT sound like "ปลวกการ" — never drop or merge the middle syllable "สบ".`],
+   [/หนี้/,(w,t)=>`Pronunciation note: the Thai word for "debt" is written here as "นี่"${/ใบแจ้งหนี้/.test(t||"")?' (in "ใบแจ้งนี่" = invoice, said "bai-jɛ̂ɛng-nîi")':""} so that it is said correctly: "nîi" with a clear FALLING tone, exactly like "นี่" in "นี่ไง"; it must NEVER sound like "นี้" (high tone, as in "อันนี้").`],
+   [/ฟื้นฟู/,()=>`Pronounce "ฟื้นฟู" (restore) as "fʉ́ʉn-fuu": the second syllable "ฟู" has a flat, level MID tone, like "ฟู" in "ฟูฟ่อง"; it must NEVER sound like "ฟู่" (falling tone).`]];   // review 22 พ.ย. 2569: Flow read ฟื้นฟู as ฟื้นฟู่   // review 17 พ.ย. 2569: Flow read ใบแจ้งหนี้ as ใบแจ้งนี้
+  const PRN=x=>{if(DUB)return [];const t=(x.say||[]).map(y=>y.t).join(" ");return PRH.filter(([re])=>re.test(t)).map(([re,f])=>f.length>1?f("",t):f((["ข้อมูล","ข้อเสนอ","ข้อตกลง","ข้อกำหนด","ข้อเท็จจริง","ข้อความ","ข้อสงสัย","ข้อดี","ข้อผิดพลาด"].filter(w=>t.includes(w)).slice(0,3).join(", "))||"ข้อ"))};
+  const SPW=[["pcc_dpo@precise.co.th","พีซีซี อันเดอร์สกอร์ ดีพีโอ แอท พรีไซซ ดอท ซีโอ ดอท ทีเอช"],["02-910-9700","ศูนย์สอง เก้าหนึ่งศูนย์ เก้าเจ็ดศูนย์ศูนย์"],["56-1 One Report","ห้าสิบหก ขีด หนึ่ง วันรีพอร์ต"],["Subject to Contract","ซับเจ็กต์ ทู คอนแทร็กต์"],["ใจเย็น ๆ","ใจเย็นเย็น"],["หนี้","นี่"],["GT200","จีทีสองร้อย"],["One Report","วันรีพอร์ต"],["CO2ZERO","ซีโอทู ซีโร่"],
    ["ก.ล.ต.","กอ-ลอ-ตอ"],["ป.ป.ช.","ปอ-ปอ-ชอ"],["สคส.","สอ-คอ-สอ"],["สหรัฐฯ","สหรัฐ"],["แพ่งฯ","แพ่ง"],["Requirement","รีไควร์เมนต์"],["Compliance","คอมพลายแอนซ์"],["Report","รีพอร์ต"],
-   ["PDPA","พีดีพีเอ"],["NDA","เอ็นดีเอ"],["DPO","ดีพีโอ"],["DPA","ดีพีเอ"],["ESG","อีเอสจี"],["TOR","ทีโออาร์"],["LOI","แอลโอไอ"],["OTP","โอทีพี"],["KPI","เคพีไอ"],["KRI","เคอาร์ไอ"],["CSR","ซีเอสอาร์"],["PDF","พีดีเอฟ"],["EIA","อีไอเอ"],["PPE","พีพีอี"],["PLC","พีแอลซี"],["RMC","อาร์เอ็มซี"],
+   ["PCB","พีซีบี"],["PDPA","พีดีพีเอ"],["NDA","เอ็นดีเอ"],["DPO","ดีพีโอ"],["DPA","ดีพีเอ"],["ESG","อีเอสจี"],["TOR","ทีโออาร์"],["LOI","แอลโอไอ"],["OTP","โอทีพี"],["KPI","เคพีไอ"],["KRI","เคอาร์ไอ"],["CSR","ซีเอสอาร์"],["PDF","พีดีเอฟ"],["EIA","อีไอเอ"],["PPE","พีพีอี"],["PLC","พีแอลซี"],["RMC","อาร์เอ็มซี"],
    ["AI","เอไอ"],["OT","โอที"],["PO","พีโอ"],["IP","ไอพี"],["CG","ซีจี"],["PM","พีเอ็ม"],["AP","เอพี"],["IT","ไอที"],["HR","เอชอาร์"],["One","วัน"]];
   const THD=["ศูนย์","หนึ่ง","สอง","สาม","สี่","ห้า","หก","เจ็ด","แปด","เก้า"],THU=["","สิบ","ร้อย","พัน","หมื่น","แสน"];
   const thNum=n=>{n=String(n).replace(/,/g,"");if(/\./.test(n)){const[a,b]=n.split(".");return thNum(a)+"จุด"+[...b].map(d=>THD[+d]).join("")}
@@ -1814,12 +1905,12 @@ function renderSB(d){
     let o="";const L=n.length;[...n].forEach((c,i)=>{const d=+c,pos=L-1-i;if(!d)return;
       if(pos===1&&d===1)o+="สิบ";else if(pos===1&&d===2)o+="ยี่สิบ";else if(pos===0&&d===1&&L>1)o+="เอ็ด";else o+=THD[d]+THU[pos]});return o};
   // Omni Flash docs (aistudio.google.com/docs/omni): timing can be given as timecodes [0-3s]; Thai is not evaluated, so pace each line in its own window
-  const TCL=(L,x)=>{if(!L.length)return;const nat=x.say.map(y=>Math.max(1.5,SP(y.t).length/11+0.3)),tot=nat.reduce((a,b)=>a+b,0),g=0.4*(L.length-1),start=0.5,end=Math.max(start+2,Math.min(x.gen-0.3,(x.len||x.gen)+0.3)),k=Math.min(1,(end-start-g)/tot);let t=start;
+  const TCL=(L,x)=>{if(!L.length)return;if(x.pace&&!DUB)return paceWin(L,x);const nat=x.say.map(y=>Math.max(1.5,SP(y.t).length/11+0.3)),tot=nat.reduce((a,b)=>a+b,0),g=0.4*(L.length-1),start=0.5,end=Math.max(start+2,Math.min(x.gen-0.3,(x.len||x.gen)+0.3)),k=Math.min(1,(end-start-g)/tot);let t=start;
     const f=v=>(Math.round(v*2)/2).toString();L.forEach((l,i)=>{const a=t,b=Math.min(end,t+nat[i]*k),y=x.say[i];
       y.win=[Math.round(a*10)/10,Math.round(b*10)/10];
       if(!DUB){L[i]=l.replace(/^- /,`- [${f(a)}-${f(b)}s] `)}
       else if(y.narr||y.th){L[i]=null}
-      else if(!y.id||!x.ids.includes(y.id)){L[i]=`- [${f(a)}-${f(b)}s] PAUSE for an off-screen voice that is added later in the edit (not generated here): nobody on screen speaks in this window; whoever is on screen listens with lips fully closed, reacting only with the eyes and small nods.`}   // review 6 พ.ย. 2569: all audio is Thai dubbing added later — Flow never voices the narrator or inner thoughts
+      else if(!y.id||!x.ids.includes(y.id)){L[i]=`- [${f(a)}-${f(b)}s] PAUSE for an off-screen voice that is added later in the edit (not generated here): nobody on screen speaks in this window; whoever is on screen listens with lips fully closed, reacting only with the eyes and small facial expressions, without repeated nodding.`}   // review 6 พ.ย. 2569: all audio is Thai dubbing added later — Flow never voices the narrator or inner thoughts
       else{const n=Math.max(2,Math.round((b-a)*ENWPS)),en=ENL[clean(y.t).replace(/[“”"]/g,"").trim()];
         L[i]=l.replace(/^- /,`- [${f(a)}-${f(b)}s] `).replace(/in Thai: "[^"]*"/,en?`in English (${en.split(/\s+/).length} words): "${en}"`:`in English, one natural line of about ${n} words that means: ${clean(y.t).replace(/[“”"]/g,"")}`)}
       t=b+0.4});for(let i=L.length-1;i>=0;i--)if(L[i]===null)L.splice(i,1)};
@@ -1827,7 +1918,27 @@ function renderSB(d){
   const ENL=__EN__;
   const SP=t=>{let s=String(t);SPW.forEach(([a,b])=>{s=s.split(a).join(b)});
     s=s.replace(/(\d)(?=[ก-๙])/g,"$1 ").replace(/\d[\d,]*(\.\d+)?/g,m=>thNum(m)).replace(/%/g," เปอร์เซ็นต์");
-    s=s.replace(/(\S+)\s*ๆ/g,"$1 $1");return s.replace(/\s+/g," ").trim()};  // Thai characters (incl. vowel/tone marks) said clearly in one 10-second Omni Flash shot, ~4.5 syllables/s (review 23 ต.ค. 2569: no needless splits)
+    s=s.replace(/(\S+)\s*ๆ/g,(m,p)=>{let w=p;try{const W=[...new Intl.Segmenter("th",{granularity:"word"}).segment(p)].filter(z=>z.isWordLike);if(W.length)w=W[W.length-1].segment}catch(e){}return p+" "+w});   /* ๆ repeats only the last word (review 16 พ.ย. 2569: "ไฟล์ใด ๆ" read as "ไฟล์ใดใด") */return s.replace(/\s+/g," ").trim()};  // Thai characters (incl. vowel/tone marks) said clearly in one 10-second Omni Flash shot, ~4.5 syllables/s (review 23 ต.ค. 2569: no needless splits)
+  // review 17 พ.ย. 2569: steady speaking pace ≈ 3.85 syllables/s in every shot — the line length decides the clip length, and every prompt ends with the same pace sentence
+  const SYLM=__SYL__, PACE_DONE=["2026-11-03","2026-11-17","2026-12-01","2027-05-18"], SPS=3.85;
+  const PACE_SAY="Speaking pace: natural, calm Thai office conversation at a steady medium pace (about 3.8 syllables per second), not rushed and not drawn out, short natural pauses only between phrases. Keep this same pace even when the clip has time left: finish each line inside its time window, then hold a silent natural reaction until the clip ends.";
+  const PACE_NARR="Narration: warm, clear Thai voice-over at a steady medium pace (about 3.8 syllables per second), same pace in every shot, short pauses only at commas and phrase ends. Keep this same pace even when the clip has time left: finish inside the time window and leave the rest of the clip silent.";
+  const SYLR={4:[11,13],6:[18,22],8:[25,30],10:[32,38]};
+  const sylW=w=>{if(w in SYLM)return SYLM[w];if(/^[A-Z]{2,}$/.test(w))return w.length;if(/^[A-Za-z]+$/.test(w)){const v=(w.toLowerCase().replace(/e$/,"").match(/[aeiouy]+/g)||[]).length;return Math.max(1,v)}
+    const th=w.replace(/[^ก-ฮ]/g,"").length;return th?Math.max(1,Math.round(th/2.2)):0};
+  const sylOf=t=>{const s=SP(t).replace(/[“”"?!,.]/g," ");let n=0;try{for(const z of new Intl.Segmenter("th",{granularity:"word"}).segment(s))if(z.isWordLike)n+=sylW(z.segment)}catch(e){n=Math.round(s.replace(/\s/g,"").length/2.6)}return n};
+  const paceOn=d=>!PACE_DONE.includes(d.date);
+  function pace(x){   // review 17 พ.ย. 2569: lock the speed, not the length — speech time = syllables ÷ 3.85, the clip is the shortest Flow length that holds it
+    const L=x.say,syl=L.reduce((n,y)=>n+sylOf(y.t),0);let sw=0;
+    L.forEach((y,i)=>{if(i&&((y.narr?"N":y.id||y.w)!==(L[i-1].narr?"N":L[i-1].id||L[i-1].w)))sw++});
+    const talk=Math.round((syl/SPS+0.3*(L.length-1))*10)/10,need=0.5+talk+1.0;   /* review 22 พ.ย. 2569: keep ≥1 s of silence after the last word so Flow never cuts a line off */
+    const g=[4,6,8,10].find(k=>k>=need)||10,cap=32-Math.round(sw*1.5),ok=need<=10.05||syl<=cap;   // up to 38 syllables still fits 10 s (≈4 syllables/s at most)
+    return {syl,sw,g,talk,ok,tip:ok?"":`ยาวเกิน (ต้องจบก่อนคลิปหมด 1 วิ): ตัดราว ${syl-cap} พยางค์ (ความหมายเดิม) หรือแยกเป็น 2 ช็อต`}}
+  function paceWin(L,x){   // each line gets syllables ÷ 3.85 s from 0.5 s, 0.3 s between lines; whatever is left of the clip stays silent
+    if(!L.length)return;const f=v=>(Math.round(v*10)/10).toString();let t=0.5;
+    const n=x.say.map(y=>Math.max(1,sylOf(y.t))/SPS),room=x.gen-1.0-0.5-0.3*(L.length-1),k=Math.min(1,room/n.reduce((a,b)=>a+b,0));   // a line that only just fits is squeezed a little, never stretched
+    L.forEach((l,i)=>{const a=t,b=Math.min(x.gen-1.0,t+n[i]*k);x.say[i].win=[Math.round(a*10)/10,Math.round(b*10)/10];L[i]=l.replace(/^- /,`- [${f(a)}-${f(b)}s] `);t=b+0.3})}
+  const paceLines=x=>!x.pace?[]:[...(x.say.some(y=>!y.narr)?[PACE_SAY]:[]),...(x.say.some(y=>y.narr)?[PACE_NARR]:[])];
   const nch=a=>a.reduce((n,y)=>n+y.t.replace(/\s/g,"").length,0);
   function pack2(S){
     const toks=[];S.forEach(x=>x.say.forEach(y=>y.t.split(" ").forEach((w,i)=>toks.push({y,w,first:i===0}))));
@@ -1857,7 +1968,7 @@ function renderSB(d){
   function people(x,C,video){return x.ids.map(k=>"- "+cap(C.role(k))+" — "+C.look(k,x.loc)+(video?"; voice: "+voiceEN(k,C):""))}
   function imgPrompt(x,o,C){
     const who=x.ids.map(k=>FLMODE==="chars"&&k in CH?(()=>{const of=outfitNote(k,x,C),f=/woman/.test(LOOK[k]);return `@${FCH[k].h} is ${C.role0(k)}, a ${f?"woman":"man"} (saved Flow character: ${keepNote(k)}${of?"; "+of:"; same outfit as the character reference"}).`})():cap(C.role(k))+" is a "+C.look(k,x.loc)+".");
-    return [IMG,cap(locX(x))+".",...who,castLine(x,C,1),dot(C.fill(x.t)),...(FLMODE==="chars"&&gazeOf(x,C,1)?[gazeOf(x,C,1)]:[]),cap(CAM[x.cam][0])+", subject centred with calm space at the top and bottom of the frame. No logos or text."].join(" ");
+    return [IMG,cap(locX(x))+".",...who,castLine(x,C,1),dot(C.fill(x.t)),...(x.serious?["Expressions are serious, concerned or thoughtful; nobody smiles."]:[]),...(FLMODE==="chars"&&gazeOf(x,C,1)?[gazeOf(x,C,1)]:[]),cap(CAM[x.cam][0])+", subject centred with calm space at the top and bottom of the frame. No logos or text."].join(" ");
   }
   const TAG={c:"the woman in the navy blazer and round gold glasses",h:"the man in the white short-sleeve shirt",f:"the tanned man in the royal-blue polo",s:"the woman in the coral blouse",a:"the older woman in the pink cardigan",n:"the young woman in the mint-green shirt with a high ponytail",r:"the chubby man in the blue company polo",j:"the man in the sky-blue shirt and metal-rimmed glasses",p:"the young man with a buzz cut in a white shirt"};
   function tagOf(k,C){if(TAG[k])return TAG[k];const d=C.look(k,"office")||"";const g=/woman/.test(d)?"woman":"man";
@@ -1867,15 +1978,15 @@ function renderSB(d){
   const CROWD=/\b(colleagues|co-workers|workers|crowd|audience|villagers|students|schoolchildren|passengers|attendees|delegates|guests|people|employees|everyone|staff members|other staff|whole team|team of \w+|the team (?:watches|claps|applauds|works|sits|gathers|cheers|nods|listens)|teammates|queue|line of)\b/i;
   const locX=x=>CROWD.test(x.t)?locOf(x.loc):locOf(x.loc).replace(/, workers in [^,]*(?: and [^,]*)?(?:, [^,]*caps)?$/,"");   // no extra people unless the action asks for them
   function castLine(x,C,still){const n=x.ids.length,bg=CROWD.test(x.t),W=still?"image":"clip";
-    if(!n)return bg?"No main characters appear; the people described in the action stay small, in the background and out of focus.":"No people appear anywhere in this "+W+".";
+    if(!n&&/\b(gloved hand|a hand in|hand holding|hand holds)\b/i.test(x.t))return "No faces appear: only the hand and forearm described in the action are in frame, nobody else anywhere.";if(!n)return bg?"No main characters appear; the people described in the action stay small, in the background and out of focus.":"No people appear anywhere in this "+W+".";
     const who=x.ids.map(k=>C.role(k)).join(", ");
     return `Exactly ${NUMW[n]||n} ${n>1?"people":"person"} in the whole ${W}: ${who}. Each appears only once, never duplicated${still?"":", and nobody else walks in or appears later"}.`+(bg?" Other people mentioned in the action stay few, far in the background and out of focus, and look clearly different from them.":" No other people anywhere in the frame, not even in the background; the space behind them is empty of people.")}
   function voiceEN(k,C){if(VOICE[k])return VOICE[k];const d=C.look(k,"office")||"",m=d.match(/\b(woman|man)\b,\s*(?:about\s*)?(\d+)/);return m?`natural ${m[1]==="woman"?"female":"male"} voice of someone about ${m[2]}`:"natural voice that fits the description"}
-  const WEAR={c:"navy blazer over a white blouse, black slacks, plain staff lanyard, black low-heel pumps",h:"white short-sleeve shirt with pens in the breast pocket, black trousers, black leather shoes",f:"royal-blue polo shirt without logo, black cargo trousers, black safety boots",s:"coral blouse, cream pencil skirt, nude low-heel pumps",a:"pastel-pink cardigan over a white blouse, navy trousers, black flat shoes",n:"mint-green button-up shirt, black trousers, plain white sneakers",r:"royal-blue polo shirt without logo, black trousers, black leather shoes",j:"neatly pressed sky-blue long-sleeve shirt tucked in, black belt, slim charcoal-grey trousers, brown leather lace-up shoes",p:"white button-up shirt tucked in with sleeves rolled to the elbows, black belt, black trousers, white sneakers"};
+  const WEAR={c:"navy blazer over a white blouse, black slacks, plain staff lanyard, black low-heel pumps",h:"white short-sleeve shirt with pens in the breast pocket, black trousers, black leather shoes",f:"royal-blue polo shirt without logo, black cargo trousers, black safety boots",s:"coral blouse, cream pencil skirt, nude low-heel pumps",a:"pastel-pink cardigan over a white blouse, navy trousers, black flat shoes",n:"mint-green button-up shirt, black trousers, plain all-white low-top canvas lace-up sneakers (white canvas, white soles, no logos; never heels, flats, sandals, loafers or dark shoes)",r:"royal-blue polo shirt without logo, black trousers, black leather shoes",j:"neatly pressed sky-blue long-sleeve shirt tucked in, black belt, slim charcoal-grey trousers, brown leather lace-up shoes",p:"white button-up shirt tucked in with sleeves rolled to the elbows, black belt, black trousers, white sneakers"};
   const HAIR={c:"shoulder-length straight black bob, thin round gold-rimmed glasses",h:"very short crew cut greying at the temples, no glasses",f:"short slightly messy black hair, no glasses",s:"long wavy dark-brown hair in a half-up style, no glasses",a:"short permed black hair, reading glasses on a beaded chain",n:"straight black hair in a high ponytail, no glasses",r:"neat side-parted black hair, no glasses",j:"ash-brown hair slicked back with a neat side part, thin metal-rimmed rectangular glasses, light neat stubble, thin silver wristwatch",p:"very short buzz-cut black hair, no glasses"};
   const keepNote=(k,voice)=>"keep the exact face, hair and body"+(voice||"")+(HAIR[k]?" (hair and face exactly as the reference: "+HAIR[k]+")":"");
   const wearNote=k=>"wearing exactly this outfit, unchanged in every shot, shoes included: "+WEAR[k];
-  function outfitNote(k,x,C){const g=GEAR[x.loc];if(k==="f"||k==="h")return g?g.replace(/^, /,"")+" over the usual outfit ("+WEAR[k]+"), shoes unchanged":(k==="f"?"office clothes: only the royal-blue polo shirt, black cargo trousers and black safety boots; take off the high-visibility vest even if the character reference shows one; no helmet":"office clothes: only the white short-sleeve shirt with pens in the breast pocket, black trousers and black leather shoes; no high-visibility vest and no helmet even if the character reference shows them");if(k==="n"&&C.y3)return "wearing a light-grey blazer over the mint-green button-up shirt, black trousers and plain white sneakers, unchanged in every shot";return WEAR[k]?wearNote(k):""}
+  function outfitNote(k,x,C){const g=gearOf(x.loc);if(k==="f"||k==="h")return g?"wearing a white safety helmet and a high-visibility vest over the usual outfit ("+WEAR[k].replace(/, [^,]*(?:shoes|boots)$/,"")+"), with black safety boots":(k==="f"?"office clothes: only the royal-blue polo shirt, black cargo trousers and black safety boots; take off the high-visibility vest even if the character reference shows one; no helmet":"office clothes: only the white short-sleeve shirt with pens in the breast pocket, black trousers and black leather shoes; no high-visibility vest and no helmet even if the character reference shows them");if(k==="n"&&C.y3)return "wearing a light-grey blazer over the mint-green button-up shirt, black trousers and plain all-white canvas sneakers, unchanged in every shot";return WEAR[k]?(g?"for this outdoor work site, wearing exactly: "+WEAR[k].split(" (")[0].replace(/, [^,]*(?:pumps|shoes|sneakers|flats|heels|boots)$/,"")+", a white safety helmet, a high-visibility vest and plain black safety boots":wearNote(k)):""}
   function gazeOf(x,C,img){   // who looks at whom: each speaker faces the person spoken to; silent people watch the speaker
     const nm=k=>k in CH?"@"+FCH[k].h:C.role(k),fem=k=>/woman/.test(LOOK[k]||C.look(k,"office")||""),him=k=>fem(k)?"her":"him",his=k=>fem(k)?"her":"his";
     let ln=x.say.filter(y=>y.id&&!y.th&&!y.narr&&x.ids.includes(y.id));if(img)ln=ln.slice(0,1);
@@ -1909,7 +2020,7 @@ function renderSB(d){
       return `- ${H(k)} — ${C.role0(k)}, a ${sex(k)} (saved Flow character: ${keepNote(k,talks?" and "+her(k)+" own saved voice":"")}${of?"; in this shot "+of:"; same outfit as the character reference"})${talks?"":". Does not speak in this shot."}`});
     const L=x.say.map(y=>{
       if(y.ph)return `- PHONE PAUSE (the caller talks, but the caller's voice is NOT heard in this clip; it is added in the edit): keep this window silent except quiet room tone; ${x.ids.length?[(x.say.find(z=>!z.narr&&!z.th&&!z.ph&&x.ids.includes(z.id))||{id:x.ids[0]}).id].map(k=>k in CH?"@"+FCH[k].h:C.role(k)).join(" and ")+" listens to the phone with lips completely closed, nodding slightly":"nobody speaks"}`;
-      if(y.narr)return `- NARRATOR (voice-over only, never seen; @Voice: ${S.narr.h}) says in Thai: "${SP(y.t)}"`;
+      if(y.narr)return `- NARRATOR (voice-over only, never seen; @Voice: ${S.narr.h} — a ${NARR}: a MAN's voice, clearly different from everyone on screen${x.ids.filter(k=>k in CH).length?"; never the voice of "+x.ids.filter(k=>k in CH).map(k=>H(k)).join(" or "):""}) says in Thai: "${SP(y.t)}"`;
       if(!y.id)return `- OFF-SCREEN VOICE (${y.w}, not visible) says in Thai: "${SP(y.t)}"`;
       if(!(y.id in CH))return x.ids.includes(y.id)?`- ${cap(C.role(y.id))} (on screen, ${voiceEN(y.id,C)}) speaks with lips moving, the whole line in that one voice, in Thai: "${SP(y.t)}"`:`- ${cap(C.role(y.id))} (not visible, heard ${x.phone?"through the phone or speaker":"off-screen"}; ${voiceEN(y.id,C)}) says in Thai: "${SP(y.t)}"`;
       if(y.th)return `- ${H(y.id)} (${sex(y.id)}) — INNER THOUGHT in ${her(y.id)} own saved voice, heard as a voice-over; on screen ${her(y.id)} lips stay closed. In Thai: "${SP(y.t)}"`;
@@ -1919,7 +2030,7 @@ function renderSB(d){
     const sfx=o.sfx||SFX[x.loc]||"natural ambient sound of the location";
     const quiet=x.ids.filter(k=>!spk.includes(k)).map(k=>C.role(k));
     const dia=x.say.filter(y=>DUB?!y.narr&&!y.th&&y.id&&x.ids.includes(y.id):!y.narr&&!y.ph),who=[...new Set(dia.map(y=>y.id?(y.id in CH?H(y.id):cap(C.role(y.id))):y.w))];
-    const head=x.say.every(y=>y.narr)?"Voice-over narration only. Nobody on screen speaks; everyone keeps their mouth closed while the narrator is heard:"
+    const head=x.say.every(y=>y.narr)?"Voice-over narration only, by an off-screen male narrator. Nobody on screen speaks, and the narration is never voiced by any on-screen character; everyone keeps their mouth closed while the narrator is heard:"
       :who.length===0?"Nobody on screen speaks in this clip; everyone keeps their lips closed. Timing of the off-screen voice added later:":who.length===1?`Only ${who[0]} speaks in this clip. Every word below is spoken by ${who[0]} in that one voice; the voice never changes, no other voice is heard, and nobody replies. Outside the windows given for ${who[0]}, ${who[0]}'s lips stay closed:`
       :`Exactly ${NUMW[who.length]||who.length} speakers, in this order. Each line is spoken entirely in that character's own saved voice and never switches to another voice mid-line:`;
     return [`Duration: ${x.gen} seconds, one continuous shot.`+(x.len>x.gen+0.5?` (The scene needs about ${Math.round(x.len)} seconds in total; end on a natural, continuing moment.)`:x.len<x.gen-1?` (Only about ${Math.round(x.len)} seconds will be used in the edit; keep the key action in the first ${Math.round(x.len)} seconds.)`:""),`Vertical 9:16 video. `+VID,
@@ -1928,13 +2039,14 @@ function renderSB(d){
       ...(P.length?["Characters:",...P]:[]),
       castLine(x,C),
       "Action: "+dot(C.fill(x.t)),
+      ...(x.serious?[SER_LINE]:[]),
       ...(gazeOf(x,C)?[gazeOf(x,C)]:[]),
       "Camera: "+CAM[x.cam][1]+".",
       ...(L.length?[head,...L,...(dia.length?["After the last line, nobody else speaks; the clip ends on a silent reaction."]:[])]:["No dialogue. Nobody speaks; mouths stay closed."]),
-      ...(x.say.length&&x.say.every(y=>y.narr)?["LIP-SYNC LOCK: nobody on screen talks in this clip. The narrator is an off-screen documentary voice, never a person in the frame. Every person keeps their lips closed for the entire clip: no talking, no mouthing, no whispering, no lip movement in time with the narration, even if the action mentions explaining, asking or answering; show that only through gestures, nods, eyes and expressions."]
+      ...(x.say.length&&x.say.every(y=>y.narr)?["LIP-SYNC LOCK: nobody on screen talks in this clip. The narrator is an off-screen documentary voice, never a person in the frame. Every person keeps their lips closed for the entire clip: no talking, no mouthing, no whispering, no lip movement in time with the narration, even if the action mentions explaining, asking or answering; show that only through small natural shifts of the eyes, face and hands; at most one small nod in the whole clip."]
         :x.say.some(y=>y.narr)?["LIP-SYNC LOCK for the narration: the NARRATOR line is an off-screen voice-over. While it plays, every mouth on screen stays closed; a character's lips move only during that character's own spoken line above."]:[]),
       ...(quiet.length?["Silent for the whole clip (mouth closed, reacting only, even after a question): "+quiet.join(", ")+"."]:[]),
-      ...(L.length?[THPRON]:[]),"Sound: "+sfx+(L.length?", kept low under the speech":"")+". No background music. No extra sound effects or embellishments beyond these.",
+      ...(L.length?[THPRON,...PRN(x),...paceLines(x)]:[]),"Sound: "+sfx+(L.length?", kept low under the speech":"")+". No background music. No extra sound effects or embellishments beyond these.",
       "No subtitles, no captions, no on-screen text."].join("\n");
   }
   // review 7 พ.ย. 2569: Flow mixes up the on-screen speaker and the caller in one clip — the caller's voice is a separate 360p audio-only clip with the same timings, mixed in at the edit with a phone filter
@@ -1945,7 +2057,7 @@ function renderSB(d){
       "Audio: ONE voice only — the person on the other end of a phone call, recorded clean and close to the microphone (the telephone effect is added in the edit). Voice: "+vo+".",
       "Speak each line inside its time window and stay completely silent outside the windows (those gaps are when the other person talks):",
       ...ph.map(y=>`- [${y.win?f(y.win[0])+"-"+f(y.win[1])+"s":"?"}] says in Thai: "${SP(y.t)}"`),
-      THPRON,"Sound: no music, no room sound, no sound effects, no other voices.","No subtitles, no captions, no on-screen text."].join("\n")}
+      THPRON,...PRN(x),...(x.pace?[PACE_SAY]:[]),"Sound: no music, no room sound, no sound effects, no other voices.","No subtitles, no captions, no on-screen text."].join("\n")}
   function vidPrompt(x,o,C){if(FLMODE==="chars")return vidPromptChar(x,o,C);
     const P=people(x,C,true);
     const L=x.say.map(y=>{
@@ -1963,10 +2075,11 @@ function renderSB(d){
       ...(P.length?["Characters:",...P]:[]),
       castLine(x,C)+" Continue exactly from the start frame: keep the same people in the same places, and do not add any new person.",
       "Action: "+dot(C.fill(x.t)),
+      ...(x.serious?[SER_LINE]:[]),
       "Camera: "+CAM[x.cam][1]+".",
-      ...(L.length?[x.say.every(y=>y.narr)?"Voice-over narration only. Nobody on screen speaks; everyone keeps their mouth closed while the narrator is heard:":x.say.some(y=>y.narr)?"Speech in Thai, spoken clearly at a natural pace. Only the characters listed as speaking move their lips; the narrator is a voice-over and no one on screen mouths those words:":"Speech in Thai with natural lip-sync, spoken clearly at a natural pace:",...L]:["No dialogue."]),
+      ...(L.length?[x.say.every(y=>y.narr)?"Voice-over narration only, by an off-screen male narrator. Nobody on screen speaks, and the narration is never voiced by any on-screen character; everyone keeps their mouth closed while the narrator is heard:":x.say.some(y=>y.narr)?"Speech in Thai, spoken clearly at a natural pace. Only the characters listed as speaking move their lips; the narrator is a voice-over and no one on screen mouths those words:":"Speech in Thai with natural lip-sync, spoken clearly at a natural pace:",...L]:["No dialogue."]),
       ...(L.length&&x.ids.length?(()=>{const sp=new Set(x.say.filter(y=>y.id&&!y.th&&!y.narr).map(y=>y.id));const quiet=x.ids.filter(k=>!sp.has(k)).map(k=>cap(C.role(k))+" ("+tagOf(k,C)+")");return quiet.length?["Silent in this shot (mouth closed, reacting only): "+quiet.join(", ")+"."]:[]})():[]),
-      ...(L.length?[THPRON]:[]),"Sound: "+sfx+(L.length?", kept low under the speech":"")+". No background music. No extra sound effects or embellishments beyond these.",
+      ...(L.length?[THPRON,...PRN(x),...paceLines(x)]:[]),"Sound: "+sfx+(L.length?", kept low under the speech":"")+". No background music. No extra sound effects or embellishments beyond these.",
       "No subtitles, no captions, no on-screen text."].join("\n");
   }
   function build(d){
@@ -2033,8 +2146,60 @@ function renderSB(d){
       tags.join(" ")].join("\n");
     return {title,desc,tags};
   }
+  // review 17 พ.ย. 2569: LINE announcement per episode — tone: friendly, no threats, 3 simple steps taken from the clip
+  const YTL={"2026-11-17":"https://youtube.com/shorts/4tW7TQ383ZM","2026-12-01":"https://youtu.be/eCqr8UELGpM"};
+  const LINEMSG={"2027-05-18":`🎬 ซีรีส์ชั้น 12 · EP4 "ไฟล์จากที่เก่า ช่วยทีมได้จริงไหม?"
+
+เพื่อนร่วมทีมคนใหม่อยากช่วยเต็มที่
+มีไฟล์ราคากับรายชื่อลูกค้าจากที่ทำงานเก่า ที่ทำเองกับมือ
+เอามาใช้ตั้งราคาได้ไหมนะ? 👇
+
+▶️ (ใส่ลิงก์ YouTube)
+
+📌 ถ้ามีไฟล์จากที่ทำงานเก่า ทำแบบนี้
+1. ไม่เปิด ไม่ส่งต่อ แม้จะเป็นไฟล์ที่ทำเอง
+2. ตั้งราคาจากต้นทุนกับจุดแข็งของเราเอง
+3. ใช้ประสบการณ์กับข้อมูลสาธารณะ เช่น แคตตาล็อก เว็บผู้ผลิต
+
+ความรู้และประสบการณ์เป็นของเราเสมอ
+ส่วนข้อมูลลับของที่เก่า ปล่อยไว้ที่เก่า 🤝
+
+#ชั้น12 #GRCinAction`,"2026-12-01":`🎬 ซีรีส์ชั้น 12 · EP3 "ไฟล์จากลูกค้าที่มาพร้อม NDA"
+
+จะส่งไฟล์งานลูกค้าให้ Vendor เจ้าประจำ
+แต่ไฟล์ลูกค้ามี NDA (สัญญารักษาความลับ) กำกับอยู่
+แบบนี้ส่งได้ไหมนะ? 👇
+
+▶️ https://youtu.be/eCqr8UELGpM
+
+📌 ก่อนส่งไฟล์ของลูกค้าให้คนนอกบริษัท เช็ก 3 ข้อนี้ก่อน
+1. ไฟล์มี NDA หรือข้อตกลงเรื่องความลับไหม
+2. ถ้ามี ขออนุญาตลูกค้าและผู้จัดการก่อนส่ง อีเมลถามลูกค้าได้เลย
+3. ส่งเฉพาะไฟล์ที่งานนั้นต้องใช้จริง ไม่ส่งทั้งโฟลเดอร์
+
+ความไว้ใจต่อ Vendor เป็นเรื่องดี
+แต่ข้อมูลของลูกค้า เราต้องดูแลตามที่สัญญาไว้ด้วย 🤝
+
+#ชั้น12 #GRCinAction`};
+  function lineText(d){
+    if(LINEMSG[d.date])return LINEMSG[d.date];
+    const V=d.drama,sc=V.sb.parts.flatMap(p=>p.scenes),s0=sc[0],last=sc[sc.length-1];
+    const q=((s0.screen||[]).map(x=>x[1]).find(x=>x!=="ภาพข่าวจำลอง")||d.topic||"").trim();
+    const say=sc.flatMap(s=>(s.audio||[]).map(a=>String(a[1]).replace(/[“”"]/g,"")));
+    const st=say.find(t=>/หนึ่ง .*สอง .*สาม /.test(t));   // the three steps as spoken in the clip
+    let steps=st?st.split(/(?:^|\s)(?:หนึ่ง|สอง|สาม)\s/).slice(1).map(x=>x.replace(/\s*(ค่ะ|ครับ|นะคะ|นะครับ)$/,"").trim()):[];
+    if(steps.length!==3)steps=((d.key||"").split("แนวทางที่พนักงานควรทำ:")[1]||"").split("\n").map(x=>x.trim()).filter(x=>x.startsWith("•")).slice(0,3).map(x=>x.replace(/^•\s*/,""));
+    const km=V.summary||((last.screen||[])[0]||[])[1]||"";
+    return [`🎬 ซีรีส์ชั้น 12 · ${EP(d)} "${V.pov||V.title}"`,"",
+      ...(q&&q!==(V.pov||V.title)?[q+" 👇",""]:[]),
+      `▶️ ${YTL[d.date]||"(ใส่ลิงก์ YouTube)"}`,"",
+      ...(steps.length?["📌 3 ข้อง่าย ๆ",...steps.map((x,i)=>`${i+1}. ${x}`),""]:[]),
+      ...(km?[km.replace(/\s*·\s*/g," ")+" 🤝",""]:[]),
+      "#ชั้น12 #GRCinAction"].join("\n")}
   // per-episode notes from clip review (Claude) — appended to Part 1 of the edit prompt
   const EDITNOTE={"2026-11-17":["ฉาก 14 เป็นช็อตเดียว (ไฟล์ขึ้นต้น 14.) ยาวราว 10 วินาที ไม่มี 14.1/14.2","ช็อต 15 (ฉากปิดท้าย) เป็นช็อตภาพนิ่ง + เสียงจากคลิป 360p เหมือนช็อตภาพนิ่งอื่น (ภาพใช้ภาพนิ่ง 15 เสียงบรรยายใช้จากคลิป 360p ของ Flow) · ภาพยังเป็นแสงกลางวัน ให้เกรดสีอุ่นขึ้นเล็กน้อยเป็นแสงเย็น (colortemperature ราว 4300K) ไม่ต้องจัดจ้า","ช็อตวิดีโอ 05.2 และ 06 เป็น 720p (คลิปวิดีโออื่นส่วนใหญ่ 1080p): ขยายเป็น 1080x1920 ด้วย lanczos","คลิปชุดนี้พูดไทยทั้งหมด ไม่ต้องทำเสียงพากย์ ไฟล์ในโฟลเดอร์ Done เป็นคลิปชุดเก่า ห้ามใช้ ใช้ _shots_EP2.txt (อัปเดต 8 พ.ย.) เป็นแผนที่ไฟล์","เพลง: ฉาก 1 ไม่มีเพลง (มีแค่ room tone) · Crime Piano เริ่มฉาก 2 ถึงจบฉาก 12 · piano hit ที่วินาที 0 พร้อมป้ายชื่อตอน และที่ต้นฉาก 6 (ฉากหยุดคิด) · ครอสเฟดเป็น Soft Hopeful Piano 2 วินาทีที่ต้นฉาก 13 แล้วเฟดออกตอนจบ (รายละเอียดใน music/_music_EP2.txt)"]};
+  const MUSX={"2027-05-04":[["drive",1,1],["pulse",2,3],["tense (ภาพจำลองความเสียหาย หนักแต่ไม่หลอน)",4,5],["เงียบ (ฉากหยุดคิด มี sting ต้นฉาก)",6,6],["tense (เรื่องจริงห้วยคลิตี้ จริงจัง เคารพผู้เสียหาย)",7,8],["pulse",9,12],["tense",13,13],["uplift",14,15]]};   // review 22 พ.ย. 2569
+  EDITNOTE["2027-05-04"]=["ไฟล์ในโฟลเดอร์: 01–15 มีทั้ง \"NN EP6-NN VDO.mp4\" และ \"NN EP6-NN.jpg\" · ช็อตวิดีโอใช้ .mp4 · ช็อตภาพนิ่ง (06, 08, 14) ใช้ .jpg เป็นภาพและใช้เสียงทั้งหมดจาก .mp4 ชื่อเดียวกัน","ภาพนิ่ง 06, 08, 14 เป็นไฟล์ความละเอียดสูง 1536x2752: ย่อ/ครอปกลางเป็น 1080x1920 ด้วย lanczos ไม่ยืดภาพ · 06 ซูมเข้าช้า ๆ ไปที่พลั่วและคราบน้ำมัน · 08 แพนช้า ๆ ตามลำห้วย · 14 ซูมเข้าช้า ๆ ไปทางรถขนที่มีถาดรองหม้อแปลง","ช็อต 14 คลิปเป็น 360p ใช้แค่เสียงพูดของหัวหน้าไซต์ (ภาพนิ่งไม่มีปากขยับ ไม่ต้องทำลิปซิงก์) ซับขึ้นตามช่วงเวลาเสียงจริงในคลิป · ช็อต 13 ใช้วิดีโอเดิม (13 EP6-13 VDO.mp4) ทั้งภาพและเสียง","คลิปวิดีโออื่นเป็น 720x1280: ขยายเป็น 1080x1920 ด้วย lanczos · ความยาวจริง: 03 และ 05 ยาว 6 วิ, 14 ยาว 8 วิ, ที่เหลือ 10 วิ · ใช้คลิปเต็มตั้งแต่เฟรมแรก","ฉาก 4–5 เป็นภาพจำลอง (ถ้าเอาทรายกลบ): เกรดสีเย็นลงเล็กน้อยและลดความอิ่มสี ~15% ให้รู้ว่าไม่ใช่เหตุการณ์จริง แล้วกลับสีปกติที่ฉาก 6 · ใส่ข้อความบนจอตามหัวข้อ \"ข้อความบนจอเพิ่มเติม\" (ฉาก 4, 5, 7, 8) ตลอดคลิปนั้น","ซับ: ใช้ข้อความตามบทในส่วนที่ 1 ตรงตัว ตัวเลขแสดงเป็นเลขอารบิก (36 ล้าน, 400 ล้าน, 20 ปี) และ PCB เป็นอักษรอังกฤษ แม้เสียงพูดจะอ่านเป็นคำไทย · ฟังเสียงจริงก่อนวางซับ ถ้าตัวละครพูดคำไม่ตรงบท ให้ซับตามบท แต่จดไว้ใน _output/_notes.txt","โลโก้: ในโฟลเดอร์ EP6 ไม่มี logo.png ใช้ ../logo icon.png ตามกติกา"];
   const HOOKSEL={"2026-11-03":"เซ็นๆไปก่อน","2026-11-17":"ศุกร์นี้จะมีข่าวดี","2026-12-01":"ทำงานกับเรามาห้าปี","2027-01-05":"ส่งไปเลยนะ","2027-04-06":"งดรถฉีดน้ำไปก่อน","2028-01-04":"กดไปเลยดีกว่า","2028-02-01":"แชร์ลิงก์ทั้งโฟลเดอร์","2028-05-02":"ข้าม รีวิว ไปก่อน","2028-07-18":"งั้นซื้อหุ้นเลยดีไหม","2028-08-01":"ช่วยบันทึกตู้ที่เกือบเสร็จ","2028-08-15":"บอกพี่ชายให้ซื้อด้วย","2029-01-02":"เซ็นรับไปก่อนเถอะ","2029-09-04":"โอนมัดจำให้บริษัทนี้","2029-09-18":"เอกสารตามทีหลัง"};
 
   // review 7 พ.ย. 2569: Flow voices all Thai speech (dialogue + narrator); the edit keeps the clip audio and adds music + subtitles only
@@ -2072,6 +2237,34 @@ function renderSB(d){
     t=t.replace(/ฮุกเปิดคลิป: [^\n]*/,"ฮุกเปิดคลิป: ไม่มี (เริ่มคลิปแรกที่วินาที 0 พร้อมป้ายชื่อตอน)");t=t.replace("sting_* = ฮุกและฉากหยุดคิด","sting_* = ป้ายชื่อตอนและฉากหยุดคิด").replace("เพราะความยาวคลิปจะทำให้เวลาเลื่อน","เพราะความยาวคลิปจะทำให้เวลาเลื่อน").replace(/\n {5}· ฮุกเปิดคลิปใช้ ambience ของไฟล์ที่ตัดมา /,"\n     · ");
     t=cut(t,"6.5 ฮุกเปิดคลิป","7. ส่งออก","6.5 ไม่มีฮุกเปิดคลิป: เริ่มคลิปแรกที่วินาที 0 พร้อมป้ายชื่อตอนและ sting ไม่มีจอดำ\n   - ลำดับการทำ (กันเวลาเหลื่อม): (1) เตรียมคลิปรายช็อตให้เสร็จก่อน แต่ละไฟล์รวมเสียงปลายสายไว้แล้ว (2) ต่อคลิปทั้งหมด (3) เวลาของซับ เสียงประกอบ และข้อความบนจอทุกอัน = จุดเริ่มจริงของคลิปนั้นในไฟล์สุดท้าย + เวลาในคลิป\n   - ตรวจหลังเรนเดอร์ (เฉพาะช็อตที่มีเสียงปลายสาย ไม่ต้องถอดเสียงทั้งตอน): ตัดช่วงของช็อตนั้นจากไฟล์สุดท้ายมาตรวจด้วย silencedetect เทียบกับซับในช่วงเดียวกัน ซับต้องเริ่มห่างจากเสียงจริงไม่เกิน 0.25 วินาที และเสียงปลายสายต้องไม่ทับเสียงตัวละคร ถ้าไม่ผ่านให้แก้แล้วเรนเดอร์ใหม่ก่อนส่ง ถ้าตอนนั้นไม่มีช็อตเสียงปลายสาย ข้ามขั้นนี้\n");
     t=t.replace(/(- ถ้ายังไม่มี หรือเป็นรุ่นเก่า[^\n]*)/,"$1\n- ข้อมูลรายตอนใน ../_template/eps/EP"+d.ep+"/ (เช่น ep.json, lines.txt) ถ้ามีจากการตัดต่อรอบก่อน ให้สร้างใหม่จากคำสั่งนี้ทุกครั้ง ห้ามใช้ของเดิม (รอบก่อนอาจเป็นเสียงพากย์หรือคลิปชุดเก่า) · ไม่ใช้ tts_ep.py และ TTS_MODEL อีกแล้ว ไม่ต้องลบ แค่ไม่เรียกใช้");
+    // review 17 พ.ย. 2569 (EP4 on): upbeat music matched to each scene, and Thai-aware subtitle line breaks
+    if(!["2026-11-03","2026-11-17","2026-12-01"].includes(d.date)){
+      const yt=(t.match(/ชื่อบน YouTube: ([^\n]*)/)||[])[1];
+      t=t.replace(/ชื่อตอน: ([^\n]*)/,(m,v)=>v.length>30&&yt?"ชื่อตอน: "+yt:m);
+      const P=(d.drama&&d.drama.sb&&d.drama.sb.parts)||[];let no=0;const cue=[];
+      const put=(m,k)=>{const L=cue[cue.length-1];if(L&&L[0]===m)L[2]=k;else cue.push([m,k,k])};
+      P.forEach((p,pi)=>p.scenes.forEach(sc=>{no++;const T=(sc.title||"")+" "+(sc.visual||"");
+        const m=/ช็อตหยุดคิด|หยุดคิด|จุดตัดสินใจ/.test(T)?"เงียบ (ฉากหยุดคิด มี sting ต้นฉาก)"
+          :/เคยเกิดขึ้นจริง|เคสจริง|ถ้าพลาด|สัญญาณเตือน|ผลที่ตามมา/.test(sc.title||"")?"tense"
+          :pi>0&&/ตั้งใจดี|ทำตามขั้นตอน|ทางออก|ติดตัว|เริ่มจาก|ปิดท้าย/.test(sc.title||"")?"uplift"
+          :pi===0?(no===1?"drive":"pulse"):pi===1?"pulse":"uplift";put(m,no)}));
+      if(MUSX[d.date]){cue.length=0;MUSX[d.date].forEach(c=>cue.push(c))}
+      if(cue.length)t=t.replace(/แผนเพลง \(อารมณ์ตามฉาก\): [^\n]*/,"แผนเพลง (อารมณ์ตามฉาก): "+cue.map(([m,a,b])=>`ฉาก ${a===b?a:a+"–"+b}: ${m}`).join(" · ")+" · sting ที่วินาที 0 พร้อมป้ายชื่อตอน");
+      t=t.replace(/(- เพลง: คลังเพลงกลาง \.\.\/_template\/music\/ ใช้ร่วมทุกตอน[^\n]*)/,"$1\n  · ตั้งแต่ EP4 เพลงต้องเร้าใจ มีจังหวะชัด (beat/pulse ราว 100–128 BPM แนว corporate/cinematic สมัยใหม่ ไม่ใช่เปียโนช้าล้วน) เพิ่มอารมณ์ในคลัง: drive_ (กระฉับกระเฉง เริ่มวันทำงาน มีพลัง) · pulse_ (มีจังหวะชวนลุ้น อยากรู้ต่อ ใช้ตอนมีเรื่องให้เอะใจหรืออธิบายความเสี่ยง) · uplift_ (มีพลัง สดใส คลี่คลายไปทางดี ใช้ตอนหาทางออกและปิดท้าย) · tense_ ใช้แบบที่มีจังหวะ (pulse ต่ำ ๆ ไม่หลอน ไม่น่ากลัว ตามโทนซีรีส์ที่ไม่ขู่) · หาเพลงเพิ่มจาก Pixabay Music อารมณ์ละ 2–3 เพลงแบบเดียวกับคลังเดิม · เลือกเพลงให้เข้ากับเหตุการณ์ของแต่ละฉากจริง ๆ (อ่านบทก่อน) และเปลี่ยนเพลงตามแผนด้วย crossfade 2 วินาทีที่รอยต่อคลิป");
+      t=t.replace(/   - เพลงเป็นแค่เสียงคลอเบา ๆ อยู่ข้างหลัง[^\n]*/,"   - เพลงต้องได้ยินชัดและช่วยให้คลิปมีพลัง แต่เสียงพูดต้องชัดกว่าเสมอ");
+      t=t.replace(/   - เพลงประกอบตามส่วนที่ 1 วนให้พอความยาว[^\n]*/,"   - เพลงประกอบตามส่วนที่ 1 วนให้พอความยาว ระดับพื้นช่วงไม่มีคนพูดราว -24 LUFS (ต่ำกว่าเสียงพูดราว 10 dB เมื่อเสียงพูดอยู่ที่ -14 LUFS) ให้เพลงขึ้นมาชัดในช่วงเว้นระหว่างประโยคและรอยต่อฉาก");
+      t=t.replace(/(   - ทุกช่วงที่มีเสียงพูดหรือเสียงบรรยาย ให้เพลงเบาลงอัตโนมัติอีกประมาณ )10 dB/,"$112 dB");
+      if(paceOn(d))t=t.replace(/   - ความยาวแต่ละคลิป: ใช้ทั้งคลิป[^\n]*/,"   - ความยาวแต่ละคลิป: ตอนนี้ล็อกจังหวะพูด (ราว 3.85 พยางค์/วินาที) ไม่ล็อกความยาว คลิปจึงอาจมีช่วงเงียบท้ายคลิป ใช้ตั้งแต่เฟรมแรก (ห้ามตัดหัว) ส่วนท้ายคลิปเก็บไว้ 0.8 วินาทีหลังคำพูดสุดท้าย แล้วตัดช่วงเงียบที่เกินออก ห้ามตัดกลางท่าทาง ห้ามเร่งหรือยืดเสียง ช็อตภาพนิ่งทำแบบเดียวกัน (ยาวตามเสียงในคลิป 360p + 0.8 วินาที) จดในรายงานว่าตัดท้ายคลิปไหนกี่วินาที");
+      t=t.replace("ffmpeg silencedetect (noise=-35dB:d=0.35)","ffmpeg ที่กรองเฉพาะย่านเสียงพูดก่อน (highpass=f=200,lowpass=f=3500,silencedetect=noise=-30dB:d=0.3) เพราะคลิปที่มีเสียงบรรยากาศ (เครื่องชงกาแฟ แอร์) ใช้ -35dB แบบเดิมแล้วหาช่วงเงียบไม่เจอ ถ้ายังไม่เจอช่องว่างระหว่างประโยคให้ลอง -28dB แล้วค่อยถอยไปใช้ [ช่วงวินาที] ในบท");
+      t=t.replace(/   - บรรทัดละไม่เกิน 26 ตัวอักษร แผ่นละไม่เกิน 2 บรรทัด ตัดตามช่องว่างเท่านั้น[^\n]*/,
+`   - ซับต้องตรงกับเสียงพูด: ข้อความทุกคำตามบท ไม่ย่อ ไม่สรุป ไม่ตกหล่น หนึ่งแผ่นมีผู้พูดคนเดียว ห้ามรวมประโยคของสองคนในแผ่นเดียว แผ่นต้องขึ้นพร้อมเสียงแรกของประโยค (±0.15 วินาที) และหายไม่เกิน 0.2 วินาทีหลังเสียงจบ ถ้าเสียงในคลิปพูดไม่ตรงบท ให้ซับยึดบทแต่จดไว้ในรายงาน
+   - การตัดคำภาษาไทย (สำคัญ): ภาษาไทยไม่มีช่องว่างระหว่างคำ ห้ามตัดตามจำนวนตัวอักษรเฉย ๆ ให้ใช้ PyThaiNLP (pip install pythainlp, word_tokenize engine="newmm", keep_whitespace=True) เพิ่มคำในพจนานุกรมไม่ให้ถูกหั่น: ชื่อตัวละครและศัพท์ในบท เช่น มายด์ ก้อง นุ่น Compliance NDA ใบเสนอราคา ข้อมูลสาธารณะ บริการหลังการขาย แคตตาล็อก ผู้ผลิต ต้นทุน คู่แข่ง
+     · แบ่งแผ่น: ตัดที่ช่องว่างในบท (ช่วงหายใจ/วลี) ก่อนเสมอ ถ้าวลีเดียวยังยาวเกินจึงตัดที่ขอบคำจาก PyThaiNLP · แต่ละแผ่นควรเป็นวลีที่อ่านจบในตัว
+     · ความยาวบรรทัด: นับเฉพาะตัวอักษรที่กินที่ (ไม่นับสระบน/ล่างและวรรณยุกต์ ั ิ ี ึ ื ุ ู ็ ่ ้ ๊ ๋ ์) ไม่เกิน 26 ต่อบรรทัด แผ่นละไม่เกิน 2 บรรทัด ให้สองบรรทัดยาวใกล้เคียงกัน
+     · ห้ามตัดกลางคำหรือกลางพยางค์ ห้ามขึ้นบรรทัดด้วยสระหน้า/หลังที่ต้องเกาะคำก่อน หรือ ๆ ะ า ำ ์ ห้ามแยกคำซ้ำ "ใด ๆ" "ใจเย็น ๆ" ออกจากกัน ห้ามแยกตัวเลขกับหน่วย ห้ามแยก "ไม่" "ได้" "ให้" ออกจากคำกริยาที่ตามมาถ้าบรรทัดยังพอ และห้ามจบบรรทัดด้วยคำเชื่อมสั้น ๆ (และ กับ ที่ ของ ว่า แต่) ถ้าย้ายไปบรรทัดถัดไปได้
+     · เวลาแต่ละแผ่นแบ่งตามสัดส่วนตัวอักษรภายในช่วงเสียงของประโยคนั้น แต่ละแผ่นอยู่บนจออย่างน้อย 1.0 วินาที แผ่นต่อกันไม่ทับเวลา
+     · ตรวจก่อนเรนเดอร์: พิมพ์ cards.txt ทั้งหมดในรายงาน แล้วอ่านทวนว่าทุกบรรทัดตัดตรงขอบคำ ไม่มีคำขาดครึ่ง`);
+    }
     if(/เสียงปลายสายอยู่ในไฟล์/.test(t))t=t.replace(/(- ช็อตตาม "ช็อตภาพนิ่ง" ในส่วนที่ 1 มีคลิป[^\n]*)/,'$1\n- ไฟล์ที่มีตัว p ต่อท้ายเลขช็อต (เช่น 02p, 13p, "02p ….mp4", "02 p.mp4") เป็นไฟล์เสียงปลายสายเท่านั้น: ห้ามนำมาต่อเป็นคลิปในลำดับภาพ ห้ามนับเป็นไฟล์เลขซ้ำของช็อต 02 หรือ 13 (คลิปภาพของช็อตคือไฟล์ที่ไม่มี p) และห้ามใช้ภาพจากไฟล์ p เด็ดขาด\n- เสียงปลายสายโทรศัพท์: ช็อตที่มีบรรทัด "เสียงปลายสายอยู่ในไฟล์ NNp" ให้ใช้ภาพและเสียงตัวละครจากคลิป NN ตามปกติ แล้วเอาเสียงจากคลิป NNp (360p ห้ามใช้ภาพ) มาวางทับตั้งแต่วินาทีที่ 0 ของคลิป NN เวลาตรงกันแล้ว โดยรวมเสียงเข้ากับคลิป NN เป็นไฟล์ช็อตเดียวก่อนนำไปต่อ (ทำในขั้นเตรียมคลิปรายช็อต ห้ามวางเสียงปลายสายบนไทม์ไลน์รวมทั้งตอน เพราะความยาวคลิปจะทำให้เวลาเลื่อน) ใส่เสียงโทรศัพท์: highpass=f=300, lowpass=f=3400, acompressor เบา ๆ เบากว่าเสียงตัวละครราว 3 dB ถ้า silencedetect เจอว่าทับเสียงตัวละคร ให้เลื่อนไปช่วงที่ตัวละครเงียบในคลิป NN แล้วจดในรายงาน ซับของบรรทัดปลายสายใช้สไตล์เดียวกัน');
     return t}
   function editPrompt(d,R){   // review 27 ต.ค. 2569: one fixed Claude Code editing prompt per episode, same pattern for all 72
@@ -2238,7 +2431,7 @@ ${files.join("\n")}
     L.push("","หมายเหตุ: คำสั่งตัดต่อ (Claude Code) สร้างเสียงพากย์ทุกบรรทัดให้อัตโนมัติ ใช้บทนี้ตรวจหรือทดลองเสียงใน Google AI Studio");
     return L.join("\n");
   }
-  return {build,allText,voText,edits,audioInfo,LOC,REF:()=>CS.REF,plateText,musicPlan,editPrompt,ytText,moodFile:d=>MOODF[moodOf(d)][0],musicLinks:d=>{const k=moodOf(d),L=[[MOODF[k][0],MUSIC[k]],["sting.mp3",MUSIC.s]];if(k==="t")L.splice(1,0,["office.mp3 (ช่วงหลังหยุดคิด)",MUSIC.c]);return L}};
+  return {sp:t=>SP(t),build,allText,voText,edits,audioInfo,LOC,REF:()=>CS.REF,plateText,musicPlan,editPrompt,ytText,lineText,moodFile:d=>MOODF[moodOf(d)][0],musicLinks:d=>{const k=moodOf(d),L=[[MOODF[k][0],MUSIC[k]],["sting.mp3",MUSIC.s]];if(k==="t")L.splice(1,0,["office.mp3 (ช่วงหลังหยุดคิด)",MUSIC.c]);return L}};
 })();
 function flCopy(get,label){const b=el("button",{type:"button",class:"sb-copy fl-copy",text:label||"คัดลอก"});b.addEventListener("click",async()=>{const l=b.textContent;try{await navigator.clipboard.writeText(get());b.textContent="คัดลอกแล้ว ✓"}catch(e){b.textContent="คัดลอกไม่ได้"}setTimeout(()=>b.textContent=l,1500)});return b}
 const SETS={office:"ฉาก · ออฟฟิศชั้น 12",coffee:"ฉาก · มุมกาแฟ",glass:"ฉาก · ห้องประชุมกระจก",lift:"ฉาก · หน้าลิฟต์ชั้น 12",exec:"ฉาก · ห้องผู้บริหาร",board:"ฉาก · ห้องประชุมใหญ่",plant:"ฉาก · โรงงาน",wh:"ฉาก · คลังสินค้า"};
@@ -2295,10 +2488,13 @@ function renderFlow(d){   // review 7 พ.ย. 2569: compact layout — one tool
     flCopy(()=>FLW.allText(d,R),"คำสั่งทั้งตอน"),flCopy(()=>FLW.plateText(d).join("\n"),"ข้อความป้ายชื่อตอน"),DUB?flCopy(()=>FLW.voText(d,R),"บทพากย์ไทย"):null,
     flCopy(()=>{const MP=FLW.musicPlan(d);return MP.map(([a,c])=>a+": "+c).join("\n")},"แผนเพลง")));
   box.append(el("div",{class:"fl2-bar"},
-    flCopy(()=>checkPrompt(d,R),"คำสั่งเช็คความพร้อม"),flCopy(()=>FLW.editPrompt(d,R),"คำสั่งตัดต่อ (Claude Code)"),flCopy(()=>FLW.ytText(d).title,"ชื่อ YouTube"),flCopy(()=>FLW.ytText(d).desc,"คำอธิบาย YouTube"),more));
+    flCopy(()=>FLW.editPrompt(d,R),"คำสั่งตัดต่อ (Claude Code)"),flCopy(()=>FLW.ytText(d).title,"ชื่อ YouTube"),flCopy(()=>FLW.ytText(d).desc,"คำอธิบาย YouTube"),flCopy(()=>FLW.lineText(d),"ข้อความ LINE")));   // review 17 พ.ย. 2569: only the buttons in use
   // legend + ingredients
   const xs=R.ids.filter(k=>!(k in M));
   box.append(el("div",{class:"fl2-leg"},
+    (()=>{const P=R.out.flatMap(r=>(r.shots||[]).map((x,k)=>[pad(r.s.no)+((r.shots.length>1)?"."+(k+1):""),x])).filter(([f,x])=>x.pace);if(!P.length)return null;
+      const bad=P.filter(([f,x])=>!x.pace.ok).length,tab=()=>"ตารางจังหวะพูด (ล็อกความเร็ว 3.85 พยางค์/วิ ไม่ล็อกความยาว · นับพยางค์อัตโนมัติ คลาดได้ ±1)\nช็อต | ความยาวคลิป | จำนวนพยางค์ | เวลาพูด | ผ่าน/ต้องแก้\n"+P.map(([f,x])=>`${f} | ${x.gen} วิ | ${x.pace.syl} | ${x.pace.talk} วิ | ${x.pace.ok?"ผ่าน":"ต้องแก้: "+x.pace.tip}`).join("\n")+`\nรวมทั้งตอนราว ${Math.round(P.reduce((n,[f,x])=>n+x.gen,0))} วินาที`;
+      return el("p",{},el("b",{text:"จังหวะพูด 3.85 พยางค์/วิ: "}),bad?el("span",{class:"fl2-w",text:`ต้องแก้ ${bad} ช็อต`}):el("span",{text:`ผ่านครบ ${P.length} ช็อต`})," ",flCopy(tab,"ตารางพยางค์"))})(),
     el("p",{},el("b",{text:`${nShots} ช็อต`}),n360?` · ${n360} ช็อต 360p (เอาแค่เสียง ภาพใช้ภาพนิ่ง)`:"" ," · 9:16 · Omni Flash"),
     el("p",{class:"muted"},"ภาพนิ่ง: โหมดสร้างภาพ + แนบตัวละคร/ฉากตามป้าย · วิดีโอ: Video › Ingredients + ตัวละครชุดเดิม + ภาพนิ่งนั้น · ความยาวตามช็อต · โหลดไฟล์ไว้ในโฟลเดอร์ตอน ขึ้นต้นชื่อด้วยเลขช็อต"),
     xs.length?el("div",{class:"fl2-x"},el("span",{class:"muted",text:"ตัวละครสมทบ (แนบภาพเอง):"}),...xs.map(k=>el("span",{class:"fl2-xc"},(R.C.F.x[k]&&R.C.F.x[k][2])||R.C.thLab(k),flCopy(()=>FLW.REF()+"A fictional "+R.C.look(k)+".","ภาพอ้างอิง")))):null));
@@ -2311,6 +2507,7 @@ function renderFlow(d){   // review 7 พ.ย. 2569: compact layout — one tool
       return el("div",{class:"fl2-shot"+(x.kb?" lo":"")},
         el("span",{class:"fl2-f",text:f}),
         el("span",{class:"fl2-len",text:x.kb&&DUB?"ภาพนิ่ง":x.gen+" วิ"}),
+        x.pace?el("span",{class:"fl2-syl"+(x.pace.ok?"":" bad"),title:x.pace.ok?`คลิป ${x.gen} วิ เหลือเงียบท้ายราว ${Math.round((x.gen-0.5-x.pace.talk)*10)/10} วิ`:x.pace.tip,text:`${x.pace.syl} พยางค์ · พูด ${x.pace.talk} วิ · `+(x.pace.ok?"ผ่าน":"ต้องแก้: "+x.pace.tip)}):null,
         x.kb&&!DUB?el("span",{class:"fl2-360",title:"สร้าง 360p เอาแค่เสียงบรรยาย ตอนตัดต่อใช้ภาพนิ่งเคลื่อนกล้อง",text:"360p · เสียง"}):null,
         el("span",{class:"fl2-cs"},...chips),
         el("span",{class:"fl2-btn"},flCopy(()=>x.img,"ภาพนิ่ง"),x.kb&&DUB?null:flCopy(()=>x.vid,"วิดีโอ"),x.pv?flCopy(()=>x.pv,"เสียงปลายสาย"):null),
@@ -2359,11 +2556,11 @@ const dseq=document.getElementById("dlg-seq");
 document.getElementById("seq-open").addEventListener("click",()=>{if(!dseq.open){try{dseq.showModal()}catch(e){dseq.setAttribute("open","")}}dseq.scrollTop=0});
 document.getElementById("seq-x").addEventListener("click",()=>dseq.close());
 dseq.addEventListener("click",e=>{if(e.target===dseq)dseq.close()});
-(function(){const tb=document.getElementById("seqtbl");if(!tb)return;
+function drawSeq(){const tb=document.getElementById("seqtbl");if(!tb)return;
  const ROWS=[["หัวข้อหลัก · มีทุกปี",[["Governance / Code of Conduct",["ธรรมาภิบาลและการตัดสินใจเชิงจริยธรรม"]],["Anti-Corruption",["การต่อต้านการทุจริตคอร์รัปชัน"]],["Inside Information / การซื้อขายหลักทรัพย์",["ข้อมูลภายในและการซื้อขายหลักทรัพย์"]],["PDPA / Information Security",["การคุ้มครองข้อมูลส่วนบุคคล","ความมั่นคงปลอดภัยสารสนเทศและ AI"]],["Whistleblowing",["การแจ้งเบาะแสและข้อร้องเรียน"]]]],
   ["หัวข้อหลัก · ปีแรก แล้วกลับมาทวนอีก 1 ครั้ง",[["Conflict of Interest",["ความขัดแย้งทางผลประโยชน์"]],["Safety",["ความปลอดภัย อาชีวอนามัย และสภาพแวดล้อมการทำงาน"]],["Fair Competition",["การแข่งขันทางการค้าอย่างเป็นธรรม"]],["Human Rights",["สิทธิมนุษยชน"]],["Environment",["สิ่งแวดล้อมและสภาพภูมิอากาศ"]],["ทรัพย์สินทางปัญญา",["ทรัพย์สินทางปัญญา"]]]],
   ["เรื่องเสริมตามลักษณะธุรกิจ",[["สัญญา",["การบริหารสัญญา"]],["ความเสี่ยง / ควบคุมภายใน",["การควบคุมภายใน"]]]]];
- const fy=d=>d.date<"2027-11"?0:d.date<"2028-11"?1:2, short=m=>m.replace(/ 25(\d\d)$/," $1");
+ const fy=d=>d.pub<"2027-11"?0:d.pub<"2028-11"?1:2, short=m=>m.replace(/ 25(\d\d)$/," $1");
  let h='<thead><tr><th>หัวข้อ</th><th>ปีที่ 1<small>พ.ย. 69 – ต.ค. 70</small></th><th>ปีที่ 2<small>พ.ย. 70 – ต.ค. 71</small></th><th>ปีที่ 3<small>พ.ย. 71 – ต.ค. 72</small></th></tr></thead><tbody>';
  let no=0;
  ROWS.forEach(([g,items])=>{h+=`<tr class="grp"><td colspan="4">${g}</td></tr>`;
@@ -2371,7 +2568,8 @@ dseq.addEventListener("click",e=>{if(e.target===dseq)dseq.close()});
    const E=[{},{},{}];DATA.filter(d=>d.w&&d.date&&cats.includes(d.cat)).forEach(d=>{const y=fy(d),m=short(d.m);if(!ys[y].includes(m)){ys[y].push(m);E[y][m]=[]}if(d.ep)E[y][m].push(d.ep)});
    const lbl=(y,m)=>{const e=E[y][m].sort((p,q)=>p-q);return e.length?`${m} <small class="eps">EP${e.length>1&&e[e.length-1]-e[0]===e.length-1?e[0]+"–"+e[e.length-1]:e.join(", ")}</small>`:m};
    h+=`<tr><td class="t"><span class="tno">${no}.</span>${lab}</td>${ys.map((a,y)=>a.length?`<td class="y">${a.map(m=>lbl(y,m)).join(" · ")}</td>`:'<td class="y no">–</td>').join("")}</tr>`})});
- tb.innerHTML=h+"</tbody>";})();
+ tb.innerHTML=h+"</tbody>";}
+drawSeq();
 /* ---- Storyboard editor: edit on page, commit to GitHub (password-protected token) ---- */
 const GH={owner:"Thanitinw",repo:"CGR_Awareness",branch:"main",key:"src/editor-key.json",rows:"src/rows9.json",page:"index.html"};
 const TE=new TextEncoder();
@@ -2474,7 +2672,7 @@ async function saveClip(d,parts,tok,ver){
   for(let k=0;k<3;k++){
     try{
       await commitFiles(tok,[
-        {path:GH.rows,content:async base=>{const D=JSON.parse(await ghRaw(GH.rows,base,tok));const row=D.find(x=>x.m===d.m&&x.w===d.w);if(!row)throw new Error("ไม่พบคลิปนี้ในข้อมูลบน GitHub");const tg=ver==="drama"?row.drama:row;if(!tg)throw new Error("ไม่พบเวอร์ชันละครของคลิปนี้บน GitHub");applyEdit(tg,parts);updated=JSON.parse(JSON.stringify(tg));saveClip._D=D;return JSON.stringify(D,null,1)}},
+        {path:GH.rows,content:async base=>{const D=JSON.parse(await ghRaw(GH.rows,base,tok));const row=D.find(x=>x.m===d.m0&&x.w===d.w);if(!row)throw new Error("ไม่พบคลิปนี้ในข้อมูลบน GitHub");const tg=ver==="drama"?row.drama:row;if(!tg)throw new Error("ไม่พบเวอร์ชันละครของคลิปนี้บน GitHub");applyEdit(tg,parts);updated=JSON.parse(JSON.stringify(tg));saveClip._D=D;return JSON.stringify(D,null,1)}},
         {path:GH.page,content:async base=>{const h=await ghRaw(GH.page,base,tok);const p=h.indexOf("const DATA = "),q=h.indexOf("\n",p);if(p<0||q<0)throw new Error("โครงไฟล์ index.html ไม่ตรงรูปแบบ");return h.slice(0,p)+"const DATA = "+JSON.stringify(saveClip._D).replace(/<\//g,"<\\/")+";"+h.slice(q)}}
       ],`แก้สตอรีบอร์ด: ${label} – ${d.topic}`);
       return updated;
@@ -2608,8 +2806,9 @@ renderSupporting();renderSets();renderBrand();
     ["s5","ตัดต่อ","พากย์ไทย ต่อคลิป ซับ ฮุก ป้ายชื่อ ส่งออก MP4 ≤3 นาที","ดูคลิปเต็ม สั่งแก้ตามวินาที"],
     ["s6","อัปโหลด YouTube","เตรียมชื่อ คำอธิบาย แท็ก ภาพปก แล้วอัปแบบส่วนตัว","ตรวจข้อความ แล้วสั่งเผยแพร่"]];
   const LB={wait:"ยังไม่ถึง",you:"รอไฟล์จากคุณ",queued:"รอ Claude เริ่ม",work:"Claude กำลังทำ",review:"รอคุณตรวจ",revise:"สั่งแก้แล้ว · รอ Claude",done:"ผ่าน"};
-  const EPS=CLIPS.filter(d=>d.drama).slice().sort((a,b)=>a.date<b.date?-1:1);
+  const EPS=CLIPS.filter(d=>d.drama).slice().sort((a,b)=>a.ep-b.ep);
   const $=id=>document.getElementById(id);
+  window.__pbRefresh=()=>{EPS.sort((a,b)=>a.ep-b.ep);try{drawEps();drawEp()}catch(e){}};
   let db=null,me=null,edit=false,all={},cur=null,unDoc=null,unLog=null,docData=null,busy=false;
   const MON=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
   const when=t=>{if(!t)return"";const d=new Date(t);if(isNaN(d))return"";const b=new Date(d.getTime()+7*36e5);return `${b.getUTCDate()} ${MON[b.getUTCMonth()]} ${String(b.getUTCFullYear()+543).slice(2)} ${String(b.getUTCHours()).padStart(2,"0")}:${String(b.getUTCMinutes()).padStart(2,"0")}`};
@@ -2695,6 +2894,86 @@ renderSupporting();renderSets();renderBrand();
     }catch(e){clearTimeout(t);sys.textContent="เชื่อมต่อไม่ได้"}
   })();
 })();
+/* ---- episode order: drag & drop, saved in db prod/_order (editors only); re-numbers EP and release dates site-wide ---- */
+function drawNext(){
+  const row=d=>el("tr",{},el("td",{class:"eps nx",text:EP(d)}),el("td",{class:"eps nx",text:thS(d.pub)}),el("td",{},el("b",{class:"nxt",text:d.topic}),el("span",{class:"eps",text:`${d.cat} · ${d.policy}`})));
+  ["a","b"].forEach(a=>{const L=NEXT.filter(x=>x.arc===a).sort((p,q)=>p.ep-q.ep),tb=document.getElementById("nx-"+a);if(tb)tb.replaceChildren(...L.map(row));
+    const r=document.getElementById("nx-r"+a);if(r&&L.length)r.textContent=`${EP(L[0])}–${EP(L[L.length-1])} · ${thS(L[0].pub)} – ${thS(L[L.length-1].pub)}`});
+}
+let ordEdit=false,ordDb=null,ordMe=null,ordTimer=null,ordBusy=false;
+function refreshSchedule(){try{drawOv()}catch(e){}try{render()}catch(e){}try{renderStatus()}catch(e){}try{drawSeq()}catch(e){}drawNext();drawOrd();window.__pbRefresh&&window.__pbRefresh()}
+function ordSave(){clearTimeout(ordTimer);ordTimer=setTimeout(async()=>{if(!ordDb||!ordEdit)return;const sys=document.getElementById("ord-sys");
+  try{ordBusy=true;sys.textContent="กำลังบันทึก…";await ordDb.doc("prod/_order").set({ids:ORDER,at:new Date().toISOString(),by:ordMe||""});sys.textContent="บันทึกแล้ว · ทุกคนที่เปิดหน้านี้เห็นลำดับใหม่"}
+  catch(e){sys.textContent="บันทึกไม่ได้: "+(e&&e.message||"")}finally{ordBusy=false}},700)}
+function ordMove(from,to){if(to<2||from<2||to>=ORDER.length||from===to)return;const a=ORDER.slice(),[k]=a.splice(from,1);a.splice(to,0,k);applyOrder(a);refreshSchedule();ordSave();
+  const li=document.querySelector(`#ord-list li[data-id="${k}"]`);if(li&&li.offsetParent){li.scrollIntoView({block:"nearest"});const b=li.querySelector(to<from?".up":".dn");(b&&!b.disabled?b:li.querySelector(".hd")).focus()}}
+function drawOrd(){
+  const ol=document.getElementById("ord-list");if(!ol)return;ol.classList.toggle("ro",!ordEdit);
+  ol.replaceChildren(...ORDER.map((k,i)=>{const d=SCH[k],lock=i<2,title=d.next?d.topic:(d.drama&&d.drama.title)||d.topic;
+    const hd=el("button",{class:"hd",type:"button","aria-label":`ลาก ${EP(d)} เพื่อย้าย`,title:lock?"ปล่อยแล้ว ล็อกไว้":"ลากเพื่อย้าย"},"⠿");
+    const up=el("button",{class:"up",type:"button","aria-label":`เลื่อน ${EP(d)} ขึ้น`},"↑"),dn=el("button",{class:"dn",type:"button","aria-label":`เลื่อน ${EP(d)} ลง`},"↓");
+    if(lock||!ordEdit){hd.disabled=true;up.disabled=true;dn.disabled=true}if(i<=2)up.disabled=true;if(i===ORDER.length-1)dn.disabled=true;
+    up.addEventListener("click",()=>ordMove(ORDER.indexOf(k),ORDER.indexOf(k)-1));dn.addEventListener("click",()=>ordMove(ORDER.indexOf(k),ORDER.indexOf(k)+1));
+    if(!lock)hd.addEventListener("pointerdown",e=>ordDrag(e,k));
+    return el("li",{"data-id":k,class:lock?"lock":""},hd,el("span",{class:"ep",text:EP(d)}),el("span",{class:"dt",text:thS(d.pub)}),
+      el("span",{class:"tt"},el("b",{},title,d.next?el("span",{class:"nw",text:"ตอนใหม่"}):null),el("small",{text:shortCat(d.cat)})),el("span",{class:"mv"},up,dn))}));
+}
+function ordDrag(e,k){
+  if(!ordEdit||e.button>0)return;e.preventDefault();
+  const ol=document.getElementById("ord-list"),li=ol.querySelector(`li[data-id="${k}"]`),h=e.currentTarget;if(!li)return;
+  li.classList.add("drag");let lastY=e.clientY,scr=null;
+  const place=y=>{const items=[...ol.children];for(const it of items){if(it===li||it.classList.contains("lock"))continue;const r=it.getBoundingClientRect();
+      if(y>=r.top&&y<=r.bottom){if(y<r.top+r.height/2){if(it.previousElementSibling!==li)ol.insertBefore(li,it)}else if(it.nextElementSibling!==li)ol.insertBefore(li,it.nextElementSibling);break}}
+    const f=ol.children[2];if(f&&[...ol.children].indexOf(li)<2)ol.insertBefore(li,f)};
+  const tick=()=>{const r=ol.getBoundingClientRect(),z=40;const v=lastY<r.top+z?-12:lastY>r.bottom-z?12:0;if(v){ol.scrollTop+=v;place(lastY)}};
+  scr=setInterval(tick,30);
+  const mv=ev=>{lastY=ev.clientY;place(ev.clientY)};
+  const up=()=>{clearInterval(scr);window.removeEventListener("pointermove",mv);window.removeEventListener("pointerup",up);window.removeEventListener("pointercancel",up);li.classList.remove("drag");
+    const ids=[...ol.children].map(x=>x.dataset.id);if(ids.join()!==ORDER.join()){applyOrder(ids);refreshSchedule();ordSave()}else drawOrd()};
+  window.addEventListener("pointermove",mv);window.addEventListener("pointerup",up);window.addEventListener("pointercancel",up);
+}
+drawNext();drawOrd();
+
+/* drag a card in the Action Plan calendar onto another week to move that episode there (editors only) */
+function calHint(){const h=document.getElementById("cal-hint");if(!h)return;document.getElementById("cal")?.classList.toggle("dnd",ordEdit);
+  h.replaceChildren(...(ordEdit?[el("b",{text:"ลากการ์ดไปวางบนสัปดาห์อื่นเพื่อย้ายตอน"})," ตอนอื่นเลื่อนตามอัตโนมัติ · บนมือถือกดค้างแล้วลาก · EP1–EP2 ล็อกไว้"]:[ordDb===null&&window.claude?"ลากย้ายตอนได้เฉพาะผู้มีสิทธิ์แก้ไข (ต้องล็อกอิน claude.ai)":"ดูได้อย่างเดียว · ลากย้ายตอนได้เฉพาะผู้มีสิทธิ์แก้ไขเมื่อเปิดใน claude.ai"]))}
+(function(){const cal=document.getElementById("cal");if(!cal)return;
+  let st=null,eat=false;
+  const card=t=>t&&t.closest&&t.closest("#cal [data-id]");
+  const end=()=>{if(!st)return;clearTimeout(st.hold);st.g&&st.g.remove();st.src.classList.remove("src");st.tgt&&st.tgt.classList.remove("tgt");clearInterval(st.scr);
+    window.removeEventListener("pointermove",mv);window.removeEventListener("pointerup",up);window.removeEventListener("pointercancel",cancel);document.removeEventListener("touchmove",tm,{passive:false});st=null};
+  const begin=()=>{st.on=true;st.src.classList.add("src");const g=el("div",{class:"dnd-ghost",text:st.src.querySelector(".ep")?.textContent+" · "+(SCH[st.id].next?SCH[st.id].topic:(SCH[st.id].drama?.title||SCH[st.id].topic))});
+    document.body.append(g);st.g=g;place(st.x,st.y);st.scr=setInterval(()=>{const z=60,v=st.y<z?-14:st.y>innerHeight-z?14:0;if(v){window.scrollBy(0,v);place(st.x,st.y)}},30)};
+  const place=(x,y)=>{st.g.style.left=x+"px";st.g.style.top=y+"px";const t=card(document.elementFromPoint(x,y));const ok=t&&t!==st.src&&ORDER.indexOf(t.dataset.id)>=2?t:null;
+    if(ok!==st.tgt){st.tgt&&st.tgt.classList.remove("tgt");st.tgt=ok;ok&&ok.classList.add("tgt")}};
+  const mv=e=>{if(!st)return;st.x=e.clientX;st.y=e.clientY;if(!st.on){if(Math.hypot(st.x-st.x0,st.y-st.y0)>8){if(st.touch){end();return}begin()}return}place(st.x,st.y)};
+  const tm=e=>{if(st&&st.on)e.preventDefault()};
+  const up=()=>{if(!st)return;const on=st.on,a=st.id,b=st.tgt&&st.tgt.dataset.id;end();if(!on)return;eat=true;setTimeout(()=>eat=false,0);
+    if(b){ordMove(ORDER.indexOf(a),ORDER.indexOf(b));const h=document.getElementById("cal-hint");if(h)h.replaceChildren(el("b",{text:`ย้ายเป็น ${EP(SCH[a])} · ${thS(SCH[a].pub)} แล้ว`})," บันทึกอัตโนมัติ · ลากการ์ดอื่นต่อได้เลย")}};
+  const cancel=()=>end();
+  cal.addEventListener("pointerdown",e=>{if(!ordEdit||e.button>0)return;const c=card(e.target);if(!c)return;const id=c.dataset.id;if(ORDER.indexOf(id)<2)return;
+    st={id,src:c,x0:e.clientX,y0:e.clientY,x:e.clientX,y:e.clientY,on:false,touch:e.pointerType==="touch",tgt:null};
+    if(st.touch)st.hold=setTimeout(()=>{if(st&&!st.on){begin();st.touch=false}},350);
+    window.addEventListener("pointermove",mv);window.addEventListener("pointerup",up);window.addEventListener("pointercancel",cancel);document.addEventListener("touchmove",tm,{passive:false})});
+  cal.addEventListener("click",e=>{if(eat){e.preventDefault();e.stopPropagation()}},true);
+  cal.addEventListener("contextmenu",e=>{if(st&&st.touch!==undefined)e.preventDefault()});
+})();
+calHint();
+(async()=>{
+  const sys=document.getElementById("ord-sys"),rs=document.getElementById("ord-reset");
+  if(!window.claude||!window.claude.use){sys.textContent="ลำดับปัจจุบัน · ลากเรียงได้เมื่อเปิดหน้านี้ใน claude.ai";return}
+  const t=setTimeout(()=>{sys.textContent="เชื่อมต่อฐานข้อมูลไม่ได้ · แสดงลำดับเริ่มต้น"},10000);
+  try{ordDb=await claude.use("db");const u=await claude.use("user");
+    if(!ordDb){clearTimeout(t);calHint();sys.textContent="ลำดับเริ่มต้น · ต้องล็อกอิน claude.ai เพื่อดูลำดับที่บันทึกไว้";return}
+    ordEdit=u?await u.canEdit():false;ordMe=u?await u.id():null;
+    calHint();rs.hidden=!ordEdit;rs.addEventListener("click",()=>{applyOrder(ORDER0);refreshSchedule();ordSave()});
+    ordDb.doc("prod/_order").onSnapshot(sn=>{clearTimeout(t);const x=sn.exists?sn.data():null;
+      if(!ordBusy&&!document.querySelector(".ord li.drag")){const ids=x&&Array.isArray(x.ids)?x.ids:ORDER0;if(normOrder(ids).join()!==ORDER.join()){applyOrder(ids);refreshSchedule()}else drawOrd()}
+      sys.textContent=(ordEdit?"ลากเรียงได้ · บันทึกอัตโนมัติ":"ดูได้อย่างเดียว (ผู้มีสิทธิ์แก้ไขเท่านั้นที่เรียงได้)")+(x&&x.at?" · แก้ล่าสุด "+thS(x.at.slice(0,10)):"")},
+      e=>{clearTimeout(t);sys.textContent="อ่านลำดับไม่ได้: "+(e&&e.message||"")});
+  }catch(e){clearTimeout(t);sys.textContent="เชื่อมต่อไม่ได้"}
+})();
+
 setTab((location.hash||"").slice(1),false);
 window.addEventListener("hashchange",()=>setTab(location.hash.slice(1),false));
 </script>

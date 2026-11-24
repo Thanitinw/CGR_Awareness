@@ -179,6 +179,7 @@ x env [เจ้าหน้าที่สิ่งแวดล้อมโค�
 
 ## 2027-05-04
 x comm [ตัวแทนชุมชน] = the village representative: Thai man, about 60, weathered face, short grey hair, faded blue farmer's shirt
+x gd [หลานสาว] = the village representative's granddaughter: Thai girl, about 7, round cheerful face, black hair in two short pigtails, small woven straw hat, faded pink T-shirt and dark shorts
 1 | site | wide | A work site in the middle of rice fields: a crane lifts an old transformer onto a truck. | crane motor, chains clanking
 2 | site | ins | Close-up: black oil seeps into the soil next to a drainage channel; {f} crouches and points at it // [cu] {h} frowns and answers.
 3 | site | med | {f} follows the drainage channel with his eyes to where it flows out into the rice field next to the site, worried. | water trickling, wind over the fields
@@ -222,7 +223,7 @@ x rival [ตัวแทนคู่แข่ง] = the competitor's sales direc
 12 | glass | med | {j} presents to the sales team in the meeting room, gesturing at a whiteboard while the wall screen stays off // [ins@office] {j} ties the laces of his brand-new brown leather shoes, then jogs off after the team. | footsteps
 
 ## 2027-06-01
-x wife = the team head's wife: Thai woman, about 42, chin-length hair with a straight fringe, round friendly face, casual lilac floral blouse
+x wife [ภรรยา] = the team head's wife: Thai woman, about 42, chin-length hair with a straight fringe, round friendly face, casual lilac floral blouse
 1 | home | med | At the family dinner table, {wife} smiles and shows a stock-trading app on her phone (screen blurred). | cutlery, quiet evening
 2 | home | two | {wife} hands her phone to {h}; a share-price chart glows green on the screen (blurred) and {h}'s smile freezes.
 3 | office | trk | The next morning, {h} walks over to {c}'s desk holding his plain white mug, looking unsure.
@@ -450,7 +451,8 @@ x hd = the IT helpdesk officer: Thai man, about 27, slim, curly hair, orange T-s
 12 | office | med | {a} shuts down her computer and heads home // [ins@~an IT helpdesk room with several monitors] An IT dashboard shows the fake email blocked company-wide (blurred) // [two@coffee] {a} offers a box of Thai pastries to {c} as a thank-you; {c} laughs.
 
 ## 2028-02-01
-x ext = the external consultant: Thai woman, about 45, pixie cut with a grey streak, camel-brown blazer
+x leg [พี่กฎหมาย|ฝ่ายกฎหมาย] = the in-house lawyer: Thai woman, about 40, neat shoulder-length black bob, thin gold-rimmed glasses, navy blazer over a white blouse, grey trousers, company ID badge on a lanyard
+x cli [วิศวกรลูกค้า|ลูกค้า] = the client's factory engineer: Thai man, about 50, square face, short grey-black hair, rimless glasses, white helmet with a blue band, light-grey uniform shirt with an embroidered patch (no readable text), clipboard and pen
 1 | office | ots | In the engineering department, {n} opens the project folder on her monitor, showing dozens of subfolders (blurred).
 2 | office | ins | An email from an external consultant arrives on {n}'s monitor asking for a drawing urgently (blurred). | notification ping
 3 | office | ins | Close-up: {n} opens the share menu and selects the widest sharing option (blurred) // [two] {h} walks past, stops and leans in // [cu] {n} answers, a bit unsure.
@@ -571,6 +573,8 @@ x exe2 [ผู้บริหาร] = the senior executive: Thai man, about 55,
 12 | exec | ins | {exe2} signs an exception-approval form (text blurred) // [med@office] On Monday morning {h} submits the proposal on time // [cu@office] {h} lets out a long sigh, then sips from his plain white mug.
 
 ## 2028-06-06
+x drv [คนขับรถส่งของ] = the delivery truck driver: Thai man, about 45, sun-tanned, short black hair, faded navy work shirt, towel around his neck
+x wkr [เจ้าหน้าที่สโตร์|สโตร์] = the site storekeeper: Thai man, about 25, slim, white helmet, high-visibility vest over a grey T-shirt, clipboard and pen
 1 | sitebox | med | In a small site-office container, {n} sits at the procurement system on her computer (screen blurred).
 2 | sitebox | ins | Close-up: a chat message on {n}'s phone from the site manager containing a username and a partly hidden password (blurred) // [cu] {n} reads it, unsure. | message ping
 3 | sitebox | med | {n} looks at three piles of paperwork on her desk, worried, then phones {a} at head office, the receiver at her ear.

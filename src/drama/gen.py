@@ -526,7 +526,7 @@ def one_shot(fx, b=None):
     t = beats[0][2].rstrip(' .') + '.' + ''.join(' Then, in the same continuous shot, ' + x[2][0].lower() + x[2][1:].rstrip(' .') + '.' for x in beats[1:])
     return ' | '.join([l0, c0, t] + rest)
 def apply_final(dr, date):
-    """review 8 พ.ย. 2569: hand-cut episode (≈2 min, ≤14 shots, one shot per scene) replaces the generated scene list.
+    """review 8 พ.ย. 2569: hand-cut episode (≈2 min, max 2:30, ≤15 shots, one shot per scene) replaces the generated scene list.
     scene = {title, visual, audio, fx} or compact {t, from: old scene no, b: beat, a: audio, fx?, v?}"""
     f = FINAL.get(date)
     if not f: return dr
@@ -537,7 +537,7 @@ def apply_final(dr, date):
             o = old[x['from']]
             fx = x.get('fx') or one_shot(o.get('fx') or raw[o['fno']], x.get('b'))
             return dict(title=x.get('t', o['title']), desc=x.get('t', o['title']), visual=x.get('v', o['visual']), audio=x['a'], screen=[], fx=fx + ' | n:1+', time='0:00–0:00')
-        return dict(title=x['title'], desc=x['title'], visual=x['visual'], audio=x['audio'], screen=[], fx=x['fx'] + ' | n:1+', time='0:00–0:00')
+        return dict(title=x['title'], desc=x['title'], visual=x['visual'], audio=x['audio'], screen=x.get('screen', []), fx=x['fx'] + ('' if ' | n:' in x['fx'] else ' | n:1+'), time='0:00–0:00')
     dr['sb']['parts'] = [dict(name=p['name'], scenes=[mk(x) for x in p['scenes']]) for p in f]
     for n, s in enumerate((s for p in dr['sb']['parts'] for s in p['scenes']), 1): s['no'] = s['fno'] = n
     return dr

@@ -5,55 +5,51 @@
    "scenes": [
     {
      "title": "เปิดเรื่อง",
-     "visual": "เย็นวันพฤหัส ห้องกระจก พี่เซลส์นั่งหน้าแท็บเล็ต ตาล้า บนจอเป็นโฟลเดอร์ไฟล์ลูกค้าพร้อมไฟล์ \"NDA.pdf\"",
+     "visual": "บ่ายวันพฤหัส ห้องกระจก พี่เซลส์นั่งหน้าแท็บเล็ต ตาล้า บนจอเป็นโฟลเดอร์ไฟล์ลูกค้าพร้อมไฟล์ \"NDA.pdf\"",
      "audio": [
       [
        "ผู้บรรยาย",
-       "เย็นวันพฤหัส ลูกค้ารายใหญ่ส่งแบบมาให้เสนอราคา พร้อม NDA หนึ่งฉบับ พรุ่งนี้บ่ายต้องยื่น แต่ยังถอดวัสดุไม่ถึงครึ่ง"
+       "บ่ายวันพฤหัส ลูกค้ารายใหญ่ส่งแบบมาให้เสนอราคา พร้อม NDA หนึ่งฉบับ พรุ่งนี้บ่ายต้องยื่น แต่ยังถอดรายการวัสดุไม่ถึงครึ่ง"
       ]
      ],
-     "fx": "glass | med | Thursday evening in the small glass-walled meeting room, city lights coming on outside: {s} sits with a tablet showing a client folder full of files (screen blurred), rubbing her tired eyes. | quiet room tone | g: ไฟล์ \"NDA.pdf\" ในโฟลเดอร์"
+     "fx": "glass | med | Thursday afternoon, bright natural daylight through the windows: In the small glass-walled meeting room {s} sits with a tablet showing a client folder full of files (screen blurred), rubbing her tired eyes. | quiet room tone | g: ไฟล์ \"NDA.pdf\" ในโฟลเดอร์"
     },
     {
      "title": "ไว้ใจได้",
-     "visual": "พี่เซลส์กดเลือกทั้งโฟลเดอร์ นิ้วค้างเหนือปุ่มแชร์ หันไปบอกน้องใหม่ที่นั่งข้าง ๆ น้องใหม่ชี้ไฟล์ NDA อย่างลังเล",
+     "visual": "02.1 พี่เซลส์นั่งที่โต๊ะ หันไปพูดกับน้องใหม่นอกเฟรมด้วยรอยยิ้มโล่งใจ · 02.2 ใกล้หน้าน้องใหม่ ตอบเบา ๆ อย่างลังเล",
      "audio": [
       [
        "พี่เซลส์",
-       "“น้องใหม่ ส่งทั้งโฟลเดอร์ให้เวนเดอร์เลย คืนนี้เขาถอดราคาให้”"
+       "“น้องใหม่ ส่งไฟล์ให้เวนเดอร์ไปเลยนะ เจ้านี้ร่วมงานกันมาห้าปี ไว้ใจได้”"
       ],
       [
        "น้องใหม่",
-       "“ในนั้นมี NDA นะคะพี่”"
-      ],
-      [
-       "พี่เซลส์",
-       "“เจ้านี้ทำงานกับเรามาห้าปี ไว้ใจได้”"
+       "“แต่ไฟล์ลูกค้ามี NDA นะคะพี่”"
       ]
      ],
-     "fx": "glass | two | {s} selects the whole client folder on the tablet, finger hovering over the share button (interface blurred), and turns to {n} beside her, speaking with tired relief; {n} points hesitantly at one file and speaks softly; {s} answers with a reassuring smile and a small shrug. | quiet room tone"
+     "fx": "glass | med | Thursday afternoon, bright natural daylight: {s} sits at the meeting table, a tablet lying beside her, and turns slightly to talk to a colleague just outside the frame, with a tired but relieved, friendly smile. // [cu] Thursday afternoon, bright natural daylight: {n} sits at the meeting table, looks at a colleague just outside the frame, hesitates for a moment, then replies softly and politely, a little unsure. | quiet room tone | n:2+"
     },
     {
      "title": "เคสจริงในไทย",
-     "visual": "ภาพจำลองข่าว ออฟฟิศบริษัทขนส่ง กระดาษโน้ตรหัสผ่านแปะขอบจอ แฟ้มใบเสนอราคาวางเปิดบนตู้",
+     "visual": "ภาพนิ่ง โต๊ะทำงานในออฟฟิศบริษัทขนส่ง กระดาษโน้ตสีเหลืองแปะขอบจอ แฟ้มเอกสารวางเปิดไว้บนตู้",
      "audio": [
       [
        "ผู้บรรยาย",
        "ปี 2560 บริษัทขนส่งฟ้องอดีตพนักงานที่เอาลูกค้าไปเปิดบริษัทแข่ง แต่ศาลฎีกาให้แพ้ เพราะรหัสผ่านแปะข้างจอ แฟ้มราคาใครก็เปิดได้"
       ]
      ],
-     "fx": "~a Thai logistics company office with cluttered desks and filing cabinets | ins | Mock news reconstruction: a sticky note with a password stuck on the edge of a computer monitor, and an open folder of price quotations lying on a cabinet (no readable text, no logos, no people). | quiet office hum"
+     "fx": "~a Thai logistics company office with desks and filing cabinets | ins | A quiet, empty office desk in daylight: a small yellow sticky note on the edge of a computer monitor and an open document folder resting on a nearby cabinet (no readable writing, no logos, no people). | quiet office hum"
     },
     {
      "title": "ผลที่ตามมา",
-     "visual": "ห้องกระจก พี่เซลส์จ้องไฟล์ NDA บนแท็บเล็ต สีหน้าเริ่มไม่แน่ใจ",
+     "visual": "ห้องกระจก พี่เซลส์นั่งคนเดียว ก้มอ่านไฟล์ NDA บนแท็บเล็ตที่วางเอียงบนโต๊ะ จอหันเข้าหาตัวเอง สีหน้าเริ่มไม่แน่ใจ",
      "audio": [
       [
        "ผู้บรรยาย",
-       "ข้อมูลที่ใครก็หยิบได้ ศาลไม่นับเป็นความลับ ถ้าแบบลูกค้าหลุดถึงคนที่ NDA ไม่อนุญาต บริษัทผิดสัญญา คนกดส่งอาจถูกเลิกจ้าง"
+       "ข้อมูลที่ใครก็หยิบได้ ศาลไม่นับเป็นความลับ ถ้าแบบถูกส่งถึงคนที่ NDA ไม่อนุญาต ถือได้ว่าบริษัทผิดสัญญา"
       ]
      ],
-     "fx": "glass | cu | Back in the meeting room, {s} stares at the NDA file on her tablet (screen blurred), her confident smile slowly fading into doubt. | quiet room tone"
+     "fx": "glass | cu | Thursday afternoon, bright natural daylight through the windows: Back in the meeting room, {s} sits alone at the table reading the NDA on her tablet, which rests on the table propped at a low angle with its screen facing her and away from the camera (only the back of the tablet is visible to the camera; she never turns it or shows it to anyone). She looks down at it, her confident smile slowly fading into doubt. | quiet room tone"
     },
     {
      "title": "หยุดคิด",
@@ -64,7 +60,7 @@
        "เวนเดอร์ไว้ใจได้ แต่คนที่อนุญาตให้ส่งแบบชุดนี้ คือเรา หรือลูกค้า?"
       ]
      ],
-     "fx": "glass | ins | Close-up: {s}'s finger hovers just above the share button on a tablet showing the whole client folder selected (interface blurred). The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet room tone, a soft clock tick"
+     "fx": "glass | ins | Thursday afternoon, bright natural daylight through the windows: Close-up: {s}'s finger hovers just above the share button on a tablet showing the whole client folder selected (interface blurred). The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet room tone, a soft clock tick"
     }
    ]
   },
@@ -81,10 +77,10 @@
       ],
       [
        "พี่ Compliance",
-       "“เชื่อค่ะ แต่ NDA ไม่ได้ถามว่าเราไว้ใจใคร ถามว่าลูกค้าอนุญาตใคร”"
+       "“เชื่อค่ะเวนเดอร์ไว้ใจได้ แต่ NDA ไม่ได้ถามว่าเราไว้ใจใคร ถามว่าลูกค้าอนุญาตใคร”"
       ]
      ],
-     "fx": "coffee | two | At the coffee corner {s}, with {n} beside her, asks {c} a question with a worried face; {c}, holding her coffee cup, answers kindly but firmly. | espresso machine hum"
+     "fx": "coffee | two | Thursday afternoon, bright natural daylight through the windows: At the coffee corner {s}, with {n} beside her, asks {c} a question with a worried face; {c}, holding her coffee cup, answers kindly but firmly. | espresso machine hum"
     },
     {
      "title": "ใครอนุมัติ",
@@ -92,10 +88,10 @@
      "audio": [
       [
        "พี่ Compliance",
-       "“แบบของลูกค้าเป็นข้อมูลลับค่ะ ก่อนส่งออกนอกบริษัท ผู้จัดการฝ่ายขายต้องอนุมัติก่อน แล้วส่งเท่าที่จำเป็น”"
+       "“แบบของลูกค้าเป็นข้อมูลลับค่ะ ก่อนส่งต่อต้องขออนุมัติก่อน”"
       ]
      ],
-     "fx": "coffee | med | At the coffee corner {c} holds up her tablet showing a simple arrow diagram (screen blurred) and explains it to {s} and {n}. | espresso machine hum"
+     "fx": "coffee | med | Thursday afternoon, bright natural daylight through the windows: At the coffee corner {c} holds up her tablet showing a simple arrow diagram (screen blurred) and explains it to {s} and {n}. | espresso machine hum"
     },
     {
      "title": "แล้วถ้าไม่ทันล่ะ",
@@ -110,7 +106,7 @@
        "“อีเมลถามลูกค้าเลยค่ะ ระหว่างรอ ถอดส่วนที่ทำเองได้ไปก่อน”"
       ]
      ],
-     "fx": "coffee | two | {s} rubs her forehead with worry and speaks to {c}; {c} smiles calmly and answers, pointing gently at the tablet in {s}'s hands. | espresso machine hum"
+     "fx": "coffee | two | Thursday afternoon, bright natural daylight through the windows: {s} rubs her forehead with worry and speaks to {c}; {c} smiles calmly and answers, pointing gently at the tablet in {s}'s hands. | espresso machine hum"
     },
     {
      "title": "ทำตามขั้นตอน",
@@ -118,10 +114,10 @@
      "audio": [
       [
        "พี่ Compliance",
-       "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง เช็ก NDA สอง ขอลูกค้ากับผู้จัดการ สาม ส่งเฉพาะไฟล์ที่ใช้ ผ่านลิงก์ที่หมดอายุได้”"
+       "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง เช็ก NDA สอง ขอลูกค้ากับผู้จัดการ สาม ส่งเฉพาะไฟล์ที่จำเป็นต้องใช้ค่ะ”"
       ]
      ],
-     "fx": "coffee | two | {c} holds up her tablet showing three short numbered steps (screen blurred) and explains them one by one to {s}, counting on her fingers; {s} listens closely and nods. | espresso machine hum"
+     "fx": "coffee | two | Thursday afternoon, bright natural daylight through the windows: {c} holds up her tablet showing three short numbered steps (screen blurred) and explains them one by one to {s}, counting on her fingers; {s} listens closely and nods. | espresso machine hum"
     },
     {
      "title": "ถ้าพลาดไปแล้ว",
@@ -129,21 +125,21 @@
      "audio": [
       [
        "ผู้บรรยาย",
-       "ถ้าส่งไปแล้ว อย่าเงียบ แจ้งหัวหน้าทันที ขอให้ผู้รับลบไฟล์และยืนยันเป็นลายลักษณ์อักษร เก็บหลักฐานไว้"
+       "ถ้าส่งไปแล้ว อย่าเงียบ แจ้งหัวหน้าทันที ขอให้ผู้รับลบไฟล์และยืนยันการลบเป็นลายลักษณ์อักษร เก็บหลักฐานไว้"
       ]
      ],
      "fx": "office | ins | Close-up of a smartphone on a desk showing a chat with a shared folder link (screen blurred); a finger taps a menu and chooses to revoke the link. | soft tap sounds, quiet office hum"
     },
     {
      "title": "สัญญาณเตือน",
-     "visual": "ภาพใกล้ แท็บเล็ตบนโต๊ะประชุม เลือกทั้งโฟลเดอร์ลูกค้า เมนูแชร์เปิดค้าง (จอเบลอ)",
+     "visual": "โต๊ะทำงานว่างริมหน้าต่าง แสงบ่าย แท็บเล็ตวางคว่ำจอบนโต๊ะ กล้องค่อย ๆ เลื่อนเข้า (ไม่มีคน)",
      "audio": [
       [
        "ผู้บรรยาย",
-       "สัญญาณเตือนมีครบ ไฟล์มี NDA ผู้รับอยู่นอกบริษัท จะส่งทั้งโฟลเดอร์ทั้งที่ใช้แค่สามไฟล์ และประโยคคุ้นหู ไว้ใจได้"
+       "สัญญาณเตือน ไฟล์ลูกค้ามี NDA จะส่งยกโฟลเดอร์ทั้งที่ใช้จริงแค่สามไฟล์ และประโยคคุ้นหู ไว้ใจได้"
       ]
      ],
-     "fx": "glass | ins | Close-up of a tablet on the meeting table: a whole client folder selected, the share menu open (interface blurred); the camera drifts slowly across it. | quiet room tone"
+     "fx": "office | ins | Thursday afternoon, bright natural daylight: an empty office desk by a large window, a tablet lying on the desk with its screen dark, a coffee mug beside it; nobody at the desk. The camera pushes in slowly toward the tablet. | soft office ambience, air-conditioning hum"
     }
    ]
   },
@@ -152,14 +148,14 @@
    "scenes": [
     {
      "title": "ลูกค้าตอบกลับ",
-     "visual": "ห้องกระจก พี่เซลส์ลุ้นอ่านอีเมลบนแท็บเล็ต แล้วไหล่คลายลง ยิ้มโล่ง หันไปบอกน้องใหม่",
+     "visual": "เช้าวันศุกร์ ห้องกระจก พี่เซลส์ลุ้นอ่านอีเมลบนแท็บเล็ต แล้วไหล่คลายลง ยิ้มโล่ง หันไปบอกน้องใหม่",
      "audio": [
       [
        "พี่เซลส์",
        "“ลูกค้าตอบแล้ว ขอบคุณที่เราถามก่อน ให้เวนเดอร์เซ็น NDA แล้วส่งเฉพาะแบบงานระบบได้เลย”"
       ]
      ],
-     "fx": "glass | two | In the glass meeting room {s} stares tensely at an email on her tablet (screen blurred) with {n} beside her; then her shoulders relax, she smiles with relief and turns to tell {n}, who smiles back. | soft notification chime, quiet room tone"
+     "fx": "glass | two | Friday morning, bright daylight through the windows: In the glass meeting room {s} stares tensely at an email on her tablet (screen blurred) with {n} beside her; then her shoulders relax, she smiles with relief and turns to tell {n}, who smiles back. | soft notification chime, quiet room tone"
     },
     {
      "title": "ส่งเท่าที่จำเป็น",
@@ -170,7 +166,7 @@
        "ผู้จัดการอนุมัติ เวนเดอร์เซ็น NDA น้องใหม่ส่งแค่สามไฟล์ผ่านลิงก์ที่หมดอายุได้ ทันยื่นราคาบ่ายวันศุกร์"
       ]
      ],
-     "fx": "office | med | {n} sits at her desk, carefully selects only three files from a folder on her monitor and sets a link expiry date (screen blurred), then sits back with a small satisfied nod. | mouse clicks"
+     "fx": "office | med | Friday late morning, bright daylight: {n} sits at her desk, carefully selects only three files from a folder on her monitor and sets a link expiry date (screen blurred), then sits back with a small satisfied nod. | mouse clicks"
     },
     {
      "title": "ปิดท้าย",
@@ -182,10 +178,10 @@
       ],
       [
        "ผู้บรรยาย",
-       "งานไม่ได้ช้าลง แค่ถามก่อน ข้อมูลภายใต้ NDA ส่งเฉพาะคนที่อนุญาต เท่าที่จำเป็น"
+       "งานไม่ได้ช้าลง แค่ถามก่อน ข้อมูลภายใต้ NDA ส่งต่อได้เฉพาะคนที่ได้รับอนุญาต เท่าที่จำเป็น"
       ]
      ],
-     "fx": "office | two | Friday afternoon: {s} places a cup of coffee on {n}'s desk and smiles at her gratefully; {n} smiles back. | soft office chatter"
+     "fx": "office | two | Friday afternoon, bright daylight through the windows: {s} places a cup of coffee on {n}'s desk and smiles at her gratefully; {n} smiles back. | soft office chatter"
     }
    ]
   }
@@ -1508,56 +1504,89 @@
  ],
  "2027-05-04": [
   {
-   "name": "Opening: คราบน้ำมันข้างรางระบายน้ำ",
+   "name": "Opening: กลบไว้ก่อน รถต้องออก",
    "scenes": [
     {
-     "from": 2,
-     "a": [
+     "title": "ต้องออกก่อนห้าโมง",
+     "visual": "บ่ายวันศุกร์ ไซต์โซลาร์ฟาร์มกลางทุ่งนา เครนยกหม้อแปลงเก่าขึ้นรถเทรลเลอร์ พี่ต้นดูนาฬิกา โอ๊ตจับเชือกนำทาง ฟ้าไกล ๆ เริ่มครึ้ม",
+     "audio": [
+      [
+       "ผู้บรรยาย",
+       "บ่ายวันศุกร์ ไซต์โซลาร์ฟาร์มกลางทุ่งนา เครนกำลังยกหม้อแปลงตัวเก่าขึ้นรถ ที่ต้องออกจากไซต์ก่อนห้าโมงเย็น"
+      ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | wide | Friday afternoon, hot sun with dark rain clouds gathering on the horizon over the rice fields: a mobile crane lifts an old grey oil-filled transformer off its concrete pad toward the waiting flatbed truck; {h} in a white helmet and high-visibility vest checks his wristwatch, while {f}, also in helmet and vest, guides the swinging load with a tag line. Everyone keeps their mouths closed. | crane motor, chains clanking, hot wind over the fields"
+    },
+    {
+     "title": "น้ำมันหยด",
+     "visual": "โอ๊ตนั่งยองชี้น้ำมันดำหยดจากฐานลงรางระบายน้ำ ตะโกนเรียกพี่ต้น พี่ต้นมองรถ มองนาฬิกา ชี้กองทราย",
+     "audio": [
       [
        "พี่ช่าง",
-       "“หัวหน้าครับ เครื่องจักรน้ำมันรั่วลงดินแถวรางระบายน้ำครับ”"
+       "“พี่ต้นครับ! น้ำมันหยดลงรางระบายน้ำแล้วครับ”"
       ],
       [
        "หัวหน้าไซต์",
-       "“ไม่เยอะหรอก เอาทรายกลบไว้ก่อน รถขนรออยู่”"
+       "“นิดเดียวเอง เอาทรายกลบไว้ก่อน รถต้องออกก่อนห้าโมง ไม่งั้นเสียคิว”"
       ]
-     ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | med | Friday afternoon, hot sun with dark rain clouds gathering on the horizon over the rice fields: {f} crouches at the edge of the empty concrete pad and points urgently at black oil dripping off the pad into the concrete drainage channel, a dark rainbow sheen spreading on the shallow water, and calls up to {h}; {h} glances at the waiting truck and his watch, then answers him firmly and impatiently, waving toward a pile of sand. | oil dripping, crane idling"
     },
     {
-     "from": 3,
-     "a": [
+     "title": "ไหลลงนา",
+     "visual": "โอ๊ตถือพลั่วตักทรายค้างไว้ มองตามรางระบายน้ำที่ลอดรั้วลงนาข้าว เมฆดำกำลังมา หันกลับไปบอกพี่ต้น",
+     "audio": [
       [
        "พี่ช่าง",
-       "“แต่รางนี้ไหลลงนาข้าวข้าง ๆ นะครับ ถ้าฝนตกล่ะ”"
+       "“แต่รางนี้ไหลลงนาข้าวชาวบ้านนะพี่ ฟ้าก็ตั้งเค้าแล้วด้วย”"
+      ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | med | Friday afternoon, hot sun with dark rain clouds gathering on the horizon over the rice fields: {f}, holding a shovel loaded with sand, stands facing {h}; he glances along the drainage channel toward the rice paddies and the dark clouds, then looks back at {h} and speaks, worried and serious; {h} listens. | distant thunder, wind in the rice"
+    },
+    {
+     "title": "คืนนั้นฝนตก",
+     "visual": "(ภาพจินตนาการ) จุดเดิมริมรางระบายน้ำ มุมกล้องเดียวกับฉากพลั่ว แต่เป็นกลางคืนฝนตกหนัก กองทรายกลบคราบน้ำมันไว้ คราบมันซึมออกมาไหลตามรางลงนา",
+     "audio": [
+      [
+       "ผู้บรรยาย",
+       "ถ้าวันนั้นโอ๊ตเอาทรายกลบ คืนนั้นฝนตกหนัก น้ำมันใต้ทรายจะถูกชะลงราง ไหลเข้านาข้าว และลงคลองที่ชาวบ้านใช้"
+      ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | wide | Imagined future: the exact same spot as shots 2 and 6, the edge of the concrete transformer pad above the drainage channel, same fence, solar panels and rice paddies, same camera angle, but at night in heavy rain, cool blue night look, lightning flashing over the panels; a mound of sand now covers the oil stain; a rainbow-coloured oil sheen seeps out from under the sand, rides the rushing water along the channel, under the fence and spreads into the flooded rice paddy. | heavy rain, thunder, rushing water",
+     "screen": [
+      [
+       "ข้อความบนจอ",
+       "ภาพจำลอง: ถ้าวันนั้นเอาทรายกลบ"
       ]
      ]
     },
     {
-     "from": 4,
-     "a": [
+     "title": "คราบมันในคลอง",
+     "visual": "(ภาพจินตนาการ) เช้าวันรุ่งขึ้น ริมคลองส่งน้ำข้างนาข้าว ไกลออกไปเห็นรั้วและแผงโซลาร์ของไซต์ ลุงตัวแทนชุมชนยืนบนคันดิน ชี้คราบน้ำมันสีรุ้งบนผิวน้ำ ปลาลอยตายในบ่อข้างนา",
+     "audio": [
       [
        "ตัวแทนชุมชน",
-       "“ช่วงนี้น้ำในคลองมีคราบมันลอย ไซต์นี้มีอะไรรั่วหรือเปล่าครับ”"
+       "“ปลาลอยตายหมดบ่อ น้ำในคลองมีแต่คราบมัน มาจากไหนเนี่ย”"
+      ]
+     ],
+     "fx": "~a narrow irrigation canal with earthen banks running between green rice paddies in central Thailand, a small fish pond dug beside the paddy, the fence and rows of solar panels of a solar farm small in the distance | wide | Imagined future, the next morning after the storm, grey overcast sky, everything still wet: {comm} stands alone on the muddy earthen bank of the irrigation canal at the edge of his rice paddy, seen at full length; a rainbow-coloured oil sheen covers the canal water and the small fish pond in the foreground, where dead fish float belly-up; {comm} points down at the oily water and mutters to himself, upset and bewildered, then lifts his eyes toward the solar farm in the distance. | birds, dripping water, a soft breeze",
+     "screen": [
+      [
+       "ข้อความบนจอ",
+       "ภาพจำลอง: ถ้าวันนั้นเอาทรายกลบ"
       ]
      ]
     },
     {
-     "from": 5,
-     "a": [
+     "title": "หยุดคิด",
+     "visual": "ช็อตหยุดคิด: กลับมาปัจจุบัน ภาพเมื่อครู่ยังไม่เกิดขึ้น จุดเดียวกับฉาก 2 ขอบฐานหม้อแปลงที่น้ำมันหยดลงรางซึ่งมีน้ำขังอยู่ มือใส่ถุงมือถือพลั่วตักทรายค้างไว้เหนือคราบน้ำมัน",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ปี 2565 น้ำมันรั่วกลางทะเลระยอง ตัวเลขที่รายงานถูกแก้หลายรอบ ความเชื่อมั่นหายไปก่อนคราบน้ำมันจะหมด"
+       "แต่ทั้งหมดนี้ยังไม่เกิดขึ้น ถ้าคุณเป็นโอ๊ต จะแอบกลบให้รถออกทัน หรือหยุดงาน กั้นน้ำมัน แล้วรายงาน?"
       ]
-     ]
-    },
-    {
-     "from": 6,
-     "a": [
-      [
-       "ผู้บรรยาย",
-       "จะกลบไว้ หรือหยุด ควบคุม แล้วรายงาน?"
-      ]
-     ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | ins | Back to the present, the exact spot from shot 2: the edge of the empty concrete transformer pad where black oil drips into the concrete drainage channel, shallow water in the channel with a dark rainbow sheen; a hand in a grey work glove, with a royal-blue sleeve, reaches in from the top right of the frame and holds a shovel full of sand hovering just above the oil stain; nobody's face in frame. The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet wind, a soft clock tick"
     }
    ]
   },
@@ -1565,209 +1594,269 @@
    "name": "Body: กลบไม่ได้แปลว่าหาย",
    "scenes": [
     {
-     "from": 7,
-     "a": [
+     "title": "เคยเกิดขึ้นจริง",
+     "visual": "มุมข้ามไหล่โอ๊ตที่ไซต์ โอ๊ตถือมือถือดูข่าวทีวี จอเป็นภาพข่าวห้วยคลิตี้ (คนงานชุดขาวขุดตะกอนในลำห้วย บ้านไม้ริมน้ำ) มีแถบข่าวสีแดงด้านล่าง (ตัดต่อ: ใส่ข้อความ 'ข่าว: ห้วยคลิตี้ จ.กาญจนบุรี' บนจอมือถือ) กล้องค่อย ๆ ดันเข้าจนจอเต็มเฟรม",
+     "audio": [
       [
-       "พี่ช่าง",
-       "“หยดนิดเดียว เอาทรายกลบพอไหมครับ”"
+       "ผู้บรรยาย",
+       "เรื่องจริงที่ห้วยคลิตี้ กาญจนบุรี โรงแต่งแร่ปล่อยกากตะกั่วลงลำห้วย แล้วฝังไว้ริมน้ำ ชาวบ้านล้มป่วย"
+      ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | ots | Over-the-shoulder from behind {f} at the site, solar panels and the drainage channel softly out of focus under a cloudy sky: {f} holds his smartphone sideways in both hands at chest height and watches a TV news report on it, serious and worried, his face in soft profile; the phone screen shows broadcast news footage of workers in white protective suits digging grey contaminated sediment from a jungle creek beside wooden stilt houses, with a red news ticker bar and a small red badge (text unreadable); the camera pushes in slowly until the phone screen fills the frame. {f} keeps his mouth closed. | faint TV-news audio from the phone, wind, distant thunder",
+     "screen": [
+      [
+       "ข้อความบนจอ",
+       "เรื่องจริง: ห้วยคลิตี้ จ.กาญจนบุรี"
+      ]
+     ]
+    },
+    {
+     "title": "ยี่สิบปียังไม่จบ",
+     "visual": "(ภาพจำลอง) ปัจจุบัน คนงานชุดป้องกันสีขาวขุดตะกอนจากท้องห้วยใส่ถุงปิดผนึก ชาวบ้านยืนมองจากตลิ่ง",
+     "audio": [
+      [
+       "ผู้บรรยาย",
+       "ศาลฎีกาสั่งชดใช้ชาวบ้าน 36 ล้าน รัฐใช้งบฟื้นฟูกว่า 400 ล้าน ผ่านไป 20 ปี บางจุดยังเกินมาตรฐาน"
+      ]
+     ],
+     "fx": "~a shallow jungle creek in a limestone valley of western Thailand, wooden stilt houses of a small hill village along its banks | med | Documentary-style reconstruction, present day: workers in white protective suits and masks dig grey sediment from the creek bed and load it into large sealed bags beside a small concrete sediment-trap weir; an elderly villager watches from the bank, serious and tired. Nobody speaks; mouths stay closed. | shovels in wet gravel, creek water",
+     "screen": [
+      [
+       "ข้อความบนจอ",
+       "ภาพจำลองเหตุการณ์ห้วยคลิตี้"
+      ]
+     ]
+    },
+    {
+     "title": "หยุดก่อนค่ะ",
+     "visual": "พี่นุ่นที่ลงตรวจไซต์พอดี รีบเดินมา ยกมือห้ามพลั่ว โอ๊ตวางพลั่วลง",
+     "audio": [
+      [
+       "พี่ Compliance",
+       "“หยุดก่อนค่ะ หม้อแปลงรุ่นเก่า น้ำมันอาจมีสาร PCB ที่ค้างในดินได้เป็นสิบปี กลบไปก็ไม่ได้หายไปไหนค่ะ”"
+      ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | med | Friday afternoon, hot sun with dark rain clouds gathering on the horizon over the rice fields: {c}, visiting the site for an audit, stands on the left beside the drainage channel and speaks calmly but firmly to {h} and {f}, one open hand raised toward the shovel; {f}, in the middle, lowers the shovel of sand to the ground; {h}, on the right, listens, serious. | wind, crane idling"
+    },
+    {
+     "title": "หยุด กั้น แจ้ง",
+     "visual": "พี่ต้นชี้รถขนที่รออยู่ ถามพี่นุ่น พี่นุ่นชี้ไปทางนาข้าว แล้วชูนิ้วนับ หยุดงาน กั้นน้ำมัน แจ้งเจ้าหน้าที่",
+     "audio": [
+      [
+       "หัวหน้าไซต์",
+       "“แล้วรถขนล่ะ เสียคิวนะ”"
       ],
       [
        "พี่ Compliance",
-       "“สารอันตรายรั่วคือเหตุฉุกเฉินค่ะ จรรยาบรรณให้มีแผนควบคุมไว้ ทุกคนจะได้ลงมือทันที”"
+       "“รอรถอีกอาทิตย์ ดีกว่าน้ำมันลงนา ตอนนี้หยุดงาน กั้นน้ำมัน แล้วแจ้งเจ้าหน้าที่ค่ะ”"
       ]
-     ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | two | Friday afternoon, hot sun with dark rain clouds gathering on the horizon over the rice fields: {h} points at the waiting flatbed truck and asks {c}, frustrated rather than angry; {c} answers steadily, first gesturing toward the rice paddies beyond the fence, then raising three fingers one at a time as she names the three steps; {h} lets out a breath and nods. | wind, distant thunder"
     },
     {
-     "from": 8,
-     "a": [
+     "title": "ลงมือตามแผน",
+     "visual": "พี่ต้นสั่งงานชัด โอ๊ตกับคนงานวางบูมดูดซับสีเหลืองกั้นราง ตักดินเปื้อนใส่ถังปิดฝา โอ๊ตถ่ายรูปจุดรั่ว",
+     "audio": [
       [
-       "พี่ Compliance",
-       "“กลบไปของเสียก็ไม่ได้หายไปไหน แค่ซ่อนไว้ในดิน ฝนตกทีเดียว อาจลามถึงนาชาวบ้านเลย”"
+       "หัวหน้าไซต์",
+       "“โอ๊ต เอาบูมดูดซับกั้นราง ตักทรายกับดินเปื้อนใส่ถังปิดฝา ถ่ายรูปไว้ด้วย เดี๋ยวพี่แจ้งเจ้าหน้าที่สิ่งแวดล้อมเอง”"
       ]
-     ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | wide | Friday afternoon, hot sun with dark rain clouds gathering on the horizon over the rice fields: {h} turns to the crew and gives clear orders, pointing to each task; {f}, holding a rolled yellow absorbent boom, nods and kneels to lay it across the drainage channel; in the background two site workers shovel stained sand and soil into blue drums with lids. | shovels scraping, drum lids clanking"
     },
     {
-     "from": 9,
-     "a": [
-      [
-       "พี่ Compliance",
-       "“ชุมชนถามมา ส่งเข้าช่องทางร้องเรียนของบริษัท แล้วตอบตามข้อเท็จจริง อย่าปัดตกค่ะ”"
-      ]
-     ]
-    },
-    {
-     "from": 10,
-     "b": 0,
-     "a": [
-      [
-       "พี่ Compliance",
-       "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง หยุดและควบคุมการรั่ว สอง รายงานทันทีพร้อมรูป สาม ชุมชนถาม ส่งเข้าช่องทางร้องเรียน”"
-      ]
-     ]
-    },
-    {
-     "from": 11,
-     "a": [
+     "title": "ซ้อมไว้ ทำได้ทันที",
+     "visual": "โอ๊ตวิ่งไปเปิดตู้ชุดดูดซับสารรั่วไหลสีเหลืองข้างตู้คอนเทนเนอร์สำนักงานไซต์ ข้างตู้มีแผ่นป้ายแผนฉุกเฉิน (เบลอ) หยิบบูมกับถุงวัสดุดูดซับวิ่งกลับไปที่ราง",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ถ้ากลบไปแล้ว แจ้งหัวหน้าและผู้รับผิดชอบสิ่งแวดล้อมทันที บอกจุด เวลา ปริมาณ ให้ทีมขุดตรวจและบำบัดดินอย่างถูกวิธี"
+       "ทุกคนลงมือได้ทันที เพราะไซต์มีแผนรับมือน้ำมันรั่วไหล มีชุดดูดซับพร้อม และซ้อมกันมาแล้ว"
       ]
-     ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | med | Friday afternoon, hot sun with dark rain clouds gathering on the horizon over the rice fields: {f} stands at the open bright yellow spill-kit cabinet mounted beside the site-office container, next to a laminated emergency-plan board (blurred, no readable text); without hesitation he pulls out rolled yellow absorbent booms and a bag of absorbent pads, tucks them under his arm and turns to jog back toward the drainage channel, focused. Mouths stay closed. | cabinet door clang, running footsteps, wind"
     },
     {
-     "from": 12,
-     "a": [
+     "title": "สัญญาณเตือน",
+     "visual": "ภาพย้อน หม้อแปลงเก่าห้อยจากเครน ไม่มีถาดรองข้างใต้ หยดน้ำมันร่วงลงพื้น (ตัดต่อ: ข้อความสัญญาณเตือนขึ้นทีละข้อ)",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "สัญญาณเตือน คือกลบคราบน้ำมันโดยไม่รายงาน รีบขนย้ายก่อนคุมการรั่ว และปัดตกคำถามของชุมชน"
+       "สัญญาณเตือน คือยกหม้อแปลงโดยไม่มีถาดรองน้ำมัน ตู้ชุดดูดซับว่างเปล่า และได้ยินคำว่า นิดเดียวเอง กลบไว้ก่อน"
       ]
-     ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | ins | Friday afternoon, hot sun with dark rain clouds gathering on the horizon over the rice fields: low-angle close-up of the old grey transformer hanging from the crane hook with nothing underneath it, no drip tray, slow black oil drops falling from its base onto the bare ground; nobody's face in frame; the camera pushes in very slowly. | crane chains creaking, oil dripping, wind"
     }
    ]
   },
   {
-   "name": "Conclusion: หยุด ควบคุม รายงาน และตอบด้วยข้อเท็จจริง",
+   "name": "Conclusion: หยุด กั้น แจ้ง ตั้งแต่หยดแรก",
    "scenes": [
     {
-     "from": 13,
-     "a": [
+     "title": "บทเรียนจากวันศุกร์",
+     "visual": "เช้าวันจันทร์ถัดมา ยกหม้อแปลงแบบที่ถูกต้อง เครนยกหม้อแปลงลอยเหนือถาดรองน้ำมันเหล็กสีดำที่ใหญ่กว่าฐาน ตู้ชุดดูดซับสีเหลืองเปิดประตู ทุกชั้นเต็ม พี่ต้นชี้ให้โอ๊ตดู",
+     "audio": [
       [
        "หัวหน้าไซต์",
-       "“หยุดรถขนก่อน เอาชุดดูดซับมากั้นรางไว้ แล้วแจ้งเจ้าหน้าที่สิ่งแวดล้อมเดี๋ยวนี้เลย”"
+       "“ต่อไปนี้ ก่อนยกหม้อแปลง ต้องวางถาดรองน้ำมันไว้ก่อน และตู้ชุดดูดซับต้องเต็มเสมอ”"
       ]
-     ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | med | The following Monday, a bright clear morning, a safe transformer lift done the right way: a mobile crane lifts the grey transformer on its hook a little above the concrete pad, directly over a large, wide, shallow black steel oil drip tray with raised edges, bigger than the transformer's base; no oil on the ground. In the foreground a bright yellow spill-kit cabinet stands with both doors wide open, every shelf packed full of rolled yellow absorbent booms, white absorbent pads and bags of granules. {h} stands beside the open cabinet, pointing at the drip tray under the hanging transformer while he speaks to {f}; {f} looks where {h} points, attentive, and nods once. | birds, crane engine idling softly"
     },
     {
-     "from": 15,
-     "a": [
+     "title": "เลือกหยุด",
+     "visual": "หลายเดือนต่อมา ฤดูเกี่ยวข้าว นาข้างไซต์เป็นสีทอง ลุงตัวแทนชุมชนกับหลานสาวตัวเล็กเกี่ยวข้าวอยู่ริมรั้ว โอ๊ตเดินตรวจรางระบายน้ำที่ใสสะอาด ลุงโบกมือให้ โอ๊ตโบกตอบ กล้องเครนขึ้นเห็นแผงโซลาร์กับทุ่งข้าวสีทอง",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ของเสียที่กลบไว้ไม่ได้หายไปไหน แค่รอวันกลับมาเป็นปัญหาที่ใหญ่กว่าเดิม"
+       "วันนั้นเราเลือกหยุด นาข้าวแปลงนี้จึงยังเป็นสีทอง ทรายกลบน้ำมันได้ แต่กลบความรับผิดชอบไม่ได้"
       ]
-     ]
+     ],
+     "fx": "~a utility-scale solar farm among green rice paddies in central Thailand: rows of ground-mounted solar panels, a fenced transformer yard with a concrete pad, a concrete drainage channel running along the fence and out under it into the rice fields, a site gate with a parked flatbed truck | wide | Months later at harvest time, warm golden late-afternoon light: the rice paddy beside the solar farm has turned gold; {comm} and {gd} stand among the golden rice near the fence, waving warmly; inside the fence {f}, in helmet and vest, stands beside the clean, clear drainage channel and waves back with a small, grateful smile; the camera cranes up slowly over the golden rice fields and the rows of solar panels. Mouths stay closed. | birds, rustling rice stalks, soft breeze"
     }
    ]
   }
  ],
  "2027-05-18": [
   {
-   "name": "Opening: ของฝากจากบริษัทเก่า",
+   "name": "Opening: ของฝากจากที่เก่า",
    "scenes": [
     {
-     "from": 2,
-     "a": [
+     "title": "เช้าวันจันทร์",
+     "visual": "ออฟฟิศชั้น 12 ทีมขายทำใบเสนอราคาให้ลูกค้าเอกชน น้องเซลส์คนใหม่เปิดโน้ตบุ๊กอย่างกระตือรือร้น",
+     "audio": [
       [
-       "น้องเซลส์",
-       "“ผมมีไฟล์ราคากับรายชื่อลูกค้าจากบริษัทเก่าครับ เอามาเทียบ รอบหน้าตั้งราคาประมูลแม่นขึ้นเยอะ”"
+       "ผู้บรรยาย",
+       "เช้าวันจันทร์ ทีมขายกำลังทำใบเสนอราคาให้ลูกค้าเอกชน ก้องเพิ่งย้ายจากบริษัทคู่แข่งมาได้สามสัปดาห์ อยากช่วยทีมเต็มที่"
       ]
-     ]
+     ],
+     "fx": "office | wide | Monday morning, bright natural daylight: {j}, the newest salesperson, sits alone at his desk in the open-plan office, opens his laptop with an eager smile, picks up a small USB flash drive from his desk, then glances toward the glass meeting room. | soft office ambience, keyboard clicks"
     },
     {
-     "from": 3,
-     "a": [
+     "title": "ข้อเสนอที่ตั้งใจดี",
+     "visual": "ห้องกระจก น้องเซลส์ยื่นแฟลชไดรฟ์ให้พี่เซลส์ด้วยความตั้งใจดี",
+     "audio": [
+      [
+       "น้องเซลส์",
+       "“พี่มายด์ครับ ผมมีไฟล์ราคากับรายชื่อลูกค้าจากที่เก่า เอามาเทียบดู รู้เลยว่าควรเสนอเท่าไหร่ถึงจะได้งานครับ”"
+      ]
+     ],
+     "fx": "glass | two | Monday morning, bright natural daylight: [blocking exactly as in the start image: {s} seated at the white table on the left, her laptop open in front of her; {j} standing beside the table on the right] {j} leans in and holds out the small USB flash drive to {s} with a proud, helpful smile; {s} looks up at it, interested, and takes it into her hand. Prop lock: exactly ONE small USB flash drive exists in this clip; it is never plugged into a laptop, never duplicated, and never vanishes or appears from nowhere. | quiet room tone"
+    },
+    {
+     "title": "ยอดกำลังตึง",
+     "visual": "ใกล้หน้าพี่เซลส์ ถือแฟลชไดรฟ์ ลังเล แล้วถามน้อง",
+     "audio": [
       [
        "พี่เซลส์",
-       "“น่าสนใจนะ แต่บริษัทเก่าให้เอาไฟล์ออกมาเหรอ”"
+       "“ยอดเรายังขาดอีกนิดพอดีเลย น่าสนใจนะ เอ๊ะ แต่ที่เก่าเขาอนุญาตให้เอาออกมาเหรอ”"
       ],
       [
        "น้องเซลส์",
-       "“เขาไม่ได้อนุญาตครับ แต่ผมทำเองกับมือ”"
+       "“ไม่ได้ขอครับ แต่ไฟล์นี้ผมทำเองทั้งหมด”"
       ]
-     ]
+     ],
+     "fx": "glass | two | Monday morning, bright natural daylight: [same blocking as the start image: {s} seated at the white table on the left, {j} standing on the right] {s} holds the flash drive in her fingers and turns it over, tempted but hesitant, then asks {j} a gentle question; {j} answers a little proudly. The drive stays in {s}'s hand the whole clip. Prop lock: exactly ONE small USB flash drive exists in this clip; it is never plugged into a laptop, never duplicated, and never vanishes or appears from nowhere. | quiet room tone"
     },
     {
-     "from": 4,
-     "b": 0,
-     "a": [
+     "title": "หยุดคิด",
+     "visual": "ช็อตหยุดคิด แฟลชไดรฟ์วางบนโต๊ะกระจก ข้างโน้ตบุ๊กที่ปิดอยู่",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ในสหรัฐฯ วิศวกรคนหนึ่งดาวน์โหลดไฟล์ไปกว่าหนึ่งหมื่นสี่พันไฟล์ก่อนย้ายงาน ตัวเขาติดคุกสิบแปดเดือน"
+       "ถ้าคุณเป็นพี่มายด์ จะเปิดไฟล์นี้ไหม ไฟล์ที่ทำเองกับมือเป็นของใคร แล้วความเสี่ยงซ่อนอยู่ตรงไหน?"
       ]
-     ]
-    },
-    {
-     "from": 5,
-     "b": 0,
-     "a": [
-      [
-       "ผู้บรรยาย",
-       "บริษัทใหม่ที่รับเขาเข้ามา ต้องยอมความด้วยหุ้นราว 245 ล้านดอลลาร์ ทั้งที่ไม่ได้ขโมยเอง"
-      ]
-     ]
-    },
-    {
-     "from": 6,
-     "a": [
-      [
-       "ผู้บรรยาย",
-       "ไฟล์ที่พนักงานใหม่ทำเองกับมือ เอามาใช้ได้ไหม?"
-      ]
-     ]
+     ],
+     "fx": "glass | ins | Monday morning, bright natural daylight: close-up: the same small USB flash drive now lies on the white meeting table next to an open laptop (screen blurred); no hands, nobody in frame. The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet room tone, a soft clock tick"
     }
    ]
   },
   {
-   "name": "Body: ความลับของเขา กลายเป็นความเสี่ยงของเรา",
+   "name": "Body: ความเสี่ยงอยู่ตรงไหน",
    "scenes": [
     {
-     "from": 7,
-     "a": [
+     "title": "ถามก่อน",
+     "visual": "มุมกาแฟ พี่เซลส์พาน้องเซลส์มาถามพี่ Compliance",
+     "audio": [
       [
        "พี่เซลส์",
-       "“น้องทำเองกับมือ ใช้ได้ไหมคะ”"
+       "“พี่นุ่นคะ น้องทำไฟล์นี้เองตอนอยู่ที่เก่า ใช้ได้ไหมคะ”"
       ],
       [
        "พี่ Compliance",
-       "“ต่อให้ทำเอง ราคากับรายชื่อลูกค้าก็เป็นความลับของนายจ้างเดิม รับไว้ บริษัทเสี่ยงโดนฟ้อง”"
+       "“ดีแล้วที่ถามก่อนค่ะ มาดูกันว่าเสี่ยงตรงไหน”"
       ]
-     ]
+     ],
+     "fx": "coffee | wide | Monday morning, bright natural daylight: [blocking exactly as in the start image, everyone already standing at the coffee corner: {s} on the left, {j} in the middle, {c} on the right by the high table] {s} asks {c} a question while {j} stands beside her a little nervously; {c} smiles warmly and answers with an open, welcoming gesture. Nobody walks in or out. | espresso machine hum"
     },
     {
-     "from": 8,
-     "a": [
+     "title": "ความลับของที่เก่า",
+     "visual": "มุมกาแฟ พี่ Compliance อธิบายให้น้องเซลส์ฟังอย่างใจเย็น",
+     "audio": [
       [
        "พี่ Compliance",
-       "“แล้วถ้าเอาราคาคู่แข่งมาตั้งราคาประมูล ก็เสี่ยงผิดกฎหมายแข่งขันทางการค้าอีกชั้น”"
+       "“ราคากับรายชื่อลูกค้าที่ทำในเวลางาน เป็นข้อมูลของบริษัทเก่า ถึงก้องทำเอง ก็ยังเป็นความลับของเขาค่ะ”"
       ]
-     ]
+     ],
+     "fx": "coffee | two | Monday morning, bright natural daylight: [blocking exactly as in the start image: {j} and {c} sitting on tall stools at the coffee-corner high table, {j} on the left, {c} on the right] {c} explains calmly and kindly to {j}, using small open-hand gestures; {j} listens, starting to understand. Both stay seated. | espresso machine hum"
     },
     {
-     "from": 9,
-     "a": [
+     "title": "เสี่ยงอีกชั้น",
+     "visual": "มุมกาแฟ พี่ Compliance พูดกับพี่เซลส์",
+     "audio": [
       [
        "พี่ Compliance",
-       "“ไม่รับไฟล์ ก็คือปกป้องน้องด้วย ที่เอามาได้คือความรู้ ทักษะ และประสบการณ์ค่ะ”"
+       "“ถ้าเอาไปตั้งราคาเสนอลูกค้า ก็เหมือนเรารู้ราคาคู่แข่งล่วงหน้า เสี่ยงเรื่องการแข่งขันที่ไม่เป็นธรรมอีกชั้น”"
       ]
-     ]
+     ],
+     "fx": "coffee | two | Monday morning, bright natural daylight: [blocking exactly as in the start image: {s} and {c} standing at the coffee corner, {s} on the left, {c} on the right] {c} turns to {s} and explains the second point thoughtfully; {s} nods slowly, realising. | espresso machine hum"
     },
     {
-     "from": 10,
-     "b": 0,
-     "a": [
-      [
-       "พี่ Compliance",
-       "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง ไม่ขอ ไม่รับ ไม่ใช้ สอง ได้มาแล้ว หยุดใช้ ไม่ส่งต่อ สาม ใช้แค่ข้อมูลสาธารณะ”"
-      ]
-     ]
-    },
-    {
-     "from": 11,
-     "b": 0,
-     "a": [
+     "title": "เคยเกิดขึ้นจริง",
+     "visual": "ภาพนิ่ง โต๊ะทำงานว่างในออฟฟิศต่างประเทศ กล่องของย้ายงานวางข้างโน้ตบุ๊ก",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ถ้าไฟล์ถูกส่งต่อในทีมไปแล้ว แจ้งหัวหน้าและฝ่ายกฎหมายทันที อย่าลบเองเงียบ ๆ ให้ฝ่ายกฎหมายกำหนดวิธีเก็บกู้"
+       "ต่างประเทศเคยมีกรณีพนักงานพาไฟล์จากที่เก่าติดตัวมา สุดท้ายบริษัทใหม่ต้องรับผลไปด้วย ทั้งที่ไม่ได้ตั้งใจ"
       ]
-     ]
+     ],
+     "fx": "office | ins | Bright natural daylight: an empty modern office desk with a cardboard moving box and a closed laptop, a small external drive beside it; no people, no readable text. The camera pushes in slowly. | quiet office hum"
     },
     {
-     "from": 12,
-     "a": [
+     "title": "ตั้งใจดี แค่ผิดเครื่องมือ",
+     "visual": "มุมกาแฟ น้องเซลส์เริ่มกังวล พี่ Compliance ให้กำลังใจ",
+     "audio": [
+      [
+       "น้องเซลส์",
+       "“ผมแค่อยากช่วยทีมครับ ไม่คิดเลยว่าจะทำให้ใครเดือดร้อน”"
+      ],
+      [
+       "พี่ Compliance",
+       "“พี่รู้ค่ะ ตั้งใจดีมาก ประสบการณ์ของก้องมีค่ากว่าไฟล์อีกนะ”"
+      ]
+     ],
+     "fx": "coffee | two | Monday morning, bright natural daylight: [blocking exactly as in the start image: {j} and {c} sitting on tall stools at the coffee-corner high table, {j} on the left, {c} on the right] {j} looks worried and a little embarrassed; {c} reassures him with a warm smile and a light, friendly gesture. Both stay seated. | espresso machine hum"
+    },
+    {
+     "title": "ทำตามขั้นตอน",
+     "visual": "มุมกาแฟ พี่ Compliance ยกแท็บเล็ตที่มีขั้นตอน 3 ข้อ (จอเบลอ) อธิบายให้น้องเซลส์ฟัง",
+     "audio": [
+      [
+       "พี่ Compliance",
+       "“ทำแบบนี้นะคะ หนึ่ง ไม่เปิด ไม่ส่งต่อ สอง ตั้งราคาจากต้นทุนกับจุดแข็งของเราเอง สาม ใช้ประสบการณ์กับข้อมูลสาธารณะเสริม”"
+      ]
+     ],
+     "fx": "coffee | two | Monday morning, bright natural daylight: [blocking exactly as in the start image: {j} and {c} standing at the coffee corner, {j} on the left, {c} on the right holding her tablet] {c} holds up her tablet showing three short numbered steps (screen blurred) and explains them one by one to {j}, counting on her fingers; {j} listens closely and nods. | espresso machine hum"
+    },
+    {
+     "title": "สิ่งที่ติดตัวเรา",
+     "visual": "ภาพนิ่ง โต๊ะทำงานแสงเช้า แท็บเล็ตที่มีโน้ตไอเดียเขียนมือ (จอเบลอ) แก้วกาแฟ กระถางต้นไม้เล็ก",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "สัญญาณเตือน คือไฟล์ราคาหรือรายชื่อลูกค้าจากบริษัทเก่า คำว่า ผมทำเอง ใช้ได้ และส่งต่อไฟล์ในทีมก่อนตรวจ"
+       "ความรู้ที่สั่งสมจากการทำงานจริง เป็นของเราเสมอ ไม่ว่าจะไปอยู่ที่ไหน และมีค่ากว่าไฟล์ใด ๆ"
       ]
-     ]
+     ],
+     "fx": "office | ins | Monday, bright natural daylight: close-up of a tidy desk with a tablet showing handwritten idea sketches (screen blurred, no readable text), a coffee mug and a small potted plant; nobody in frame. The camera pushes in slowly. | quiet office hum"
     }
    ]
   },
@@ -1775,166 +1864,246 @@
    "name": "Conclusion: รับความรู้ ไม่รับข้อมูลลับ",
    "scenes": [
     {
-     "from": 13,
-     "a": [
+     "title": "เริ่มจากของเรา",
+     "visual": "ห้องกระจก พี่เซลส์คืนแฟลชไดรฟ์ให้น้องเซลส์ ยิ้มแบบรู้กัน",
+     "audio": [
       [
        "พี่เซลส์",
-       "“เก็บไว้ก่อนนะ อย่าเปิดหรือส่งให้ใคร เดี๋ยวไปคุยฝ่ายกฎหมายด้วยกัน”"
+       "“อันนี้เก็บไว้ก่อนนะ ทำจากต้นทุนเราเองดีกว่า ช้าหน่อย แต่ไม่ต้องมานั่งเสียวทีหลัง”"
+      ],
+      [
+       "น้องเซลส์",
+       "“ครับพี่”"
       ]
-     ]
+     ],
+     "fx": "glass | two | Monday late morning, bright natural daylight: [blocking exactly as in the start image: {s} seated at the white table on the left with her open laptop; {j} standing beside the table on the right] {s} hands the small flash drive back to {j}, saying something practical with a wry, knowing half-smile; {j} takes it, gives a sheepish grin and nods. Prop lock: exactly ONE small USB flash drive exists in this clip; it is never plugged into a laptop, never duplicated, and never vanishes or appears from nowhere. | quiet room tone"
     },
     {
-     "from": 14,
-     "a": [
+     "title": "ข้อมูลที่ใช้ได้",
+     "visual": "น้องเซลส์กับพี่เซลส์เปิดแคตตาล็อกราคาและเว็บผู้ผลิตบนโน้ตบุ๊ก (จอเบลอ)",
+     "audio": [
       [
-       "ผู้บรรยาย",
-       "ข้อมูลคู่แข่งที่ใช้ได้ คือจากแหล่งสาธารณะ เช่น ผลประกาศราคา หรือรายงานที่เผยแพร่"
+       "น้องเซลส์",
+       "“ราคาตลาดดูจากแคตตาล็อกกับเว็บผู้ผลิตได้ครับ ผมรู้ว่าลูกค้าเจ้านี้ดูตัวเลขตรงไหน”"
+      ],
+      [
+       "พี่เซลส์",
+       "“นี่แหละที่พี่อยากได้จากก้อง”"
       ]
-     ]
+     ],
+     "fx": "office | two | Monday afternoon, bright natural daylight: [{j} seated on the left, {s} seated on the right, side by side at {j}'s desk] they look at public manufacturer price catalogues and supplier websites on his laptop (screen blurred); {j} points at the screen confidently and {s} smiles, impressed. | soft office ambience, keyboard clicks"
     },
     {
-     "from": 15,
-     "a": [
+     "title": "ประสบการณ์ที่มีค่า",
+     "visual": "ห้องประชุม น้องเซลส์เล่าประสบการณ์ให้ทีมฟัง จอทีวีปิดอยู่",
+     "audio": [
+      [
+       "น้องเซลส์",
+       "“จากที่ผมเจอมา ลูกค้าเจ้านี้ให้น้ำหนักบริการหลังการขายมากกว่าราคาครับ เราน่าจะชูจุดนี้ในใบเสนอราคา”"
+      ]
+     ],
+     "fx": "glass | med | Monday late afternoon, bright natural daylight: {j} stands at a small whiteboard in the glass meeting room, presenting his idea to colleagues seated off-screen, gesturing at a few simple hand-drawn boxes (no readable text) while the wall screen stays off. | quiet room tone"
+    },
+    {
+     "title": "ปิดท้าย",
+     "visual": "น้องเซลส์ยิ้ม ทีมพยักหน้าเห็นด้วย",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "รับความรู้และประสบการณ์ของคนใหม่ได้เต็มที่ แต่ไม่รับข้อมูลลับจากนายจ้างเดิม"
+       "รับความรู้และประสบการณ์ของเพื่อนใหม่ได้เต็มที่ ส่วนข้อมูลลับของที่เก่า ปล่อยไว้ที่เก่า ทุกคนปลอดภัยกว่า"
       ]
-     ]
+     ],
+     "fx": "glass | two | Monday late afternoon, bright natural daylight: [{j} standing by the whiteboard on the left, {s} seated at the white table on the right] after his presentation {j} smiles quietly; {s} nods approvingly from her seat. Both keep their mouths closed. | quiet room tone"
     }
    ]
   }
  ],
  "2027-06-01": [
   {
-   "name": "Opening: หุ้นในบัญชีของภรรยา",
+   "name": "Opening: หุ้นในชื่อภรรยา",
    "scenes": [
     {
-     "from": 2,
-     "a": [
+     "title": "เย็นวันอังคาร",
+     "visual": "บ้านพี่ต้น หลังมื้อเย็น ภรรยาดูแอปหุ้นบนมือถือ พี่ต้นนั่งข้าง ๆ",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "เย็นวันหนึ่ง ภรรยาหัวหน้าเล่าว่าเพิ่งซื้อหุ้นบริษัทในกลุ่มไว้นิดหน่อย ผ่านบัญชีของเธอเอง"
+       "เย็นวันอังคาร ที่บ้านพี่ต้น ผู้บริหารฝ่ายการเงิน ที่เพิ่งดูตัวเลขไตรมาสเมื่อบ่าย ภรรยากำลังดูแอปหุ้นหลังมื้อเย็น"
       ]
-     ]
+     ],
+     "fx": "home | two | Tuesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] after dinner, {wife} scrolls a stock-trading app on her phone (screen blurred, no readable text) with interest; {h} sips tea beside her, relaxed. | quiet evening, cutlery being put away"
     },
     {
-     "from": 3,
-     "a": [
+     "title": "ราคาลงมาเยอะ",
+     "visual": "ภรรยาหันมาคุยกับพี่ต้น ชี้จอมือถือ",
+     "audio": [
+      [
+       "ภรรยา",
+       "“หุ้นบริษัทคุณช่วงนี้ราคาลงมาเยอะเลยนะ ฉันว่าจะซื้อเก็บไว้สักหน่อย ใช้บัญชีของฉันเอง ไม่เกี่ยวกับคุณหรอก”"
+      ]
+     ],
+     "fx": "home | two | Tuesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] {wife} turns to {h} and tilts her phone toward him (screen blurred), cheerful and casual; {h} listens. | quiet evening"
+    },
+    {
+     "title": "เอ๊ะ",
+     "visual": "ใกล้หน้าพี่ต้น ตอบสบาย ๆ แล้วชะงัก นึกอะไรขึ้นได้",
+     "audio": [
       [
        "หัวหน้า",
-       "“ภรรยาผมซื้อหุ้นบริษัทเราไปนิดหน่อย แต่ใช้บัญชีเขา ไม่ต้องรายงานใช่ไหมครับ”"
+       "“บัญชีเธอเอง ไม่ใช่ชื่อผม ก็น่าจะได้นะ เอ๊ะ แต่ผมเพิ่งเห็นตัวเลขไตรมาสมา ขอเช็กพรุ่งนี้ก่อนดีกว่า”"
       ]
-     ]
+     ],
+     "fx": "home | two | Tuesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] {h} answers easily at first, then pauses mid-thought, brows lifting as he remembers something, and says he will check tomorrow; {wife} nods, curious. | quiet evening, a soft clock tick"
     },
     {
-     "from": 4,
-     "a": [
-      [
-       "พี่ Compliance",
-       "“ต้องรายงานค่ะ รวมคู่สมรสด้วย ก.ล.ต. เคยลงโทษกรรมการที่ขายหุ้นผ่านบัญชีคนอื่น”"
-      ]
-     ]
-    },
-    {
-     "from": 5,
-     "a": [
+     "title": "หยุดคิด",
+     "visual": "ช็อตหยุดคิด มือถือเปิดแอปหุ้นวางบนโต๊ะอาหาร ข้างแก้วชา",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "กรรมการคนนั้นถูกปรับและชดใช้รวมสิบสองจุดหกล้านบาท เจ้าของบัญชีที่ให้ยืมก็ถูกลงโทษด้วย"
+       "ถ้าคุณเป็นพี่ต้น หุ้นในชื่อคู่สมรสนับเป็นของเราไหม แล้วการที่เพิ่งเห็นตัวเลขที่คนอื่นยังไม่เห็น เสี่ยงตรงไหน?"
       ]
-     ]
-    },
-    {
-     "from": 6,
-     "a": [
-      [
-       "ผู้บรรยาย",
-       "รายงานการถือหุ้น ดูแค่ชื่อเรา หรือรวมครอบครัว?"
-      ]
-     ]
+     ],
+     "fx": "home | ins | Tuesday evening, warm lamp light at home: close-up: a phone lies on the dining table showing a stock-trading app (screen blurred, no readable text) next to a cup of tea; nobody in frame. The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet room tone, a soft clock tick"
     }
    ]
   },
   {
-   "name": "Body: รายงานดูที่ความเกี่ยวข้อง ไม่ใช่ชื่อในบัญชี",
+   "name": "Body: นับรวมครอบครัว และดูจังหวะเวลา",
    "scenes": [
     {
-     "from": 7,
-     "a": [
+     "title": "ถามก่อน",
+     "visual": "เช้าวันพุธ ห้องประชุมกระจก พี่ต้นมาถามพี่นุ่น",
+     "audio": [
+      [
+       "หัวหน้า",
+       "“พี่นุ่นครับ ภรรยาผมอยากซื้อหุ้นบริษัท ด้วยบัญชีของเขาเอง แบบนี้เกี่ยวกับผมไหมครับ”"
+      ],
       [
        "พี่ Compliance",
-       "“กรรมการและผู้บริหารต้องรายงาน รวมของคู่สมรส และลูกที่ยังไม่บรรลุนิติภาวะด้วยค่ะ”"
+       "“ดีแล้วที่ถามก่อนค่ะ”"
       ]
-     ]
+     ],
+     "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {h} leans forward and asks {c} a careful question; {c} smiles warmly and answers. | quiet room tone"
     },
     {
-     "from": 8,
-     "a": [
+     "title": "นับรวมครอบครัว",
+     "visual": "พี่นุ่นอธิบาย ใช้มือประกอบ",
+     "audio": [
       [
        "พี่ Compliance",
-       "“รายงานผ่านฝ่ายคอมพลายแอนซ์ แล้วยื่นแบบ 59 ต่อ ก.ล.ต. ภายในเวลาที่กำหนดค่ะ”"
+       "“เกี่ยวค่ะ ผู้บริหารต้องนับรวมหุ้นของคู่สมรส และลูกที่ยังไม่บรรลุนิติภาวะ ทั้งตอนแจ้งบริษัท และรายงาน ก.ล.ต.”"
       ]
-     ]
+     ],
+     "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {c} explains calmly with small open-hand gestures, drawing a little circle in the air to show 'the whole family'; {h} nods slowly. | quiet room tone"
     },
     {
-     "from": 9,
-     "a": [
+     "title": "ช่วงงดซื้อขาย",
+     "visual": "พี่นุ่นเปิดปฏิทินบนแท็บเล็ตให้ดู",
+     "audio": [
       [
        "พี่ Compliance",
-       "“คนที่เห็นงบก่อนประกาศ งดซื้อขายสามสิบวันก่อนประกาศงบ ถึงยี่สิบสี่ชั่วโมงหลังประกาศ ใช้กับครอบครัวด้วย”"
+       "“อีกเรื่องคือเวลา ตอนนี้ใกล้ประกาศงบ สามสิบวันก่อนประกาศ ถึงยี่สิบสี่ชั่วโมงหลังประกาศ งดซื้อขายทั้งเราและครอบครัวค่ะ”"
       ]
-     ]
+     ],
+     "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {c} turns her tablet toward {h}, showing a calendar with a block of dates shaded (screen blurred, no readable text), and points to it as she explains; {h} looks at it, understanding. | quiet room tone"
     },
     {
-     "from": 10,
-     "b": 0,
-     "a": [
-      [
-       "พี่ Compliance",
-       "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง เช็กว่าต้องรายงานไหม สอง จะซื้อขาย แจ้งล่วงหน้าหนึ่งวัน สาม ไม่ซื้อขายช่วงห้าม”"
-      ]
-     ]
-    },
-    {
-     "from": 11,
-     "a": [
+     "title": "เคยเกิดขึ้นจริง",
+     "visual": "ภาพข่าวจำลอง: กราฟหุ้นบนจอ เส้นสีแดงดิ่งลง ไม่มีคน",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ถ้าคู่สมรสซื้อขายไปแล้ว แจ้งคอมพลายแอนซ์ทันที ตรวจว่าต้องรายงาน ก.ล.ต. ไหม รายงานช้ายังแก้ได้ ปกปิดแก้ไม่ได้"
+       "เรื่องจริงในไทย กรรมการคนหนึ่งขายหุ้นผ่านบัญชีคนอื่น ก่อนข่าวเปิดเผย ก.ล.ต. ดูว่าใครรู้ข้อมูล ไม่ใช่ชื่อบนบัญชี"
       ]
-     ]
+     ],
+     "fx": "office | ins | Wednesday morning, bright natural daylight: close-up of a monitor showing a share-price chart with a red line dropping (blurred, no readable text or logos); nobody in frame. The camera pushes in slowly. | soft office ambience"
     },
     {
-     "from": 12,
-     "a": [
+     "title": "เข้าใจผิดกันบ่อย",
+     "visual": "พี่ต้นยิ้มเขิน พี่นุ่นยิ้มให้กำลังใจ",
+     "audio": [
+      [
+       "หัวหน้า",
+       "“ผมนึกว่าไม่ใช้ชื่อตัวเองก็พอ”"
+      ],
+      [
+       "พี่ Compliance",
+       "“หลายคนเข้าใจแบบนั้นค่ะ ไม่ได้ห้ามลงทุนนะคะ แค่ต้องดูเวลาและแจ้งก่อน”"
+      ]
+     ],
+     "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {h} gives a small embarrassed smile and rubs the back of his neck; {c} reassures him kindly with a light, friendly gesture. | quiet room tone"
+    },
+    {
+     "title": "ทำตามขั้นตอน",
+     "visual": "พี่นุ่นนับนิ้วทีละข้อ",
+     "audio": [
+      [
+       "พี่ Compliance",
+       "“ทำแบบนี้นะคะ หนึ่ง เช็กว่าอยู่ในช่วงงดซื้อขายไหม สอง แจ้งเลขานุการบริษัทล่วงหน้าหนึ่งวัน สาม ซื้อขายแล้วรายงานให้ครบ”"
+      ]
+     ],
+     "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {c} counts three steps on her fingers one by one, glancing at her tablet (screen blurred); {h} listens closely and nods at each step. | quiet room tone"
+    },
+    {
+     "title": "ถือยาวเป็นเรื่องดี",
+     "visual": "ภาพนิ่ง แท็บเล็ตกราฟหุ้นระยะยาวบนโต๊ะริมหน้าต่าง ข้างแก้วกาแฟ",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "สัญญาณเตือน คือคิดว่าไม่ใช่ชื่อเรา ไม่เกี่ยว ครอบครัวซื้อขายก่อนประกาศงบ และไม่ได้แจ้งคอมพลายแอนซ์"
+       "การถือหุ้นบริษัทที่เราทำงานแบบยาว ๆ เป็นเรื่องดี แค่เลือกจังหวะที่ข้อมูลสำคัญประกาศแล้ว ทุกคนรู้เท่ากัน"
       ]
-     ]
+     ],
+     "fx": "office | ins | Wednesday, bright natural daylight: close-up of a tidy desk by the window: a tablet showing a long-term rising line chart (blurred, no readable text), a coffee mug and a small potted plant; nobody in frame. The camera pushes in slowly. | soft office ambience"
     }
    ]
   },
   {
-   "name": "Conclusion: ถาม Compliance ก่อนซื้อขาย",
+   "name": "Conclusion: ถามก่อน แจ้งก่อน ลงทุนสบายใจ",
    "scenes": [
     {
-     "from": 14,
-     "a": [
+     "title": "เล่าให้ที่บ้านฟัง",
+     "visual": "เย็นวันพุธ บ้านพี่ต้น พี่ต้นเล่าให้ภรรยาฟัง",
+     "audio": [
       [
-       "ผู้บรรยาย",
-       "เล่าให้ที่บ้านฟังเรื่องช่วงห้ามซื้อขาย ก่อนซื้อขายหุ้นบริษัทในกลุ่ม ถามคอมพลายแอนซ์ก่อนทุกครั้ง"
+       "หัวหน้า",
+       "“พี่นุ่นบอกว่าตอนนี้ใกล้ประกาศงบ รอหลังประกาศสักวันนะ แล้วผมจะแจ้งบริษัทให้ก่อน”"
       ]
-     ]
+     ],
+     "fx": "home | two | Wednesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] {h} explains gently to {wife}, pointing at a date on a small desk calendar on the table; {wife} listens. | quiet evening"
     },
     {
-     "from": 15,
-     "a": [
+     "title": "คนในบ้านก็ต้องรู้",
+     "visual": "ภรรยายิ้ม พยักหน้า วางมือถือลง",
+     "audio": [
+      [
+       "ภรรยา",
+       "“ได้สิ ดีแล้วที่ถามก่อน เรื่องแบบนี้คนในบ้านก็ต้องรู้ด้วย ฉันไม่รีบหรอก ตั้งใจถือยาว ๆ อยู่แล้ว”"
+      ]
+     ],
+     "fx": "home | two | Wednesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] {wife} smiles, nods and puts her phone face down on the table, relaxed; {h} smiles back, relieved. | quiet evening"
+    },
+    {
+     "title": "หลังประกาศงบ",
+     "visual": "หลายวันต่อมา ออฟฟิศ พี่ต้นพิมพ์แจ้งเลขานุการบริษัทบนโน้ตบุ๊ก",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "รายงานการถือหุ้นดูที่ความเกี่ยวข้อง ไม่ใช่แค่ชื่อในบัญชี"
+       "หลังประกาศงบ พี่ต้นแจ้งเลขานุการบริษัทล่วงหน้าหนึ่งวัน ภรรยาซื้อหุ้นเก็บไว้ยาว ๆ แล้วรายงานครบตามกำหนด"
       ]
-     ]
+     ],
+     "fx": "office | med | A few days later, bright natural daylight: {h} sits at his desk in the open-plan office and types a short notification on his laptop (screen blurred, no readable text), calm and unhurried, then sends it with a small satisfied nod. | soft office ambience, keyboard clicks"
+    },
+    {
+     "title": "ปิดท้าย",
+     "visual": "เย็นวันหนึ่ง บ้านพี่ต้น สองคนนั่งโซฟา ผ่อนคลาย",
+     "audio": [
+      [
+       "ผู้บรรยาย",
+       "หุ้นจะอยู่ในชื่อใคร ก็นับรวมทั้งครอบครัว ดูจังหวะเวลา แจ้งก่อนซื้อขาย แล้วลงทุนได้อย่างสบายใจ"
+      ]
+     ],
+     "fx": "home | two | Evening, warm lamp light at home: {h} and {wife} sit side by side on the sofa, relaxed, sharing a light laugh while she shows him something on her phone (screen blurred). Both keep their mouths closed. | quiet evening"
     }
    ]
   }
@@ -4099,152 +4268,190 @@
  ],
  "2028-02-01": [
   {
-   "name": "Opening: ขอแบบชุดเดียว",
+   "name": "Opening: ส่งงานไม่ผ่าน",
    "scenes": [
     {
-     "from": 2,
-     "a": [
+     "title": "วันส่งมอบงาน",
+     "visual": "เช้าวันศุกร์ หลังคาโรงงานลูกค้าเต็มไปด้วยแผงโซลาร์ วิศวกรลูกค้าถือคลิปบอร์ดเดินตรวจแถวอินเวอร์เตอร์ เบลกับพี่ต้นใส่หมวกนิรภัยเดินตาม",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ที่ปรึกษาภายนอกขอแบบไซต์งานแค่ชุดเดียว ด่วนวันนี้ แต่ไฟล์กระจายอยู่หลายโฟลเดอร์"
+       "วันส่งมอบงานโซลาร์บนหลังคาโรงงานลูกค้า แผงครบ ไฟเดิน เหลือแค่ลายเซ็นรับงาน"
       ]
-     ]
+     ],
+     "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | wide | Friday morning, bright tropical daylight on a food factory rooftop covered with long rows of solar panels, a row of wall-mounted grey inverters beside the stair door: {cli}, holding a clipboard, walks slowly along the row of inverters checking each one; {n} and {h}, in white helmets and high-visibility vests, follow a step behind, relaxed and confident. Everyone keeps their mouths closed. | wind on the rooftop, distant factory hum"
     },
     {
-     "from": 3,
-     "a": [
+     "title": "ยี่ห้อไม่ตรง",
+     "visual": "วิศวกรลูกค้าหยุดที่อินเวอร์เตอร์ ชี้ป้ายยี่ห้อ (เบลอ) หันมาบอกพี่ต้นกับเบล",
+     "audio": [
+      [
+       "วิศวกรลูกค้า",
+       "“อินเวอร์เตอร์ยี่ห้อนี้ไม่ตรงกับสัญญานะครับ ยังรับมอบงานไม่ได้”"
+      ]
+     ],
+     "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | two | Friday morning, bright tropical daylight on a food factory rooftop covered with long rows of solar panels, a row of wall-mounted grey inverters beside the stair door: {cli} stops at an inverter, taps its nameplate (blurred, no readable text) with his pen and turns to {h}, polite but firm, not smiling; {h} stops short, serious. | wind on the rooftop"
+    },
+    {
+     "title": "สเปกเท่ากัน",
+     "visual": "เบลรีบอธิบาย พี่ต้นขมวดคิ้ว",
+     "audio": [
       [
        "น้องวิศวกร",
-       "“แชร์ทั้งโฟลเดอร์ไปเลยดีไหมคะ”"
-      ],
-      [
-       "หัวหน้า",
-       "“ในโฟลเดอร์มีอะไรบ้าง”"
-      ],
-      [
-       "น้องวิศวกร",
-       "“แบบ ราคาประมูล กับรายชื่อลูกค้าค่ะ”"
+       "“แต่สเปกเท่ากันทุกอย่าง ถูกกว่าแปดแสน ของมาเร็วกว่าด้วยค่ะ”"
       ]
-     ]
+     ],
+     "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | two | Friday morning, bright tropical daylight on a food factory rooftop covered with long rows of solar panels, a row of wall-mounted grey inverters beside the stair door: {n} steps forward and explains quickly, a little defensive, gesturing at the inverters; {h} beside her frowns, looking from the inverter to {cli} off-frame. | wind on the rooftop"
     },
     {
-     "from": 4,
-     "a": [
+     "title": "เคยเกิดขึ้นจริง",
+     "visual": "(ภาพจำลอง) ฟาร์มกังหันลมกลางทะเล ฐานสีเหลืองหลายสิบต้น วิศวกรในชุดกันน้ำบนเรือมองขึ้นไปที่ฐานที่ทรุดลง",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ปี 2566 นักวิจัยบริษัทซอฟต์แวร์ยักษ์ใหญ่ตั้งใจแชร์ข้อมูลชุดเดียว แต่ลิงก์เปิดข้อมูลทั้งหมดสามสิบแปดเทราไบต์"
+       "ฟาร์มกังหันลมกลางทะเลที่อังกฤษ ผู้รับเหมาออกแบบฐานตามมาตรฐานสากลทุกข้อ แต่สร้างเสร็จไม่นาน ฐานก็เริ่มทรุด"
       ]
-     ]
+     ],
+     "fx": "~an offshore wind farm in a grey northern sea, rows of white wind turbines on yellow transition-piece foundations rising from the water | wide | Documentary-style reconstruction: a slow aerial drift over dozens of offshore wind turbines; then closer on one yellow foundation where a thin gap shows the joint has slipped down a little; two engineers in orange survival suits on a small crew boat look up at it, serious and concerned. Nobody speaks; mouths stay closed. | wind, waves, distant boat engine"
     },
     {
-     "from": 5,
-     "a": [
+     "title": "สัญญาเขียนไว้แบบนั้น",
+     "visual": "(ภาพจำลอง) เรือซ่อมจอดข้างฐานกังหัน ช่างติดตั้งอุปกรณ์ยึดฐานใหม่ ตัดภาพเอกสารสัญญาเน้นข้อความ 20 years",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ทั้งรหัสผ่านและข้อความภายในกว่าสามหมื่นข้อความเปิดค้าง บริษัทต้องรีบปิดลิงก์และไล่ตรวจว่าอะไรหลุดไปบ้าง"
+       "มาตรฐานนั้นคำนวณพลาด แต่แนบท้ายสัญญาเขียนว่าฐานต้องอยู่ได้ยี่สิบปี ศาลจึงให้ผู้รับเหมาจ่ายค่าซ่อมราวพันล้านบาท"
       ]
-     ]
+     ],
+     "fx": "~an offshore wind farm in a grey northern sea, rows of white wind turbines on yellow transition-piece foundations rising from the water | med | Documentary-style reconstruction: a large repair vessel with a crane is moored beside a yellow turbine foundation; workers in orange survival suits and helmets fit heavy steel brackets around the joint, serious and focused. Nobody speaks; mouths stay closed. | crane motor, waves, clanking steel"
     },
     {
-     "from": 6,
-     "a": [
+     "title": "ผิดตรงไหน",
+     "visual": "ช็อตหยุดคิด แถวอินเวอร์เตอร์บนหลังคา ป้ายยี่ห้อ (เบลอ)",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ควรส่งอะไร ให้ใคร และต้องให้ใครอนุมัติก่อน?"
+       "ของดีเท่ากัน แถมประหยัดให้บริษัท แล้วผิดตรงไหน?"
       ]
-     ]
+     ],
+     "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | ins | Friday morning, bright tropical daylight on a food factory rooftop covered with long rows of solar panels, a row of wall-mounted grey inverters beside the stair door: close-up of the row of grey wall-mounted inverters, their brand nameplates blurred (no readable text); nobody in frame. The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet wind, a soft clock tick"
     }
    ]
   },
   {
-   "name": "Body: แชร์ทั้งโฟลเดอร์ เท่ากับเปิดทุกอย่าง",
+   "name": "Body: คำตอบอยู่ในสัญญา",
    "scenes": [
     {
-     "from": 7,
-     "a": [
+     "title": "เอกสารแนบท้าย",
+     "visual": "ห้องประชุมกระจก พี่กฎหมายหันแท็บเล็ตที่เปิดสัญญา ชี้หน้าเอกสารแนบท้าย เบล พี่มายด์นั่ง พี่ต้นยืนฟัง",
+     "audio": [
       [
-       "พี่ Compliance",
-       "“ข้อมูลบริษัทมีสี่ระดับ เปิดเผยได้ ใช้ภายใน ลับ และลับมาก ไฟล์ราคาประมูลอยู่ระดับสูงนะคะ”"
+       "พี่กฎหมาย",
+       "“เอกสารแนบท้ายระบุยี่ห้อที่ลูกค้ายอมรับ จะเปลี่ยน ต้องได้อนุมัติเป็นหนังสือก่อนค่ะ”"
       ]
-     ]
+     ],
+     "fx": "glass | med | Tuesday afternoon, soft daylight in the glass meeting room: [blocking exactly as in the start image: {leg} standing at the left end of the glass meeting-room table with a tablet showing the contract, {n} seated in the middle with her laptop, {s} seated on the right, {h} standing on the right] {leg} turns her tablet around to face the others and points to a table on the contract's annex page on screen (blurred, no readable text), calm and clear; {n}, {s} and {h} lean in to look, serious. | air-conditioner hum, paper rustle"
     },
     {
-     "from": 8,
-     "a": [
+     "title": "ไม่เคยเห็นสัญญา",
+     "visual": "เบลหันไปหาพี่มายด์ พี่มายด์ยอมรับ",
+     "audio": [
       [
-       "พี่ Compliance",
-       "“ให้เฉพาะคนที่ต้องรู้ เท่าที่จำเป็น ที่ปรึกษาต้องการแค่แบบ ไม่ใช่ราคาหรือรายชื่อลูกค้า”"
+       "น้องวิศวกร",
+       "“หนูไม่เคยเห็นสัญญาเลยค่ะ เห็นแต่ใบเสนอราคา”"
+      ],
+      [
+       "พี่เซลส์",
+       "“พี่ก็นึกว่าทีมโครงการรู้แล้ว”"
       ]
-     ]
+     ],
+     "fx": "glass | two | Tuesday afternoon, soft daylight in the glass meeting room: {n} seated on the left and {s} seated on the right at the glass meeting-room table; {n} turns to {s} and says it quietly, surprised; {s} answers, a little embarrassed, hand on her chest. | air-conditioner hum"
     },
     {
-     "from": 9,
-     "a": [
+     "title": "กฎหมายดูแล้วนี่",
+     "visual": "พี่ต้นถามพี่กฎหมาย พี่กฎหมายตอบชัด ชี้ไปที่เบลกับพี่ต้น",
+     "audio": [
       [
-       "พี่ Compliance",
-       "“ส่งออกนอกทีม ต้องให้เจ้าของข้อมูลอนุมัติ รีบแค่ไหนก็ข้ามไม่ได้ค่ะ”"
+       "หัวหน้า",
+       "“ตอนตรวจสัญญา ฝ่ายกฎหมายก็ดูแล้วไม่ใช่เหรอ”"
+      ],
+      [
+       "พี่กฎหมาย",
+       "“ดูค่ะ ข้อนี้รับได้ แต่คนสั่งของกับคนติดตั้ง ต้องรู้เองว่าต้องใช้ยี่ห้อไหน”"
       ]
-     ]
+     ],
+     "fx": "glass | med | Tuesday afternoon, soft daylight in the glass meeting room: [blocking exactly as in the start image: {leg} standing at the left end of the glass meeting-room table with a tablet showing the contract, {n} seated in the middle with her laptop, {s} seated on the right, {h} standing on the right] {h} folds his arms and asks {leg}, puzzled rather than angry; {leg} lowers the tablet and answers calmly, with an open hand toward {n} and then {h}; {n} and {h} exchange a look as it sinks in. | air-conditioner hum"
     },
     {
-     "from": 10,
-     "b": 0,
-     "a": [
+     "title": "สามข้อ",
+     "visual": "พี่กฎหมายนับนิ้วทีละข้อ เบลพิมพ์จดในแล็ปท็อป",
+     "audio": [
       [
-       "พี่ Compliance",
-       "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง เช็กระดับชั้นข้อมูล สอง ส่งเฉพาะไฟล์ที่ใช้ ไม่ใช้ลิงก์สาธารณะ สาม ขออนุมัติเจ้าของข้อมูล”"
+       "พี่กฎหมาย",
+       "“หนึ่ง ขอสัญญามาอ่านส่วนที่เป็นงานเรา สอง จดเงื่อนไขที่ต้องทำ สาม สงสัยข้อไหน ถามก่อนลงมือค่ะ”"
       ]
-     ]
+     ],
+     "fx": "glass | med | Tuesday afternoon, soft daylight in the glass meeting room: [blocking exactly as in the start image: {leg} standing at the left end of the glass meeting-room table with a tablet showing the contract, {n} seated in the middle with her laptop, {s} seated on the right, {h} standing on the right] {leg} counts the three points on her fingers, one by one; {n} types them into her laptop; {s} and {h} listen. | air-conditioner hum, soft keyboard clicks"
     },
     {
-     "from": 11,
-     "a": [
+     "title": "ถ้าพลาดไปแล้ว",
+     "visual": "ภาพใกล้อีเมลแนบเอกสารเทียบสเปกอินเวอร์เตอร์ ส่งถึงลูกค้า (ข้อความเบลอ)",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ถ้าแชร์ทั้งโฟลเดอร์ไปแล้ว ปิดสิทธิ์ลิงก์ทันที เช็กว่าใครเปิดไปบ้าง แจ้งหัวหน้า เจ้าของข้อมูล และไอที"
+       "ถ้าใช้ของไม่ตรงสัญญาไปแล้ว แจ้งหัวหน้าทันที ส่งเอกสารเทียบสเปก แล้วขอลูกค้าอนุมัติเป็นหนังสือ"
       ]
-     ]
+     ],
+     "fx": "office | ins | Close-up of a monitor: an email with a spec-comparison attachment and photos of the inverters is being addressed to the client (all text blurred); a hand clicks to attach a signed letter. | soft keyboard clicks"
     },
     {
-     "from": 12,
-     "a": [
+     "title": "สัญญาณเตือน",
+     "visual": "ภาพใกล้จอแล็ปท็อป ไฟล์สัญญาถูกลากเข้าโฟลเดอร์ที่มีไฟล์ PDF อีกหลายร้อยไฟล์ แล้วปิดหน้าต่าง (ข้อความเบลอ)",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "สัญญาณเตือน คือแชร์ทั้งโฟลเดอร์ มีไฟล์ราคาหรือข้อมูลลูกค้าปน และลิงก์ที่ใครก็เปิดได้"
+       "สัญญาณเตือน คือเซ็นแล้วเก็บเข้าแฟ้ม ทีมทำงานไม่เคยเห็นสัญญา และคิดว่ากฎหมายดูให้แล้ว"
       ]
-     ]
+     ],
+     "fx": "office | ins | Close-up of a laptop screen: a contract PDF file is dragged into an archive folder holding hundreds of other PDF files, then the window is closed and the screen goes back to the desktop (all text blurred). | a soft click, quiet office hum"
     }
    ]
   },
   {
-   "name": "Conclusion: ส่งเท่าที่ต้องใช้ หลังได้อนุมัติ",
+   "name": "Conclusion: อ่านเอง ก่อนลงมือ",
    "scenes": [
     {
-     "from": 13,
-     "a": [
+     "title": "เปิดงานด้วยสัญญา",
+     "visual": "พี่ต้นตัดสินใจ ตั้งแท็บเล็ตที่เปิดสัญญาไว้กลางโต๊ะ",
+     "audio": [
       [
        "หัวหน้า",
-       "“แยกเฉพาะแบบที่เขาขอ ตั้งลิงก์ให้เปิดได้เฉพาะคนที่ระบุ แบบดูอย่างเดียว แล้วขอเจ้าของข้อมูลก่อนนะ”"
+       "“ต่อไปทุกโครงการ เปิดงานด้วยการอ่านสัญญาด้วยกัน แล้วสรุปว่าใครต้องทำอะไร”"
       ]
-     ]
+     ],
+     "fx": "glass | med | Tuesday afternoon, soft daylight in the glass meeting room: [blocking exactly as in the start image: {leg} standing at the left end of the glass meeting-room table with a tablet showing the contract, {n} seated in the middle with her laptop, {s} seated on the right, {h} standing on the right] {h} takes the tablet showing the contract from {leg} and stands it in the middle of the table, speaking with calm, firm determination; {n}, {s} and {leg} look at the tablet and agree. | air-conditioner hum"
     },
     {
-     "from": 14,
-     "a": [
+     "title": "ขออนุมัติเป็นหนังสือ",
+     "visual": "ที่โต๊ะทำงาน เบลกดส่งอีเมล หันไปบอกพี่ต้นที่ยืนข้างโต๊ะ",
+     "audio": [
       [
-       "ผู้บรรยาย",
-       "เจ้าของข้อมูลอนุมัติ ที่ปรึกษาได้แบบในชั่วโมงเดียว"
+       "น้องวิศวกร",
+       "“หนูส่งเอกสารเทียบสเปก ขอลูกค้าอนุมัติเป็นหนังสือแล้วค่ะ”"
       ]
-     ]
+     ],
+     "fx": "office | two | Late afternoon in the open-plan office: {n} at her desk clicks send on an email (screen blurred), then turns to {h} standing beside her desk and tells him; {h} gives a small approving nod. | soft keyboard click, email whoosh"
     },
     {
-     "from": 15,
-     "a": [
+     "title": "รับมอบงาน",
+     "visual": "สองสัปดาห์ต่อมา บนหลังคา วิศวกรลูกค้าเซ็นใบรับมอบงาน จับมือพี่ต้น เบลยิ้มโล่ง",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ส่งข้อมูลตามระดับชั้น เท่าที่ผู้รับต้องใช้ และให้เจ้าของข้อมูลอนุมัติ"
+       "สองสัปดาห์ต่อมา ลูกค้าอนุมัติ งานผ่าน สัญญาไม่ได้จบที่ลายเซ็น อ่านเงื่อนไขของงานเราเอง ก่อนลงมือทุกครั้ง"
       ]
-     ]
+     ],
+     "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | wide | Two weeks later, bright morning: {cli} signs a handover sheet on his clipboard and shakes hands with {h}; {n} beside them smiles, relieved. Everyone keeps their mouths closed. The camera drifts very slowly. | wind on the rooftop, distant factory hum"
     }
    ]
   }
@@ -5254,143 +5461,190 @@
  ],
  "2028-06-06": [
   {
-   "name": "Opening: รหัสผ่านใน LINE",
+   "name": "Opening: สายไฟสามม้วนหายไปไหน",
    "scenes": [
     {
-     "from": 2,
-     "b": 0,
-     "a": [
+     "title": "สุ่มนับของ",
+     "visual": "บ่ายวันศุกร์สิ้นเดือน ไซต์ก่อสร้างสถานีไฟฟ้าย่อย พี่อรจากบัญชีใส่หมวกนิรภัย ถือแท็บเล็ตกับเอกสารสามแผ่น พี่ต้นเดินนำผ่านหม้อแปลงในลังไม้และกองเหล็ก ไปลานกองวัสดุ",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "หัวหน้าไซต์อยู่หน้างานทั้งวัน ส่งรหัสผ่านมาในไลน์ ให้น้องธุรการกดอนุมัติ PO แทน ของต้องเข้าไซต์พรุ่งนี้"
+       "บ่ายวันศุกร์สิ้นเดือน พี่อรจากบัญชีมาตรวจนับของโครงการสถานีไฟฟ้าย่อย เทียบกับใบแจ้งหนี้ที่จ่ายไปแล้ว"
       ]
-     ]
+     ],
+     "fx": "yard | two | Friday afternoon, end of the month, bright tropical daylight: at a large substation construction site, {h} in a white helmet and high-visibility vest leads {a}, in a white helmet, holding a tablet and three thin printed sheets, through the material laydown yard past a crated power transformer and stacked steel bars; he points ahead towards the cable drums and she follows his gaze. Both keep their mouths closed. | distant site noise, footsteps on gravel"
     },
     {
-     "from": 3,
-     "fx": "sitebox | med | {n} looks at three piles of paperwork on her desk, worried, and mutters to herself, shaking her head slightly. | quiet site office",
-     "a": [
-      [
-       "น้องธุรการ",
-       "“หนูเปิดใบขอซื้อเอง รับของเอง ส่งเบิกเอง แล้วยังต้องกดอนุมัติแทนอีก แบบนี้ได้เหรอ”"
-      ]
-     ]
-    },
-    {
-     "from": 4,
-     "fx": "office | med | At head office, {a} holds up two invoices side by side at her desk and speaks seriously to a colleague just out of frame. | quiet office hum",
-     "a": [
-      [
-       "พี่บัญชี",
-       "“เดือนก่อนมีใบแจ้งหนี้สองใบ ยอดเท่ากัน เลขต่างกันตัวเดียว ถ้าไม่มีใครดูอีกชั้น เราจ่ายซ้ำไปแล้วนะ”"
-      ]
-     ]
-    },
-    {
-     "from": 5,
-     "a": [
-      [
-       "ผู้บรรยาย",
-       "ปี 2551 ธนาคารใหญ่ในฝรั่งเศสเสียหายกว่าสี่พันเก้าร้อยล้านยูโร ส่วนหนึ่งเพราะเทรดเดอร์ใช้รหัสเพื่อนร่วมงานบันทึกรายการ"
-      ]
-     ]
-    },
-    {
-     "from": 6,
-     "a": [
-      [
-       "ผู้บรรยาย",
-       "ถ้าคนเดียวทำครบทุกขั้น เสี่ยงแค่ไหน?"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Body: คนเดียวทำครบทุกขั้น ไม่มีด่านจับผิดพลาด",
-   "scenes": [
-    {
-     "from": 7,
-     "a": [
+     "title": "นับได้เก้าม้วน",
+     "visual": "ลานกองวัสดุ พี่ต้นเดินนับม้วนสายไฟขนาดใหญ่ทีละม้วน หยุดที่ม้วนสุดท้าย พี่อรติ๊กรายการในแท็บเล็ต แล้วเงยหน้าขึ้น",
+     "audio": [
       [
        "หัวหน้าไซต์",
-       "“ไม่มีใครโกงเลย ผิดตรงไหนครับ”"
-      ],
-      [
-       "พี่ Compliance",
-       "“คนเดียวทำครบทุกขั้น ก็ไม่มีจุดไหนจับความผิดพลาดค่ะ สั่งเกิน รับไม่ครบ หรือจ่ายซ้ำ”"
+       "“หม้อแปลง เหล็ก ตรงหมดครับพี่อร แต่สายไฟแรงสูง นับได้เก้าม้วน”"
       ]
-     ]
+     ],
+     "fx": "yard | two | Friday afternoon, end of the month, bright tropical daylight: in the laydown yard, {h} walks along a row of huge wooden cable drums wound with thick black high-voltage cable, counting them with a pointing finger, and stops at the last one, turning to {a}; {a}, ticking items on her tablet, looks up, puzzled. | distant site noise"
     },
     {
-     "from": 8,
-     "a": [
-      [
-       "พี่ Compliance",
-       "“คนขอซื้อ คนอนุมัติ คนรับของ คนจ่ายเงิน ต้องเป็นคนละคน ทุกคนเป็นด่านให้กัน และปกป้องคนทำงานด้วยค่ะ”"
-      ]
-     ]
-    },
-    {
-     "from": 9,
-     "a": [
-      [
-       "พี่ Compliance",
-       "“ให้ยืมรหัส ระบบจะบันทึกว่าหัวหน้าอนุมัติ ทั้งที่ไม่ได้เห็นเอกสาร มีปัญหาขึ้นมา อธิบายยากมากค่ะ”"
-      ]
-     ]
-    },
-    {
-     "from": 10,
-     "b": 0,
-     "a": [
-      [
-       "พี่ Compliance",
-       "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง แยกหน้าที่เท่าที่ทำได้ สอง ทีมเล็ก ให้มีคนสอบทานภายหลัง สาม ไม่ยืม ไม่ให้ยืมรหัส”"
-      ]
-     ]
-    },
-    {
-     "from": 11,
-     "a": [
+     "title": "หายไปไหน",
+     "visual": "ช็อตหยุดคิด แถวม้วนสายไฟเก้าม้วนในลานกองวัสดุ ปลายแถวมีที่ว่างสามช่อง",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "ถ้าเคยใช้รหัสคนอื่นไปแล้ว ให้เจ้าของเปลี่ยนรหัสทันที แจ้งหัวหน้าว่ารายการไหนที่กดแทน ให้ผู้มีอำนาจตัวจริงทบทวนใหม่"
+       "จ่ายเงินสิบสองม้วน ม้วนละสี่แสน แต่ของมีเก้า อีกสามม้วนหายไปไหน?"
       ]
-     ]
-    },
-    {
-     "from": 12,
-     "a": [
-      [
-       "ผู้บรรยาย",
-       "สัญญาณเตือน คือคนเดียวทำครบทุกขั้น ส่งรหัสผ่านทางแชต และไม่มีใครตรวจทีหลัง"
-      ]
-     ]
+     ],
+     "fx": "yard | ins | Friday afternoon, end of the month, bright tropical daylight: a row of large wooden cable drums with thick black high-voltage cable in the laydown yard, and at the end of the row an empty marked space where three more drums should stand; nobody in frame. The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet breeze, a distant clang"
     }
    ]
   },
   {
-   "name": "Conclusion: ไม่ยืมรหัส ใช้ช่องทางอนุมัติแทน",
+   "name": "Body: ไล่เบาะแสทีละใบ",
    "scenes": [
     {
-     "from": 13,
-     "fx": "sitebox | med | {n} types a polite but firm reply in the chat on her phone, then forwards the purchase order to the backup approver on her computer (screens blurred), and nods to herself. | keyboard clicks",
-     "a": [
+     "title": "ไล่เอกสาร",
+     "visual": "ตู้สำนักงานไซต์ หมวกนิรภัยวางบนชั้นข้างประตู พี่อรวางเอกสารสามแผ่นเรียงบนโต๊ะทีละใบ เบลนั่ง พี่ต้นยืนดู",
+     "audio": [
       [
-       "ผู้บรรยาย",
-       "น้องธุรการตอบกลับว่าจะไม่ใช้รหัส แล้วส่งให้ผู้อนุมัติแทนตามขั้นตอน ของยังเข้าไซต์ทันพรุ่งนี้"
+       "พี่บัญชี",
+       "“มาไล่ดูเอกสารของสายไฟชุดนี้กันค่ะ ใบขอซื้อ ใบรับของ แล้วก็ใบเบิกเงิน”"
       ]
-     ]
+     ],
+     "fx": "sitebox | med | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {a} standing at the folding table on the left, {n} seated at the table in the middle, {h} standing on the right] {a} lays three thin single sheets side by side on the folding table one by one, like clues; {n} and {h} lean in to look. | air-conditioner hum, paper rustle"
     },
     {
-     "from": 15,
-     "a": [
+     "title": "ลายเซ็นเดียวกัน",
+     "visual": "ภาพใกล้เอกสารสามใบ ช่องลงชื่อทั้งสามใบเป็นลายเซ็นเดียวกัน (ข้อความเบลอ)",
+     "audio": [
       [
        "ผู้บรรยาย",
-       "แบ่งแยกหน้าที่ไม่ใช่เพราะไม่ไว้ใจกัน แต่ให้ระบบจับความผิดพลาดได้ก่อนเสียหาย"
+       "ใบขอซื้อ เบลเปิด ใบรับของ เบลเซ็น ใบเบิกเงิน เบลส่ง ทั้งสามใบ ลายเซ็นเดียวกัน"
       ]
-     ]
+     ],
+     "fx": "sitebox | ins | Friday afternoon, daylight through the container window: close-up: three documents side by side on the folding table; a fingertip moves from one signature box to the next, and all three carry the same handwritten signature scribble (no readable text). | paper rustle"
+    },
+    {
+     "title": "ไม่มีใครคิดแบบนั้น",
+     "visual": "เบลหน้าเสีย รีบบอก พี่อรยิ้มให้ใจเย็น",
+     "audio": [
+      [
+       "น้องธุรการ",
+       "“หนูไม่ได้เอาไปนะคะพี่อร”"
+      ],
+      [
+       "พี่บัญชี",
+       "“ไม่มีใครคิดแบบนั้นค่ะ วันนั้นเกิดอะไรขึ้น เล่าให้ฟังหน่อยนะ”"
+      ]
+     ],
+     "fx": "sitebox | med | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {a} standing at the folding table on the left, {n} seated at the table in the middle, {h} standing on the right] {n} sits up straight and speaks quickly, a little anxious; {a} shakes her head with a calm, kind smile and gestures with an open palm for her to go on; {h} listens. | air-conditioner hum"
+    },
+    {
+     "title": "เซ็นไปก่อน",
+     "visual": "(ภาพย้อนอดีต โทนอุ่น) สองสัปดาห์ก่อน ลานกองวัสดุ รถเครนกำลังยกม้วนสายไฟลง คนขับดูนาฬิกา รีบยื่นคลิปบอร์ดใบส่งของ เบลใส่หมวกนิรภัย เสื้อสะท้อนแสง เซ็นรับอย่างรวดเร็ว",
+     "audio": [
+      [
+       "น้องธุรการ (คิดในใจ)",
+       "วันนั้นคนขับรถเครนรีบมาก บอกว่าลงเก้าม้วนก่อน อีกสามม้วนพรุ่งนี้ส่งตาม ให้หนูเซ็นรับสิบสองไปเลย"
+      ]
+     ],
+     "fx": "yard | two | Two weeks earlier, a weekday morning, warm golden flashback look: in the laydown yard, a crane truck lowers a large cable drum in the background; {drv} glances at his watch and holds out a clipboard; {n}, in a white helmet and high-visibility vest, signs it quickly, eyes down on the paper, not looking at the drums. Both keep their mouths closed the whole time: her remembered voice is heard over the picture. | truck crane whine, distant site noise"
+    },
+    {
+     "title": "ส่งเบิกตามใบ",
+     "visual": "กลับมาที่ตู้สำนักงานไซต์ เบลหยิบใบรับของขึ้นมาดู เล่าต่อ แล้ววางคืนบนโต๊ะ",
+     "audio": [
+      [
+       "น้องธุรการ",
+       "“แต่วันรุ่งขึ้นก็ไม่มีใครมาส่ง พอใบแจ้งหนี้มาสิบสองม้วน หนูก็ส่งเบิกตามใบรับของ”"
+      ]
+     ],
+     "fx": "sitebox | med | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {a} standing at the folding table on the left, {n} seated at the table in the middle, {h} standing on the right] {n} picks up the goods receipt, looks down at it as she explains, then sets it back on the table; {a} and {h} listen. | air-conditioner hum"
+    },
+    {
+     "title": "ตรงกันหมด",
+     "visual": "พี่อรชี้เอกสารสามใบ ใจเย็น",
+     "audio": [
+      [
+       "พี่บัญชี",
+       "“เอกสารเลยตรงกันทุกใบ เพราะมาจากมือคนเดียว ของขาดจึงไม่มีใครเห็นค่ะ”"
+      ]
+     ],
+     "fx": "sitebox | med | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {a} standing at the folding table on the left, {n} seated at the table in the middle, {h} standing on the right] {a} calmly runs her hand along the three documents in a row; {n} looks down at the sheets, lips pressed together as it sinks in; {h} watches quietly. | air-conditioner hum"
+    },
+    {
+     "title": "ใครนับของ",
+     "visual": "พี่ต้นเกาหัว ยอมรับ",
+     "audio": [
+      [
+       "หัวหน้าไซต์",
+       "“พี่ก็กดอนุมัติตามเอกสาร ไม่เคยถามเลยว่าใครเป็นคนนับของ”"
+      ]
+     ],
+     "fx": "sitebox | med | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {a} standing at the folding table on the left, {n} seated at the table in the middle, {h} standing on the right] {h} rubs the back of his neck with a rueful half-smile and admits it; {a} gives him a kind, understanding look. | air-conditioner hum"
+    },
+    {
+     "title": "ถ้าเกิดซ้ำ",
+     "visual": "พี่อรชวนคิดต่อ เบลกับพี่ต้นมองหน้ากัน",
+     "audio": [
+      [
+       "พี่บัญชี",
+       "“ครั้งนี้ล้านสอง แต่โครงการเราหลายร้อยล้าน ของเข้าไซต์ทุกวัน ถ้าหลุดแบบนี้ซ้ำ จะเสียหายแค่ไหนคะ”"
+      ]
+     ],
+     "fx": "sitebox | med | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {a} standing at the folding table on the left, {n} seated at the table in the middle, {h} standing on the right] {a} asks a thoughtful question with a small open-hand gesture; {n} and {h} exchange a look. | air-conditioner hum"
+    },
+    {
+     "title": "เทียบสามใบ",
+     "visual": "พี่อรตั้งแท็บเล็ตที่เปิดใบสั่งซื้อกับใบแจ้งหนี้ (จอเบลอ) ข้างใบรับของ เป็นสามใบเทียบกัน แตะทีละใบ",
+     "audio": [
+      [
+       "พี่บัญชี",
+       "“ก่อนจ่ายเงิน บัญชีจะเทียบสามใบ เรียกว่า ทรีเวย์แมตชิ่ง ใบสั่งซื้อ ใบรับของ ใบแจ้งหนี้ ต้องตรงกันค่ะ”"
+      ]
+     ],
+     "fx": "sitebox | med | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {a} standing at the folding table on the left, {n} seated at the table in the middle, {h} standing on the right] {a}'s tablet already stands upright on the table showing a purchase order and an invoice side by side (screen blurred) next to the single goods-receipt sheet; she taps the tablet, then the sheet, as she explains; {n} and {h} follow along. | air-conditioner hum, paper rustle"
+    }
+   ]
+  },
+  {
+   "name": "Conclusion: นับจริง เซ็นจริง",
+   "scenes": [
+    {
+     "title": "คนนับต้องเป็นอีกคน",
+     "visual": "พี่อรหยิบใบรับของขึ้นมาชู ชี้ช่องลงชื่อ",
+     "audio": [
+      [
+       "พี่บัญชี",
+       "“แต่จะได้ผลจริง ใบรับของต้องเซ็นโดยคนที่นับของจริง และไม่ใช่คนเดียวกับคนขอซื้อค่ะ”"
+      ]
+     ],
+     "fx": "sitebox | med | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {a} standing at the folding table on the left, {n} seated at the table in the middle, {h} standing on the right] {a} lifts the goods receipt, points to its signature box (no readable text), then hands it to {h}; {n} watches the sheet change hands. | air-conditioner hum"
+    },
+    {
+     "title": "นับจริง เซ็นจริง",
+     "visual": "พี่ต้นถือใบรับของ ตัดสินใจแบ่งงานใหม่ เบลยิ้มโล่ง รับปากจะตามของที่ค้าง",
+     "audio": [
+      [
+       "หัวหน้าไซต์",
+       "“ต่อไปของเข้าไซต์ ให้สโตร์ตรวจนับ แล้วเซ็นรับตามที่นับได้จริง”"
+      ],
+      [
+       "น้องธุรการ",
+       "“หนูจะตามร้านให้ส่งสามม้วนที่ค้างค่ะ”"
+      ]
+     ],
+     "fx": "sitebox | two | Friday afternoon, daylight through the container window, two white safety helmets resting on a shelf by the door: [blocking exactly as in the start image: {n} seated at the folding table on the left, {h} standing on the right] {h}, holding the goods receipt, speaks with calm, friendly determination; {n} smiles, relieved, and answers, her phone in her hand. | air-conditioner hum"
+    },
+    {
+     "title": "ของเข้าครบ",
+     "visual": "เช้าวันจันทร์ ลานกองวัสดุ รถเครนวางม้วนสายไฟม้วนสุดท้ายลงช่องที่ว่าง เจ้าหน้าที่สโตร์นับและติ๊กคลิปบอร์ด เบลใส่หมวกนิรภัย ถือใบสั่งซื้อยืนเทียบ",
+     "audio": [
+      [
+       "ผู้บรรยาย",
+       "เช้าวันจันทร์ สายไฟมาครบ สโตร์นับรับ บัญชีเทียบสามใบ แบ่งหน้าที่กันชัด ทุกขั้นมีคนช่วยดู งานก็เดินอย่างมั่นใจ"
+      ]
+     ],
+     "fx": "yard | wide | Monday morning, bright tropical daylight: a crane truck lowers the last large cable drum into the empty space at the end of the row; {wkr} counts the drums and ticks a clipboard while {n}, in a white helmet and high-visibility vest, stands beside him holding the purchase order and they compare the two. Everyone keeps their mouths closed. The camera drifts very slowly. | truck crane whine, distant site noise"
     }
    ]
   }
