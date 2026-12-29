@@ -188,6 +188,7 @@ DEFAULT = {'พี่นุ่น': 'พี่ Compliance', 'พี่ต้น'
            'มายด์': 'พี่เซลส์', 'โอ๊ต': 'พี่หน้างาน', 'ก้อง': 'น้องเซลส์', 'ภูมิ': 'น้องใหม่'}
 BELL = {1: 'น้องใหม่', 2: 'น้องดิจิทัล', 3: 'พี่ดิจิทัล'}   # เบล: new hire in year 1, mentor in year 3
 LABELS = {
+ ('มี.ค. 2570', 5): {'ก้อง': 'ก้อง', 'มายด์': 'พี่มายด์', 'ภูมิ': 'ภูมิ'},   # EP8 2027-03-16: lead by name, so the two sales roles are not confused
  ('พ.ย. 2569', 1): {'โอ๊ต': 'พี่วิศวกร'},
  ('พ.ย. 2569', 3): {'โอ๊ต': 'พี่วิศวกร'},
  ('ธ.ค. 2569', 3): {'เบล': 'น้องวิศวกร'},
@@ -498,8 +499,17 @@ def apply_expand(dr, date, lab):
         s['no'] = n; s.setdefault('time', '0:00–0:00')
     return dr
 
+SNAP_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'snap.json')   # 8 ธ.ค. 2569: ละครฉบับที่เผยแพร่ของตอนที่ไฟล์ต้นทางใน repo ตามไม่ทัน (กู้จากหน้าเว็บ v498)
+SNAP = json.load(open(SNAP_PATH, encoding='utf-8')) if os.path.exists(SNAP_PATH) else {}
 FIN_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'final.json')
 FINAL = json.load(open(FIN_PATH, encoding='utf-8')) if os.path.exists(FIN_PATH) else {}
+# ปี 2570 (review 8 ธ.ค. 2569): 26 ตอนใหม่ เขียนครบทุกฉากใน y2570/ep*.py -> y2570.json (id = วันพุธหลังวันออกอากาศ)
+Y_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'y2570.json')
+Y70 = json.load(open(Y_PATH, encoding='utf-8')) if os.path.exists(Y_PATH) else {}
+for _k, _v in Y70.items():
+    FINAL[_k] = [dict(name=p['name'], scenes=p['scenes']) for p in _v['parts']]
+    POV[_k] = _v.get('pov') or POV.get(_k, '')
+    LABELS[(_v['m'], _v['w'])] = _v['labels']
 _RAW = {}
 def _raw_flow():
     if _RAW: return _RAW
@@ -563,7 +573,11 @@ if __name__ == '__main__':
         if dr.get('est') is None: dr['est'] = d.get('est')
         dr = apply_real(dr, (d['m'], d['w'])); dr = apply_smooth(dr, (d['m'], d['w'])); dr = apply_natural(dr, (d['m'], d['w'])); dr = apply_natural(dr, (d['m'], d['w']), TIGHT); dr = apply_subs(dr, (d['m'], d['w'])); dr = apply_exact(dr, (d['m'], d['w'])); dr = pace(dr); add_gag(dr, (d['m'], d['w']))
         if (d['m'], d['w']) in ARC: dr['arc'] = ARC[(d['m'], d['w'])].split(': ', 1)[1]
-        dr = relabel(dr, (d['m'], d['w']), d['date']); dr = lean_edit(dr, d['date']); dr = apply_expand(dr, d['date'], labels_for((d['m'], d['w']), d['date'])); dr = apply_final(dr, d['date']); dr = pace(dr); dr['pov'] = POV.get(d['date'], ''); dr['script'] = script_of(dr)
+        dr = relabel(dr, (d['m'], d['w']), d['date']); dr = lean_edit(dr, d['date']); dr = apply_expand(dr, d['date'], labels_for((d['m'], d['w']), d['date'])); dr = apply_final(dr, d['date']); dr = pace(dr); dr['pov'] = POV.get(d['date'], '')
+        if d['date'] in Y70: dr['cast'] = Y70[d['date']]['cast']; dr['lead'] = Y70[d['date']]['lead']; dr['title'] = d['topic']
+        dr['script'] = script_of(dr)
+        if d['date'] in SNAP:   # ตอนที่แก้บนหน้าเว็บหลัง git push ล่าสุด: ใช้ฉบับที่เผยแพร่ (snap.json) แล้วจับเวลาและเรียงบทใหม่ · แก้ตอนเหล่านี้ที่ snap.json
+            dr = copy.deepcopy(SNAP[d['date']]); dr = pace(dr); dr['script'] = script_of(dr)
         if dr.get('est') is None: dr['est'] = d.get('est')
         d['drama'] = dr; n += 1
     import flow; flow.attach(D)   # Google Flow shot data (flow_en.txt)

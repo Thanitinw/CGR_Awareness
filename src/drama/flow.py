@@ -15,7 +15,7 @@ from gen import labels_for, LABELS
 ID = {'พี่นุ่น': 'c', 'พี่ต้น': 'h', 'โอ๊ต': 'f', 'มายด์': 's', 'พี่อร': 'a', 'เบล': 'n', 'พี่เอก': 'r', 'ก้อง': 'j', 'ภูมิ': 'p'}
 MAIN = set(ID.values())
 LOCS = set('office glass coffee lift lobby exec board wh site sitebox plant lab yard car rest home client gov desk hotel cafe street breakroom carpark expo assoc itroom'.split())
-CAMS = set('wide full med two cu ecu ots ins trk high pull pov'.split())
+CAMS = set('wide full med two cu ecu ots ins trk high pull pov est grid'.split())   # est = ภาพเปิดสถานที่ไม่มีคน, grid = ภาพคอลลาจนิ่ง (body3 CAM)
 PH = re.compile(r'\{(\w+)\}')
 
 

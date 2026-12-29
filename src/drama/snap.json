@@ -1,0 +1,2898 @@
+{
+ "2027-02-02": {
+  "title": "AI ช่วยคัดใบสมัครแล้ว ใครเป็นคนตัดสิน และใครรับผิดชอบ?",
+  "cast": [
+   "น้อง HR (ญ)",
+   "พี่ HR (ช)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "น้อง HR",
+  "est": 84,
+  "sb": {
+   "audience": "ฝ่ายบุคคล หัวหน้างาน และพนักงานที่ใช้ AI ช่วยวิเคราะห์หรือร่างเอกสารที่กระทบคน",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: น้อง HR",
+   "music": "โทนตึงเครียดเบา ๆ (Suspense) จังหวะช้า-กลาง ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: ใบสมัครสองร้อยใบกับ AI",
+     "scenes": [
+      {
+       "title": "ให้ AI จัดอันดับ",
+       "desc": "ให้ AI จัดอันดับ",
+       "visual": "น้อง HR หันจอให้พี่ HR ดู ตารางอันดับคะแนนจาก AI",
+       "audio": [
+        [
+         "น้อง HR",
+         "“หนูให้ AI ที่บริษัทอนุมัติจัดอันดับแล้วค่ะ เรียกสิบคนแรกสัมภาษณ์ ที่เหลือส่งอีเมลปฏิเสธเลย”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | two | {n} turns her monitor toward {r} to show a ranked table of candidate scores produced by AI (blurred); {r} rolls his chair closer. | n:1+",
+       "time": "0:00–0:07",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "เกณฑ์อะไร",
+       "desc": "เกณฑ์อะไร",
+       "visual": "พี่ HR เลื่อนดูรายชื่ออันดับท้าย ๆ",
+       "audio": [
+        [
+         "พี่ HR",
+         "“เดี๋ยวก่อน AI ตัวนี้ใช้เกณฑ์อะไรจัดอันดับ เช็กหรือยัง”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {r} scrolls slowly down to the bottom of the ranking list, frowning thoughtfully. | n:1+",
+       "time": "0:07–0:11",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "สิ่งที่หลุดไป",
+       "desc": "สิ่งที่หลุดไป",
+       "visual": "พี่ HR ชี้ใบสมัครอันดับ 150 มีใบอนุญาตช่างไฟฟ้าและประสบการณ์ไซต์งานสิบปี แต่ AI ให้คะแนนต่ำเพราะรูปแบบเรซูเมไม่ตรง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "พอเปิดดู คนอันดับร้อยห้าสิบมีใบอนุญาตช่างและประสบการณ์สิบปี แต่คะแนนต่ำ เพราะ AI เรียนจากใบสมัครเก่า"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up: {r}'s finger points at one application near the bottom of the list, an electrician's licence card attached (blurred). Then, in the same continuous shot, {n} and {r} exchange a surprised look. | n:1+",
+       "time": "0:11–0:20",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "ผลที่ตามมา",
+       "desc": "ผลที่ตามมา",
+       "visual": "ภาพใกล้จอ รายชื่อผู้สมัครที่ AI จัดอันดับ หลายแถวถูกตัดเป็นสีเทา (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ในอเมริกา บริษัทที่ให้ซอฟต์แวร์ตัดผู้สมัครสูงวัยออกอัตโนมัติ ต้องจ่ายสามแสนหกหมื่นห้าพันดอลลาร์"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up: a monitor shows a ranked list of applicants with several rows greyed out (screen blurred, no readable text). | soft hum | n:1+",
+       "time": "0:20–0:27",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "จุดตัดสินใจ",
+       "desc": "จุดตัดสินใจ",
+       "visual": "ช็อตหยุดคิด (สร้างใน Flow): ภาพใบสมัครอันดับ 150 ขยายเต็มจอ · ทุกคนในภาพนิ่ง กล้องค่อย ๆ ดันเข้า ผู้บรรยายถามคำถามชวนคิด",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "AI คัดและร่างให้แล้ว ส่งออกไปได้เลยไหม?"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up: one job application near the bottom of a long ranked list on a monitor, an electrician's licence card attached (blurred), a finger resting beside it. The moment holds like a pause for thought: everyone in frame stays almost perfectly still, only a slow breath or a blink, and the camera pushes in very slowly. | quiet room tone, a soft clock tick | n:1+",
+       "time": "0:27–0:31",
+       "no": 5,
+       "fno": 5
+      }
+     ]
+    },
+    {
+     "name": "Body: AI จัดข้อมูลได้ แต่คนต้องตัดสิน",
+     "scenes": [
+      {
+       "title": "อนุมัติ ไม่ได้แปลว่าถูก",
+       "desc": "อนุมัติ ไม่ได้แปลว่าถูก",
+       "visual": "น้อง HR เดินมาถามพี่ Compliance ที่มุมกาแฟ",
+       "audio": [
+        [
+         "น้อง HR",
+         "“ใช้ AI ที่อนุมัติแล้ว ยังต้องตรวจอีกเหรอคะ”"
+        ],
+        [
+         "พี่ Compliance",
+         "“อนุมัติแปลว่ากันข้อมูลรั่วค่ะ ไม่ได้การันตีว่าผลถูก”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {n} walks up to {c} at the coffee corner and asks her a question; {c} turns to listen with a friendly look. Then, in the same continuous shot, at the coffee corner {c} talks with {n}, calm and friendly, turning her coffee mug as she thinks. | n:1+",
+       "time": "0:31–0:38",
+       "no": 6,
+       "fno": 6
+      },
+      {
+       "title": "เรื่องที่กระทบคน",
+       "desc": "เรื่องที่กระทบคน",
+       "visual": "พี่ Compliance คุยกับน้อง HR ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ระเบียบ AI ห้ามให้ AI ตัดสินแทนคนในเรื่องสำคัญ อย่างจ้าง เลิกจ้าง เลื่อนตำแหน่ง หรือลงโทษ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | med | {c} counts on her fingers while explaining; {n} writes notes in a small notebook. | n:1+",
+       "time": "0:38–0:45",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "ใครรับผิดชอบ",
+       "desc": "ใครรับผิดชอบ",
+       "visual": "พี่ Compliance คุยกับน้อง HR ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ผู้สมัครไม่ได้เห็นว่า AI ร่าง เขาเห็นชื่อบริษัท คนใช้ต้องรับผิดชอบผลเสมอค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | ots | Over {n}'s shoulder: {c} taps {n}'s own name badge with a smile, making a point about who is responsible. | n:1+",
+       "time": "0:45–0:51",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "ทำตามขั้นตอน",
+       "desc": "ทำตามขั้นตอน",
+       "visual": "มุมกาแฟ พี่ Compliance ยกแท็บเล็ตที่มีขั้นตอน 3 ข้อ (จอเบลอ) อธิบายให้น้อง HRฟัง",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง ดูเกณฑ์ที่ AI ใช้ สอง คนอ่านก่อนตัดใครออก สาม ผลแปลก แจ้งหัวหน้าและไอที”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {c} holds up her tablet showing three short numbered steps (screen blurred) and explains them one by one to {n}, counting on her fingers; {n} listens closely and nods. | espresso machine hum | n:1+",
+       "time": "0:51–0:59",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "ถ้าพลาดไปแล้ว",
+       "desc": "ถ้าพลาดไปแล้ว",
+       "visual": "น้อง HR เลื่อนกลับไปเปิดใบสมัครที่ถูกตัดออกขึ้นมาอ่านใหม่บนจอ (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ถ้าตัดคนออกตามอันดับ AI ไปแล้ว แจ้งหัวหน้า ทำรายงานเหตุ แล้วให้คนทบทวนใบที่ถูกตัดใหม่ ก่อนแจ้งผล"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {n} scrolls back through applications that had been filtered out on the monitor and reads carefully (screen blurred). | soft scrolling | n:1+",
+       "time": "0:59–1:07",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "สัญญาณเตือน",
+       "desc": "สัญญาณเตือน",
+       "visual": "ภาพใกล้หน้าจอ ตารางอันดับผู้สมัครจาก AI ข้างร่าง Email ปฏิเสธ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สัญญาณเตือน คือใช้อันดับ AI ตัดสินคนโดยไม่ตรวจ ส่งงานที่ AI ร่างโดยไม่อ่าน และเห็น AI ผิดแต่เงียบ"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of a monitor: an AI-ranked list of job applicants beside a draft rejection email (blurred). | n:1+",
+       "time": "1:07–1:14",
+       "no": 11,
+       "fno": 11
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: ตรวจ ตัดสิน และรับผิดชอบเอง",
+     "scenes": [
+      {
+       "title": "คนตรวจและตัดสิน",
+       "desc": "คนตรวจและตัดสิน",
+       "visual": "น้อง HR กับพี่ HR นั่งทบทวนใบสมัครตามเกณฑ์ตำแหน่ง ใช้อันดับจาก AI เป็นแค่ข้อมูลประกอบ",
+       "audio": [
+        [
+         "พี่ HR",
+         "“ใช้อันดับ AI ช่วยเรียงได้ แต่ต้องตรวจตามเกณฑ์ตำแหน่งเองทุกใบ แล้วค่อยตัดสินนะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | two | {n} and {r} sit together in the glass meeting room reviewing printed applications against a criteria checklist, the laptop with the AI ranking pushed to one side. | n:1+",
+       "time": "1:14–1:20",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "ปิดท้าย",
+       "desc": "ปิดท้าย",
+       "visual": "ผู้สมัครอันดับ 150 ได้รับโทรศัพท์เชิญสัมภาษณ์ ข้อความสรุปบนจอ \"AI ช่วยร่างได้ แต่คนต้องตรวจ ตัดสินใจ และรับผิดชอบผลงาน\" · มุกท้ายตอน: โน้ต 3 คำถามบนจอน้อง HR มีสติกเกอร์แมวเพิ่มมาอีกตัว",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "AI ช่วยร่างได้ แต่คนต้องตรวจ ตัดสิน และรับผิดชอบ"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a small Thai electrical repair workshop with tools and cable reels | med | A Thai electrician in his late thirties, in a work shirt, reads a message on his phone in his workshop and breaks into a smile. | phone ringtone | n:1+",
+       "time": "1:20–1:24",
+       "no": 13,
+       "fno": 13
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "EEOC v. iTutorGroup (สหรัฐฯ 2023) · Amazon ยกเลิกระบบ AI คัดใบสมัคร (2018)",
+   "use": "ซอฟต์แวร์คัดใบสมัครตัดผู้สมัครอายุมากออกอัตโนมัติ ยอมจ่าย 365,000 ดอลลาร์ และ AI ของ Amazon ที่เรียนจากใบสมัครเก่าจนลดคะแนนผู้หญิง ใช้เป็นเหตุที่ผู้สมัครเก่งถูกจัดอันดับท้าย",
+   "sources": [
+    [
+     "Norton Rose Fulbright: US EEOC’s first settlement in AI hiring discrimination",
+     "https://nortonrosefulbright.com/en/knowledge/publications/2ec12415/us-eeocs-first-settlement-in-ai-hiring-discrimination"
+    ],
+    [
+     "CNBC (Reuters): Amazon scraps a secret AI recruiting tool that showed bias against women",
+     "https://www.cnbc.com/2018/10/10/amazon-scraps-a-secret-ai-recruiting-tool-that-showed-bias-against-women.html"
+    ]
+   ]
+  },
+  "summary": "AI ช่วยร่างได้ แต่คนต้องตรวจ ตัดสินใจ และรับผิดชอบผลงาน",
+  "pov": "เมื่อ AI คัดใบสมัครให้ แล้วตัดคนออกไปครึ่งกอง",
+  "script": "[0:00–0:31 | Opening: ใบสมัครสองร้อยใบกับ AI]\nน้อง HR: “หนูให้ AI ที่บริษัทอนุมัติจัดอันดับแล้วค่ะ เรียกสิบคนแรกสัมภาษณ์ ที่เหลือส่งอีเมลปฏิเสธเลย”\nพี่ HR: “เดี๋ยวก่อน AI ตัวนี้ใช้เกณฑ์อะไรจัดอันดับ เช็กหรือยัง”\nผู้บรรยาย: พอเปิดดู คนอันดับร้อยห้าสิบมีใบอนุญาตช่างและประสบการณ์สิบปี แต่คะแนนต่ำ เพราะ AI เรียนจากใบสมัครเก่า\nผู้บรรยาย: ในอเมริกา บริษัทที่ให้ซอฟต์แวร์ตัดผู้สมัครสูงวัยออกอัตโนมัติ ต้องจ่ายสามแสนหกหมื่นห้าพันดอลลาร์\nผู้บรรยาย: AI คัดและร่างให้แล้ว ส่งออกไปได้เลยไหม?\n\n[0:31–1:14 | Body: AI จัดข้อมูลได้ แต่คนต้องตัดสิน]\nน้อง HR: “ใช้ AI ที่อนุมัติแล้ว ยังต้องตรวจอีกเหรอคะ”\nพี่ Compliance: “อนุมัติแปลว่ากันข้อมูลรั่วค่ะ ไม่ได้การันตีว่าผลถูก”\nพี่ Compliance: “ระเบียบ AI ห้ามให้ AI ตัดสินแทนคนในเรื่องสำคัญ อย่างจ้าง เลิกจ้าง เลื่อนตำแหน่ง หรือลงโทษ”\nพี่ Compliance: “ผู้สมัครไม่ได้เห็นว่า AI ร่าง เขาเห็นชื่อบริษัท คนใช้ต้องรับผิดชอบผลเสมอค่ะ”\nพี่ Compliance: “ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง ดูเกณฑ์ที่ AI ใช้ สอง คนอ่านก่อนตัดใครออก สาม ผลแปลก แจ้งหัวหน้าและไอที”\nผู้บรรยาย: ถ้าตัดคนออกตามอันดับ AI ไปแล้ว แจ้งหัวหน้า ทำรายงานเหตุ แล้วให้คนทบทวนใบที่ถูกตัดใหม่ ก่อนแจ้งผล\nผู้บรรยาย: สัญญาณเตือน คือใช้อันดับ AI ตัดสินคนโดยไม่ตรวจ ส่งงานที่ AI ร่างโดยไม่อ่าน และเห็น AI ผิดแต่เงียบ\n\n[1:14–1:24 | Conclusion: ตรวจ ตัดสิน และรับผิดชอบเอง]\nพี่ HR: “ใช้อันดับ AI ช่วยเรียงได้ แต่ต้องตรวจตามเกณฑ์ตำแหน่งเองทุกใบ แล้วค่อยตัดสินนะ”\nผู้บรรยาย: AI ช่วยร่างได้ แต่คนต้องตรวจ ตัดสิน และรับผิดชอบ"
+ },
+ "2027-02-16": {
+  "title": "ส่งไฟล์ลูกค้าผิดคน ขอให้เขาลบแล้ว ต้องบอกใครอีกไหม?",
+  "cast": [
+   "พี่บริการลูกค้า (ช)",
+   "หัวหน้า (ช)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "พี่บริการลูกค้า",
+  "est": 83,
+  "sb": {
+   "audience": "พนักงานทุกระดับที่รับส่งข้อมูลลูกค้า โดยเฉพาะฝ่ายบริการลูกค้าและหัวหน้างาน",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: พี่บริการลูกค้า",
+   "music": "โทนสำนักงาน (Corporate) จังหวะกลาง ฟังสบาย ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: ส่งไฟล์ผิดคนเย็นวันศุกร์",
+     "scenes": [
+      {
+       "title": "ส่งผิด",
+       "desc": "ส่งผิด",
+       "visual": "พี่บริการลูกค้าเดินไปหาหัวหน้า ถือโน้ตบุ๊กมาด้วย",
+       "audio": [
+        [
+         "พี่บริการลูกค้า",
+         "“พี่ครับ ผมส่งไฟล์รายชื่อลูกค้าไปผิดอีเมล ชื่อดันคล้ายกับซัพพลายเออร์ที่ต้องส่ง”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | trk | {f} walks quickly with his laptop to {h}'s desk, anxious. | n:1+",
+       "time": "0:00–0:06",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "มีอะไรในไฟล์",
+       "desc": "มีอะไรในไฟล์",
+       "visual": "หัวหน้าเปิดไฟล์ดู คอลัมน์ชื่อ ที่อยู่ เบอร์โทร ประมาณห้าร้อยแถว",
+       "audio": [
+        [
+         "หัวหน้า",
+         "“ในไฟล์มีอะไร กี่รายการ”"
+        ],
+        [
+         "พี่บริการลูกค้า",
+         "“ชื่อ ที่อยู่ เบอร์โทร ห้าร้อยราย ผมขอให้เขาลบแล้ว จบแค่นี้ได้ไหมครับ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ots | Over {h}'s shoulder: he opens the attached file, a spreadsheet with hundreds of rows of names and phone numbers (blurred). Then, in the same continuous shot, {h} and {f} look at each other. | n:1+",
+       "time": "0:06–0:13",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "หัวหน้าตัดสินใจ",
+       "desc": "หัวหน้าตัดสินใจ",
+       "visual": "หัวหน้าหยิบโทรศัพท์ขึ้นมาทันที",
+       "audio": [
+        [
+         "หัวหน้า",
+         "“ให้ลบก็ดีแล้ว แต่ต้องแจ้ง DPO ตอนนี้เลย เรื่องนี้มีเวลาที่กฎหมายกำหนด”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {h} immediately opens his laptop and starts typing an urgent email (screen blurred), while {f} stands beside the desk looking anxious. | keyboard clicks | n:1+",
+       "time": "0:13–0:19",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "ผลที่ตามมา",
+       "desc": "ผลที่ตามมา",
+       "visual": "ภาพใกล้จอโน้ตบุ๊ก อีเมลที่ส่งผิดคนยังเปิดอยู่ นาฬิกามุมจอเดินต่อไป (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ปี 2567 สคส. ปรับบริษัทไทยรายหนึ่งเจ็ดล้านบาท ส่วนหนึ่งเพราะแจ้งเหตุเกิน 72 ชั่วโมง"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up: a laptop screen shows a sent email (blurred, no readable text) while a small clock in the corner keeps ticking forward. | clock ticking | n:1+",
+       "time": "0:19–0:26",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "จุดตัดสินใจ",
+       "desc": "จุดตัดสินใจ",
+       "visual": "ช็อตหยุดคิด (สร้างใน Flow): นาฬิกาบนผนังบอกเวลา 17:40 วันศุกร์ · ทุกคนในภาพนิ่ง กล้องค่อย ๆ ดันเข้า ผู้บรรยายถามคำถามชวนคิด",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ขอให้ผู้รับลบแล้ว ยังต้องแจ้งใคร แล้วต้องเร็วแค่ไหน?"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of a round wall clock showing 5:40 in the evening as the office lights dim slightly. | clock ticking | g: หยุดภาพ + วงนับถอยหลัง 3 วินาที | n:1+",
+       "time": "0:26–0:30",
+       "no": 5,
+       "fno": 5
+      }
+     ]
+    },
+    {
+     "name": "Body: นาฬิกา 72 ชั่วโมงเริ่มเดินแล้ว",
+     "scenes": [
+      {
+       "title": "เงียบทำให้เรื่องใหญ่",
+       "desc": "เงียบทำให้เรื่องใหญ่",
+       "visual": "พี่บริการลูกค้าเดินมาถามพี่ Compliance ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่บริการลูกค้า",
+         "“ผมขอให้เขาลบแล้ว ยังต้องรีบแจ้งอีกเหรอครับ”"
+        ],
+        [
+         "พี่ Compliance",
+         "“พลาดกันได้ค่ะ แต่ที่ทำให้เรื่องเล็กเป็นเรื่องใหญ่ คือการเงียบ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {f} walks up to {c} at the coffee corner and asks her a question; {c} turns to listen with a friendly look. Then, in the same continuous shot, at the coffee corner {c} talks to {f}, tracing two imaginary paths along the counter with her finger. | n:1+",
+       "time": "0:30–0:38",
+       "no": 6,
+       "fno": 6
+      },
+      {
+       "title": "72 ชั่วโมง",
+       "desc": "72 ชั่วโมง",
+       "visual": "พี่ Compliance คุยกับพี่บริการลูกค้าที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ถ้าเสี่ยงต่อเจ้าของข้อมูล บริษัทต้องแจ้ง สคส. ใน 72 ชั่วโมง รอถึงจันทร์ เวลาหายไปเกือบหมดแล้ว”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | med | {c} taps her wristwatch while speaking, stressing that time matters. | n:1+",
+       "time": "0:38–0:45",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "หน้าที่ของเรา",
+       "desc": "หน้าที่ของเรา",
+       "visual": "พี่ Compliance คุยกับพี่บริการลูกค้าที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“เราไม่ต้องตัดสินเองว่าร้ายแรงไหม แค่แจ้งให้เร็ว พร้อมข้อเท็จจริงค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | ots | {c} writes a short checklist in a small notebook while {f} watches. | n:1+",
+       "time": "0:45–0:50",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "ถ้าเกิดที่ Vendor",
+       "desc": "ถ้าเกิดที่ Vendor",
+       "visual": "พี่ Compliance คุยกับพี่บริการลูกค้าที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ถ้าเกิดที่เวนเดอร์ที่ประมวลผลข้อมูลให้เรา เวนเดอร์ต้องแจ้งบริษัทภายใน 24 ชั่วโมง”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | cu | {c} explains calmly; {f} nods slowly. | n:1+",
+       "time": "0:50–0:57",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "ทำตามขั้นตอน",
+       "desc": "ทำตามขั้นตอน",
+       "visual": "มุมกาแฟ พี่ Compliance ยกแท็บเล็ตที่มีขั้นตอน 3 ข้อ (จอเบลอ) อธิบายให้พี่บริการลูกค้าฟัง",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง แจ้งหัวหน้าและ DPO ทันที สอง บอกว่าส่งอะไรถึงใคร สาม เก็บหลักฐานไว้”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {c} holds up her tablet showing three short numbered steps (screen blurred) and explains them one by one to {f}, counting on her fingers; {f} listens closely and nods. | espresso machine hum | n:1+",
+       "time": "0:57–1:05",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "สัญญาณเตือน",
+       "desc": "สัญญาณเตือน",
+       "visual": "ภาพใกล้โทรศัพท์ที่ขึ้น Email ส่งแล้ว ข้างปฏิทินตั้งโต๊ะที่วงวันจันทร์",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สัญญาณเตือน คือขอให้ผู้รับลบแล้วเงียบ รอวันทำงานถัดไปค่อยแจ้ง และลบอีเมลหรือหลักฐานทิ้ง"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up: a phone showing a sent email beside a desk calendar with Monday circled. | n:1+",
+       "time": "1:05–1:12",
+       "no": 11,
+       "fno": 11
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: แจ้งทันที พร้อมข้อเท็จจริง",
+     "scenes": [
+      {
+       "title": "แจ้งทันที",
+       "desc": "แจ้งทันที",
+       "visual": "หัวหน้าโทรหา DPO พี่บริการลูกค้าส่ง Email สรุปข้อเท็จจริงพร้อมแนบ Email ที่ส่งผิด",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ส่งผิดหรือข้อมูลรั่ว แจ้งหัวหน้าและ DPO ทันที เก็บหลักฐานไว้ อย่าลบ"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {f} sends a short, clear email to the DPO on his laptop (screen blurred) while {h} stands beside him and nods. | keyboard clicks | n:1+",
+       "time": "1:12–1:17",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "ปิดท้าย",
+       "desc": "ปิดท้าย",
+       "visual": "DPO ตอบกลับ Email ว่า \"ได้รับแล้ว ขอบคุณที่แจ้งเร็ว\" พี่บริการลูกค้าถอนหายใจโล่งอก ข้อความสรุปบนจอ \"ข้อมูลรั่วต้องแจ้งทันที ทุกชั่วโมงมีผลต่อการรับมือของบริษัท\" · มุกท้ายตอน: พี่บริการลูกค้าเปิดกล่องข้าวลายดอกไม้ที่ภรรยาทำให้ เจอโน้ต \"กินให้หมด ทำงานให้ถูก\"",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ข้อมูลรั่วไม่ใช่เรื่องน่าอาย แต่ต้องแจ้งทันที ทุกชั่วโมงมีผลกับการรับมือ"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | cu | {f} reads a reply email on his monitor and exhales with relief. Then, in the same continuous shot, {f} opens his pink floral lunch box and finds a handwritten note from his wife tucked inside; he smiles. | lunch-box lid click | n:1+",
+       "time": "1:17–1:23",
+       "no": 13,
+       "fno": 13
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "คลินิก 56 Dean Street (สหราชอาณาจักร 2015) · สคส. ปรับ 7 ล้านบาท (ไทย 2567)",
+   "use": "คลินิกส่ง Email โดยไม่ซ่อนรายชื่อผู้รับ เปิดเผยผู้รับบริการ 781 คน ถูกปรับ 180,000 ปอนด์ และคำสั่ง สคส. ครั้งแรกที่ปรับ 7 ล้านบาท ส่วนหนึ่งเพราะไม่แจ้งเหตุภายใน 72 ชั่วโมง ใช้เป็นเหตุผลที่หัวหน้าต้องแจ้ง DPO ทันที",
+   "sources": [
+    [
+     "The Register: London NHS trust fined £180,000 over HIV newsletter breach",
+     "https://www.theregister.com/2016/05/09/london_nhs_trust_fined_180000_by_ico_over_hiv_newsletter_breach/"
+    ],
+    [
+     "Thai PBS: “PDPA” กับข้อคิดองค์กร กรณีสั่งปรับเอกชน 7 ล้านบาท",
+     "https://www.thaipbs.or.th/now/content/1538"
+    ]
+   ]
+  },
+  "summary": "ข้อมูลรั่วต้องแจ้งทันที ทุกชั่วโมงมีผลต่อการรับมือของบริษัท",
+  "pov": "เมื่อกดส่งไฟล์ลูกค้าผิดคน",
+  "script": "[0:00–0:30 | Opening: ส่งไฟล์ผิดคนเย็นวันศุกร์]\nพี่บริการลูกค้า: “พี่ครับ ผมส่งไฟล์รายชื่อลูกค้าไปผิดอีเมล ชื่อดันคล้ายกับซัพพลายเออร์ที่ต้องส่ง”\nหัวหน้า: “ในไฟล์มีอะไร กี่รายการ”\nพี่บริการลูกค้า: “ชื่อ ที่อยู่ เบอร์โทร ห้าร้อยราย ผมขอให้เขาลบแล้ว จบแค่นี้ได้ไหมครับ”\nหัวหน้า: “ให้ลบก็ดีแล้ว แต่ต้องแจ้ง DPO ตอนนี้เลย เรื่องนี้มีเวลาที่กฎหมายกำหนด”\nผู้บรรยาย: ปี 2567 สคส. ปรับบริษัทไทยรายหนึ่งเจ็ดล้านบาท ส่วนหนึ่งเพราะแจ้งเหตุเกิน 72 ชั่วโมง\nผู้บรรยาย: ขอให้ผู้รับลบแล้ว ยังต้องแจ้งใคร แล้วต้องเร็วแค่ไหน?\n\n[0:30–1:12 | Body: นาฬิกา 72 ชั่วโมงเริ่มเดินแล้ว]\nพี่บริการลูกค้า: “ผมขอให้เขาลบแล้ว ยังต้องรีบแจ้งอีกเหรอครับ”\nพี่ Compliance: “พลาดกันได้ค่ะ แต่ที่ทำให้เรื่องเล็กเป็นเรื่องใหญ่ คือการเงียบ”\nพี่ Compliance: “ถ้าเสี่ยงต่อเจ้าของข้อมูล บริษัทต้องแจ้ง สคส. ใน 72 ชั่วโมง รอถึงจันทร์ เวลาหายไปเกือบหมดแล้ว”\nพี่ Compliance: “เราไม่ต้องตัดสินเองว่าร้ายแรงไหม แค่แจ้งให้เร็ว พร้อมข้อเท็จจริงค่ะ”\nพี่ Compliance: “ถ้าเกิดที่เวนเดอร์ที่ประมวลผลข้อมูลให้เรา เวนเดอร์ต้องแจ้งบริษัทภายใน 24 ชั่วโมง”\nพี่ Compliance: “ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง แจ้งหัวหน้าและ DPO ทันที สอง บอกว่าส่งอะไรถึงใคร สาม เก็บหลักฐานไว้”\nผู้บรรยาย: สัญญาณเตือน คือขอให้ผู้รับลบแล้วเงียบ รอวันทำงานถัดไปค่อยแจ้ง และลบอีเมลหรือหลักฐานทิ้ง\n\n[1:12–1:23 | Conclusion: แจ้งทันที พร้อมข้อเท็จจริง]\nผู้บรรยาย: ส่งผิดหรือข้อมูลรั่ว แจ้งหัวหน้าและ DPO ทันที เก็บหลักฐานไว้ อย่าลบ\nผู้บรรยาย: ข้อมูลรั่วไม่ใช่เรื่องน่าอาย แต่ต้องแจ้งทันที ทุกชั่วโมงมีผลกับการรับมือ"
+ },
+ "2027-03-02": {
+  "title": "ยังไม่เซ็นสัญญา แต่ตกลงกันทาง Email / PO / Quotation แล้ว ผูกพันหรือยัง?",
+  "cast": [
+   "พี่เซลส์ (ญ)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "พี่เซลส์",
+  "est": 92,
+  "sb": {
+   "audience": "ฝ่ายขาย ผู้จัดการโครงการ ฝ่ายจัดซื้อ และผู้ที่สื่อสารเงื่อนไขกับคู่ค้าก่อนเซ็นสัญญา",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: พี่เซลส์",
+   "music": "โทนสำนักงาน (Corporate) จังหวะกลาง ฟังสบาย ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: Email บรรทัดเดียวก่อนเซ็นสัญญา",
+     "scenes": [
+      {
+       "title": "ยืนยันไปก่อน",
+       "desc": "ยืนยันไปก่อน",
+       "visual": "พี่เซลส์พิมพ์ Email อย่างรวดเร็ว ข้อความขึ้นบนจอ",
+       "audio": [
+        [
+         "พี่เซลส์",
+         "“ยืนยันราคาและจำนวนตามใบเสนอราคาค่ะ เริ่มผลิตได้เลย สัญญาตัวจริงเดี๋ยวตามไปนะคะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {s} types an email very fast, smiling, smartphone wedged between ear and shoulder. | fast typing | n:1+",
+       "time": "0:00–0:07",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "สองสัปดาห์ต่อมา",
+       "desc": "สองสัปดาห์ต่อมา",
+       "visual": "ปฏิทินพลิกผ่านไปสองสัปดาห์ Legal ส่งร่างสัญญาที่แก้ข้อ Warranty และความรับผิด",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สองสัปดาห์ต่อมา ฝ่ายกฎหมายตรวจร่างสัญญา แล้วขอแก้เงื่อนไขรับประกันกับความรับผิด"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | A desk calendar's pages flip forward two weeks. Then, in the same continuous shot, a new email arrives with a marked-up contract draft attached (blurred). | calendar pages flutter | n:1+",
+       "time": "0:07–0:13",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "Supplier ไม่ยอม",
+       "desc": "Supplier ไม่ยอม",
+       "visual": "Supplier ชายในวิดีโอคอลชูเอกสาร Email ฉบับเดิม",
+       "audio": [
+        [
+         "Supplier",
+         "“คุณยืนยันให้เราเริ่มแล้วนะครับ วัตถุดิบสั่งไปหมดแล้ว จะเปลี่ยนเงื่อนไข บริษัทคุณต้องรับต้นทุนส่วนนี้”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | two | {sup} has come to the office in person and stands at {s}'s desk, arms crossed, speaking firmly while {s} listens uneasily. | quiet office hum | n:1+",
+       "time": "0:13–0:21",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "ผลที่ตามมา",
+       "desc": "ผลที่ตามมา",
+       "visual": "ภาพใกล้มือถือ แชตงานที่มีข้อความตอบกลับสั้น ๆ กำลังถูกส่ง (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ศาลฎีกาไทยเคยถือว่าแชตผูกพันได้ ศาลออสเตรเลียก็ตัดสินว่า อีเมลที่รอทำสัญญา ก็ผูกพันได้"
+        ]
+       ],
+       "screen": [],
+       "fx": "desk | ins | Close-up: a smartphone shows a business chat thread with a short reply being sent (screen blurred, no readable text). | message whoosh | n:1+",
+       "time": "0:21–0:29",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "จุดตัดสินใจ",
+       "desc": "จุดตัดสินใจ",
+       "visual": "ช็อตหยุดคิด (สร้างใน Flow): ภาพ Email ฉบับเดิมขยายเต็มจอ · ทุกคนในภาพนิ่ง กล้องค่อย ๆ ดันเข้า ผู้บรรยายถามคำถามชวนคิด",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "แล้วอีเมลบรรทัดเดียวของพี่เซลส์ล่ะ ผูกพันบริษัทไปแล้วหรือยัง?"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of a monitor: a short one-line email reply confirming an order fills the screen (text blurred), the send time circled. The moment holds like a pause for thought: everyone in frame stays almost perfectly still, only a slow breath or a blink, and the camera pushes in very slowly. | quiet room tone, a soft clock tick | n:1+",
+       "time": "0:29–0:34",
+       "no": 5,
+       "fno": 5
+      }
+     ]
+    },
+    {
+     "name": "Body: ความผูกพันเริ่มก่อนวันเซ็น",
+     "scenes": [
+      {
+       "title": "ไม่ได้เริ่มวันเซ็น",
+       "desc": "ไม่ได้เริ่มวันเซ็น",
+       "visual": "พี่เซลส์เดินมาถามพี่ Compliance ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่เซลส์",
+         "“บรรทัดเดียว ผูกพันแล้วเหรอคะ”"
+        ],
+        [
+         "พี่ Compliance",
+         "“อีเมลที่ยืนยันเงื่อนไขสำคัญ ทำให้อีกฝ่ายเชื่อว่าตกลงแล้วค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {s} walks up to {c} at the coffee corner and asks her a question; {c} turns to listen with a friendly look. Then, in the same continuous shot, at the coffee corner {c} lines up sugar packets on the counter like dominoes and tips the first one over while {s} watches. | soft dominoes tapping | g: ป้าย Email, PO, Quotation, LOI บนโดมิโน | n:1+",
+       "time": "0:34–0:41",
+       "no": 6,
+       "fno": 6
+      },
+      {
+       "title": "ผลทางกฎหมาย",
+       "desc": "ผลทางกฎหมาย",
+       "visual": "พี่ Compliance คุยกับพี่เซลส์ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ผลทางกฎหมายต้องดูข้อเท็จจริงรวม ๆ แต่ที่แน่ ๆ เราเสียอำนาจต่อรองแล้ว เพราะเขาลงทุนตามคำยืนยันของเรา”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | med | {c} holds out both hands like the pans of a balance scale, weighing two invisible documents. | n:1+",
+       "time": "0:41–0:50",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "ใครมีอำนาจผูกพัน",
+       "desc": "ใครมีอำนาจผูกพัน",
+       "visual": "พี่ Compliance คุยกับพี่เซลส์ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“แล้วคนส่งอีเมล มีอำนาจผูกพันบริษัทในวงเงินนี้หรือเปล่า ถ้าไม่มี ก็เป็นปัญหาภายในอีกเรื่อง”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | ots | {c} shows {s} a printed organisation chart, tracing a line upward with her pen (text blurred). | g: ผังอำนาจอนุมัติ (DOA) | n:1+",
+       "time": "0:50–0:57",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "ทำตามขั้นตอน",
+       "desc": "ทำตามขั้นตอน",
+       "visual": "มุมกาแฟ พี่ Compliance ยกแท็บเล็ตที่มีขั้นตอน 3 ข้อ (จอเบลอ) อธิบายให้พี่เซลส์ฟัง",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง ยังไม่ครบ เขียน Subject to Contract สอง เช็กอำนาจลงนาม สาม เริ่มก่อน มีเพดาน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {c} holds up her tablet showing three short numbered steps (screen blurred) and explains them one by one to {s}, counting on her fingers; {s} listens closely and nods. | espresso machine hum | n:1+",
+       "time": "0:57–1:05",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "ถ้าพลาดไปแล้ว",
+       "desc": "ถ้าพลาดไปแล้ว",
+       "visual": "ภาพใกล้โน้ตบุ๊ก อีเมลทั้งเธรดถูกส่งต่อให้ฝ่ายกฎหมาย (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ถ้าเผลอยืนยันไปแล้ว แจ้งหัวหน้าและฝ่ายกฎหมายพร้อมอีเมลทั้งหมด ชี้แจงเรื่องที่ยังไม่ตกลง อย่าให้เริ่มงานเพิ่ม"
+        ]
+       ],
+       "screen": [],
+       "fx": "desk | ins | Close-up: a laptop shows an email thread being forwarded to the legal team (screen blurred, no readable text). | soft click | n:1+",
+       "time": "1:05–1:14",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "สัญญาณเตือน",
+       "desc": "สัญญาณเตือน",
+       "visual": "ภาพใกล้ Email PO และ LOI วางเรียงกันบนโต๊ะ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สัญญาณเตือน คือ เริ่มงานก่อน สัญญาตามมา PO หรือ LOI ที่ไม่ครบ และคำยืนยันจากคนไม่มีอำนาจ"
+        ]
+       ],
+       "screen": [],
+       "fx": "desk | ins | Close-up: a printed email, a purchase order and a letter of intent laid side by side on a desk, a pen beside them. | n:1+",
+       "time": "1:14–1:21",
+       "no": 11,
+       "fno": 11
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: คุมถ้อยคำ อำนาจ และขอบเขต",
+     "scenes": [
+      {
+       "title": "เขียนให้ชัดว่ายังไม่ Final",
+       "desc": "เขียนให้ชัดว่ายังไม่ Final",
+       "visual": "พี่เซลส์ พิมพ์ Email ใหม่ มีบรรทัด \"Subject to Contract\" ตัวหนา",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "เงื่อนไขยังอนุมัติไม่ครบ เขียนให้ชัดว่าขึ้นกับสัญญาฉบับสมบูรณ์"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {s} types a new email, then sets one line at the top in bold (screen blurred). | typing | n:1+",
+       "time": "1:21–1:26",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "ปิดท้าย",
+       "desc": "ปิดท้าย",
+       "visual": "พี่เซลส์ กับ Legal ทบทวน Email ร่วมกันอย่างสบายใจ ข้อความสรุปบนจอ \"Email ก่อนเซ็นสัญญาก็ผูกพันได้ คุมถ้อยคำ อำนาจ และขอบเขตก่อนบอกว่า \"เริ่มได้\"\" · มุกท้ายตอน: พี่เซลส์ขีดฆ่าคำว่า \"ไม่มีปัญหา!\" บนโพสต์อิท แล้วเขียน \"ขอตรวจก่อน\" แทน",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "อีเมลก่อนเซ็นก็ผูกพันได้ ดูถ้อยคำ อำนาจ และขอบเขตให้ดี ก่อนบอกว่า เริ่มได้"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | two | {s} and {legal} review an email on a laptop together, relaxed. | n:1+",
+       "time": "1:26–1:32",
+       "no": 13,
+       "fno": 13
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "ฎีกาที่ 6757/2560 และ 8089/2556 (ไทย) · Stellard v North Queensland Fuel (ออสเตรเลีย 2015)",
+   "use": "ศาลฎีกาไทยถือว่าข้อความในแชทเป็นหนังสือและผูกพันได้ แม้เป็นการพิมพ์ประชด และศาลออสเตรเลียถือว่า Email ที่เขียน \"subject to contract\" ก็เกิดสัญญาได้ ใช้เป็นคำถามท้ายช่วงเปิดเรื่อง",
+   "sources": [
+    [
+     "กรุงเทพธุรกิจ: หลักกฎหมายธุรกรรมอิเล็กทรอนิกส์และฎีกา 8089/2556, 6757/2560",
+     "https://www.bangkokbiznews.com/blog/detail/644960"
+    ],
+    [
+     "HopgoodGanim: Email correspondence leads to binding contract despite “subject to contract”",
+     "https://www.hopgoodganim.com.au/news-insights/hg-litigation-alert-email-correspondence-leads-to-binding-contract-despite-negotiations-being--e2-80-9csubject-to-contract-e2-80-9d/"
+    ]
+   ]
+  },
+  "summary": "Email ก่อนเซ็นสัญญาก็ผูกพันได้ คุมถ้อยคำ อำนาจ และขอบเขตก่อนบอกว่า \"เริ่มได้\"",
+  "pov": "เมื่อคู่ค้าบอกว่าตกลงทางอีเมลแล้ว เริ่มงานเลย",
+  "script": "[0:00–0:34 | Opening: Email บรรทัดเดียวก่อนเซ็นสัญญา]\nพี่เซลส์: “ยืนยันราคาและจำนวนตามใบเสนอราคาค่ะ เริ่มผลิตได้เลย สัญญาตัวจริงเดี๋ยวตามไปนะคะ”\nผู้บรรยาย: สองสัปดาห์ต่อมา ฝ่ายกฎหมายตรวจร่างสัญญา แล้วขอแก้เงื่อนไขรับประกันกับความรับผิด\nSupplier: “คุณยืนยันให้เราเริ่มแล้วนะครับ วัตถุดิบสั่งไปหมดแล้ว จะเปลี่ยนเงื่อนไข บริษัทคุณต้องรับต้นทุนส่วนนี้”\nผู้บรรยาย: ศาลฎีกาไทยเคยถือว่าแชตผูกพันได้ ศาลออสเตรเลียก็ตัดสินว่า อีเมลที่รอทำสัญญา ก็ผูกพันได้\nผู้บรรยาย: แล้วอีเมลบรรทัดเดียวของพี่เซลส์ล่ะ ผูกพันบริษัทไปแล้วหรือยัง?\n\n[0:34–1:21 | Body: ความผูกพันเริ่มก่อนวันเซ็น]\nพี่เซลส์: “บรรทัดเดียว ผูกพันแล้วเหรอคะ”\nพี่ Compliance: “อีเมลที่ยืนยันเงื่อนไขสำคัญ ทำให้อีกฝ่ายเชื่อว่าตกลงแล้วค่ะ”\nพี่ Compliance: “ผลทางกฎหมายต้องดูข้อเท็จจริงรวม ๆ แต่ที่แน่ ๆ เราเสียอำนาจต่อรองแล้ว เพราะเขาลงทุนตามคำยืนยันของเรา”\nพี่ Compliance: “แล้วคนส่งอีเมล มีอำนาจผูกพันบริษัทในวงเงินนี้หรือเปล่า ถ้าไม่มี ก็เป็นปัญหาภายในอีกเรื่อง”\nพี่ Compliance: “ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง ยังไม่ครบ เขียน Subject to Contract สอง เช็กอำนาจลงนาม สาม เริ่มก่อน มีเพดาน”\nผู้บรรยาย: ถ้าเผลอยืนยันไปแล้ว แจ้งหัวหน้าและฝ่ายกฎหมายพร้อมอีเมลทั้งหมด ชี้แจงเรื่องที่ยังไม่ตกลง อย่าให้เริ่มงานเพิ่ม\nผู้บรรยาย: สัญญาณเตือน คือ เริ่มงานก่อน สัญญาตามมา PO หรือ LOI ที่ไม่ครบ และคำยืนยันจากคนไม่มีอำนาจ\n\n[1:21–1:32 | Conclusion: คุมถ้อยคำ อำนาจ และขอบเขต]\nผู้บรรยาย: เงื่อนไขยังอนุมัติไม่ครบ เขียนให้ชัดว่าขึ้นกับสัญญาฉบับสมบูรณ์\nผู้บรรยาย: อีเมลก่อนเซ็นก็ผูกพันได้ ดูถ้อยคำ อำนาจ และขอบเขตให้ดี ก่อนบอกว่า เริ่มได้"
+ },
+ "2027-03-16": {
+  "title": "แค่แซวกันเล่น… แจ้งได้ไหม แล้วเรื่องไปไหนต่อ?",
+  "cast": [
+   "ก้อง (ช)",
+   "ภูมิ (ช)",
+   "พี่มายด์ (ญ)",
+   "พี่ Compliance (ญ)",
+   "พี่ HR (ช)"
+  ],
+  "lead": "ก้อง",
+  "est": 90,
+  "sb": {
+   "audience": "พนักงานทุกระดับในกลุ่มบริษัท โดยเฉพาะผู้ที่เคยพบเห็นการกระทำผิดแต่ลังเลที่จะแจ้ง",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: ก้อง",
+   "music": "โทนสดใส อบอุ่น อะคูสติกจังหวะกลาง ๆ · ฉากคิดไปไกลใส่เสียงตลกสั้น ๆ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ปิดท้ายโทนสว่าง ร่าเริง และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: ทักกันทุกเช้า",
+     "scenes": [
+      {
+       "title": "ทั้งโต๊ะเงียบฟัง",
+       "desc": "ทั้งโต๊ะเงียบฟัง",
+       "visual": "เช้าที่ออฟฟิศชั้น 12 ภูมินั่งโต๊ะติดกับทีมเซลส์ โทรศัพท์ตั้งโต๊ะดัง เขาเอื้อมไปรับ พี่มายด์กับเพื่อนรอบโต๊ะหยุดพิมพ์ หันมาฟังพร้อมรอยยิ้ม ก้องที่โต๊ะฝั่งตรงข้ามเงยหน้าจากจอ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ภูมิย้ายมาจากสาขาหาดใหญ่ได้สองสัปดาห์ ทุกครั้งที่เขารับโทรศัพท์ ทั้งโต๊ะจะเงียบฟัง"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | wide | Morning in the open-plan office on the 12th floor: {p} sits at his desk next to the sales desks; the desk phone on his desk rings and he reaches for it; at the next desk {s} and a few colleagues (anonymous, far in the background, heavily out of focus with no recognisable faces; none of them is any saved Flow character from this project) stop typing and glance over with knowing grins, waiting; across the aisle {j} looks up from his monitor, neutral. Mouths stay closed. | phone ringing, keyboards stop | n:1+",
+       "time": "",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "รับสาย",
+       "desc": "รับสาย",
+       "visual": "ภูมิถือหูโทรศัพท์ตั้งโต๊ะ คุยงานกับลูกค้าอย่างสุภาพ สำเนียงใต้",
+       "audio": [
+        [
+         "ภูมิ",
+         "“ครับ เดี๋ยวผมส่งให้นะครับ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {p} holds the desk phone receiver and speaks politely to a client with a natural Southern Thai (Pak Tai) accent; at the next desk {s} leans back in her chair, listening with a grin. | quiet office | n:1+",
+       "time": "",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "ล้อเสียง",
+       "desc": "ล้อเสียง",
+       "visual": "พี่มายด์ทำเสียงล้อตามดัง ๆ ทั้งโต๊ะหัวเราะ ก้องหัวเราะตามแวบหนึ่งแล้วหยุด เมื่อเห็นหน้าภูมิที่วางสาย ยิ้มแห้ง",
+       "audio": [
+        [
+         "พี่มายด์",
+         "“เดี๋ยวผมส่งให้นะครับ~ พูดอีกทีดิ น่ารักดี”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {s} turns toward {p} and loudly imitates his Southern Thai accent in an exaggerated, playful voice, grinning; a few colleagues (anonymous, far in the background, heavily out of focus with no recognisable faces; none of them is any saved Flow character from this project) laugh; across the aisle {j} chuckles along for a second, then stops when he sees {p}'s face; {p} puts the receiver down slowly and gives a small stiff smile. Only {s} speaks. | laughter around the desks | n:1+",
+       "time": "",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "เสียงในกลุ่มแชต",
+       "desc": "เสียงในกลุ่มแชต",
+       "visual": "ใกล้ ๆ มือถือของภูมิที่โต๊ะ กลุ่มแชตทีมมีคลิปเสียงที่อัดตอนเขาคุยโทรศัพท์ ตามด้วยสติกเกอร์หัวเราะเต็มจอ (จอเบลอ) ภูมิคว่ำมือถือลง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "แล้วก็มีคนแอบอัดเสียงตอนภูมิคุยโทรศัพท์ ส่งเข้ากลุ่มแชตทีม ทุกคนส่งสติกเกอร์หัวเราะ ส่วนภูมิ อ่านแล้วไม่ตอบอะไร"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of {p}'s phone on his desk: a team group chat showing a voice-message bubble followed by many laughing emoji stickers (screen blurred, no readable text); his hand slowly turns the phone face-down. | phone buzzing, quiet room tone | n:1+",
+       "time": "",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "แค่เล่นกันเอง",
+       "desc": "แค่เล่นกันเอง",
+       "visual": "สายวันเดียวกัน ก้องยืนข้างโต๊ะพี่มายด์ในระยะปกติ พูดเบา ๆ อย่างไม่ค่อยสบายใจ พี่มายด์นั่งอยู่ โบกมือยิ้ม ๆ ภูมินั่งอยู่ห่างออกไปด้านหลัง",
+       "audio": [
+        [
+         "ก้อง",
+         "“พี่ แซวน้องทุกทีที่รับโทรศัพท์เลยนะครับ”"
+        ],
+        [
+         "พี่มายด์",
+         "“โอ๊ย แซวกันเล่น น้องเขาไม่ว่าอะไรหรอก”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | Later that morning, {j} stands beside {s}'s desk at a normal, polite workplace distance and says something quietly, a little uneasy; {s}, seated, waves a hand lightly and answers with an easy smile; in the background {p} sits a few desks away looking at his screen. | keyboard clatter | n:1+",
+       "time": "",
+       "no": 5,
+       "fno": 5
+      },
+      {
+       "title": "ไม่รับสายแล้ว",
+       "desc": "ไม่รับสายแล้ว",
+       "visual": "พักเที่ยง ออฟฟิศโล่ง ภูมิกินข้าวคนเดียวที่โต๊ะ ใส่หูฟัง โทรศัพท์บนโต๊ะดังแต่ไม่รับ ก้องที่ถือกล่องข้าวเดินกลับมาพอดี หยุดที่โต๊ะภูมิ ยกหูโทรศัพท์รับแทน แล้วมองภูมิ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ไม่กี่สัปดาห์ต่อมา ภูมิกินข้าวคนเดียวที่โต๊ะ ใส่หูฟังทั้งวัน โทรศัพท์ดังก็ปล่อยให้คนอื่นรับแทน"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | wide | Lunchtime: the office is half empty; {p} eats alone at his desk with earphones in, looking at his screen; the desk phone on his desk rings and he does not reach for it; {j}, walking back to his seat with his lunch box, stops beside {p}'s desk, picks up the ringing receiver and holds it to his ear, glancing at {p}, thoughtful. Mouths stay closed. | phone ringing, quiet office | n:1+",
+       "time": "",
+       "no": 6,
+       "fno": 6
+      },
+      {
+       "title": "คิดไปไกล",
+       "desc": "คิดไปไกล",
+       "visual": "ภาพในหัวก้องแบบซิตคอม: เขาลุกขึ้นหันไปทางพี่มายด์ ทั้งออฟฟิศหันมามองพร้อมกัน โคมไฟโต๊ะส่องเหมือนสปอตไลต์ ก้องกลืนน้ำลายแล้วค่อย ๆ นั่งลง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ก้องอยากเตือนพี่มายด์ แต่พอนึกภาพตัวเองไปเตือนรุ่นพี่กลางออฟฟิศ ก็นั่งลงเหมือนเดิม"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | wide | Comic daydream, lightly exaggerated like a sitcom: {j} imagines himself standing up at his desk and turning toward {s} to speak, and a few anonymous background colleagues, kept far away, small and heavily out of focus as soft blurred shapes with no recognisable faces (none of them is any saved Flow character from this project, and none looks like anyone else in the series), turn toward him at the same moment and freeze, a desk lamp lighting him like a spotlight; he gulps and shrinks back sheepishly where he stands, rubbing the back of his neck. {j} stays exactly the same man for the whole clip: same face, glasses, ash-brown hair and sky-blue shirt; he never turns into anyone else. Mouths stay closed. | a comic record-scratch, then silence | n:1+",
+       "time": "",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "ไม่ใช่เรื่องของเรา?",
+       "desc": "ไม่ใช่เรื่องของเรา?",
+       "visual": "ก้องนั่งเท้าคาง มองไปทางภูมิ คิดหนัก แล้วค่อย ๆ นั่งตัวตรงเหมือนตัดสินใจได้",
+       "audio": [
+        [
+         "ก้อง (คิดในใจ)",
+         "“ช่างเถอะ ไม่ใช่เรื่องของเรา… แต่ทำไมยังคิดอยู่นะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | cu | {j} sits at his desk, chin resting on his hand, looking toward {p} across the office, lips closed, thinking it over; then he straightens up a little, as if making up his mind. | quiet room tone | n:1+",
+       "time": "",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "หยุดคิด",
+       "desc": "หยุดคิด",
+       "visual": "ช็อตหยุดคิด: ก้องนั่งที่โต๊ะ มองไปทางภูมิ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ถ้าเป็นคุณ จะปล่อยผ่าน หรือทำอะไรสักอย่าง?"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | cu | {j} sits at his desk, looking across the office toward {p}, thoughtful. The moment holds like a pause for thought: everyone in frame stays almost perfectly still, only a slow breath or a blink, and the camera pushes in very slowly. | quiet room tone, a soft clock tick | n:1+",
+       "time": "",
+       "no": 9,
+       "fno": 9
+      }
+     ]
+    },
+    {
+     "name": "Body: ถามก่อน แล้วเรื่องไปไหนต่อ",
+     "scenes": [
+      {
+       "title": "คิดถึงเสียงใต้",
+       "desc": "คิดถึงเสียงใต้",
+       "visual": "ห้องพักเงียบ ๆ ก้องนั่งลงตรงข้ามภูมิ เลื่อนขนมให้ ทักอย่างเป็นกันเอง ภูมิลังเล ยิ้มเหนื่อย ๆ ก่อนตอบ",
+       "audio": [
+        [
+         "ก้อง",
+         "“ไม่ได้ยินเสียงใต้มาหลายวันแล้วนะ พี่คิดถึงเลย”"
+        ],
+        [
+         "ภูมิ",
+         "“ก็… ช่วงนี้ไม่ค่อยอยากพูดเท่าไหร่ครับพี่”"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a small staff break room on the 12th floor of the same office: a light wood table with grey chairs, a water cooler, a small fridge, a potted plant and a window with a high-rise city view | two | In the quiet break room {j} sits down across from {p}, slides a small snack toward him and makes casual small talk, not pressing; {p} hesitates, looks down at his cup, then answers in a low voice with a tired half-smile. | soft room tone | n:1+",
+       "time": "",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "ถามแทนเพื่อน",
+       "desc": "ถามแทนเพื่อน",
+       "visual": "มุมกาแฟ ก้องเดินมาถามพี่ Compliance เสียงเบา",
+       "audio": [
+        [
+         "ก้อง",
+         "“พี่นุ่นครับ ผมขอถามแทนเพื่อนหน่อย สมมุติมีคนโดนแซวทุกวันจนเริ่มเงียบ เราทำอะไรได้บ้างครับ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {j} walks up to {c} at the coffee corner and asks her a question in a low voice; {c} turns to listen with a calm, friendly look. | espresso machine hum | n:1+",
+       "time": "",
+       "no": 11,
+       "fno": 11
+      },
+      {
+       "title": "สมมุติเนอะ",
+       "desc": "สมมุติเนอะ",
+       "visual": "พี่ Compliance ยิ้มรู้ทัน เล่นตามน้ำ ก้องพยักหน้าเขิน ๆ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“สมมุติเนอะ ถ้าเพื่อนก้องชวนน้องเขาคุยแล้ว ก็มาถูกทางแล้วนะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | cu | {c} answers {j} with a knowing, amused smile, playing along, one hand resting on the counter; {j} listens and nods, relieved to be understood. | espresso machine hum | n:1+",
+       "time": "",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "แคปเก็บไว้",
+       "desc": "แคปเก็บไว้",
+       "visual": "พี่ Compliance เปิดหน้าช่องทางแจ้งเรื่องบนแท็บเล็ต (จอเบลอ) ยื่นให้ก้องดู พูดสบาย ๆ เหมือนคุยกันปกติ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ถ้ามีคลิปหรือข้อความในแชต แคปเก็บไว้นะ แล้วแจ้งมาที่บริษัทได้เลย ทางเว็บไซต์ อีเมล หรือจดหมายก็ได้”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {c} casually turns her tablet toward {j}, showing a simple web page (screen blurred, no readable text), and talks in a relaxed, conversational way; {j} leans in to look and nods. | espresso machine hum | n:1+",
+       "time": "",
+       "no": 13,
+       "fno": 13
+      },
+      {
+       "title": "หมายถึงเพื่อนผม",
+       "desc": "หมายถึงเพื่อนผม",
+       "visual": "ก้องกับพี่นุ่นยืนคนละฝั่งของโต๊ะสูง ห่างกันพอเหมาะแบบเพื่อนร่วมงาน ก้องถามเสียงเบาลง แล้วรีบแก้คำพูดตัวเองเขิน ๆ พี่นุ่นตอบอย่างใจเย็น ยิ้มรู้ทัน",
+       "audio": [
+        [
+         "ก้อง",
+         "“แล้วเขาจะรู้ไหมครับว่าผมแจ้ง… เอ่อ หมายถึงเพื่อนผมน่ะครับ”"
+        ],
+        [
+         "พี่ Compliance",
+         "“ชื่อคนแจ้งเป็นความลับจ้ะ ฝากบอกเพื่อนก้องด้วยนะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {j} and {c} stand on opposite sides of the high table at a normal, professional distance, a full arm's length apart; {j} asks his question in a lowered voice, then corrects himself with an awkward little laugh, rubbing the back of his neck; {c} answers calmly with a small knowing smile. Warm moment. | espresso machine hum | n:1+",
+       "time": "",
+       "no": 14,
+       "fno": 14
+      },
+      {
+       "title": "แค่ปากไว",
+       "desc": "แค่ปากไว",
+       "visual": "ก้องถามต่ออย่างเป็นห่วงเพื่อนร่วมงาน พี่ Compliance ส่ายหน้าเบา ๆ ผายมือสองข้างเท่ากันเหมือนตาชั่ง",
+       "audio": [
+        [
+         "ก้อง",
+         "“ถ้าแจ้งไป พี่มายด์จะเป็นอะไรไหมครับ ปกติพี่เขาก็ใจดีนะ แค่ปากไวไปหน่อย”"
+        ],
+        [
+         "พี่ Compliance",
+         "“ไม่มีใครถูกตัดสินจากฝั่งเดียวจ้ะ คนกลางจะฟังทุกฝ่ายก่อน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {j} asks one more question, a little worried; {c} shakes her head gently and answers reassuringly, opening both hands evenly like a balance. Warm moment. | espresso machine hum | n:1+",
+       "time": "",
+       "no": 15,
+       "fno": 15
+      },
+      {
+       "title": "พิมพ์ ลบ พิมพ์ ลบ",
+       "desc": "พิมพ์ ลบ พิมพ์ ลบ",
+       "visual": "ข้ามไหล่ก้อง ตอนเย็น เขากรอกแบบฟอร์มแจ้งเรื่องบนเว็บไซต์ แนบภาพหน้าจอ (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "เย็นนั้น ก้องเปิดหน้าแจ้งเรื่องของบริษัท พิมพ์แล้วลบอยู่หลายรอบ สุดท้ายเขียนแค่สิ่งที่เห็นจริง แนบภาพหน้าจอ แล้วกดส่ง"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ots | Over {j}'s shoulder in the evening: he types into an online report form on his monitor, deletes it, types again (screen blurred, no readable text), then attaches a screenshot file and presses send with a deep breath. {j} stays exactly the same man from the first frame to the last: same face, glasses, ash-brown hair and sky-blue shirt; he never turns into anyone else, and nobody else appears. | typing | n:1+",
+       "time": "",
+       "no": 16,
+       "fno": 16
+      },
+      {
+       "title": "ไม่มีใครรู้",
+       "desc": "ไม่มีใครรู้",
+       "visual": "ไม่กี่วันต่อมา ก้องอ่านอีเมลตอบรับบนจอ (จอเบลอ) ถอนหายใจโล่งอก ยิ้มเล็ก ๆ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สองสามวันต่อมา มีอีเมลตอบกลับว่ารับเรื่องแล้ว ส่วนในออฟฟิศ ยังไม่มีใครรู้ว่าใครเป็นคนแจ้ง"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | cu | A few days later, {j} reads a short acknowledgement email on his monitor (screen blurred) and lets out a quiet breath of relief, a small smile. Mouths stay closed. | notification ping | n:1+",
+       "time": "",
+       "no": 17,
+       "fno": 17
+      },
+      {
+       "title": "ห้องประชุม",
+       "desc": "ห้องประชุม",
+       "visual": "ห้องประชุมกระจก พี่ HR คุยกับพี่มายด์อย่างใจเย็น พี่มายด์ค่อย ๆ หุบยิ้ม เริ่มเข้าใจ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ไม่กี่วันต่อมา พี่ HR ชวนพี่มายด์ไปคุยในห้องประชุม ไม่มีใครรู้ว่าคุยอะไรกัน แต่พี่มายด์เงียบไปทั้งบ่าย"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | med | In a glass meeting room {r} talks calmly and kindly with {s} across the table; {s} listens, her easy smile fading into a thoughtful look as she realises. Mouths stay closed. | quiet meeting room | n:1+",
+       "time": "",
+       "no": 18,
+       "fno": 18
+      },
+      {
+       "title": "ขอโทษตรง ๆ",
+       "desc": "ขอโทษตรง ๆ",
+       "visual": "พี่มายด์ถือกาแฟสองแก้วมาที่โต๊ะภูมิ ยื่นให้ พูดเก้อ ๆ ภูมิรับแก้ว ยิ้มแปลกใจปนโล่งใจ",
+       "audio": [
+        [
+         "พี่มายด์",
+         "“เอากาแฟมาให้ พี่ขอโทษนะที่ล้อเสียงน้อง คลิปในกลุ่มพี่ลบหมดแล้ว”"
+        ],
+        [
+         "ภูมิ",
+         "“ไม่เป็นไรครับพี่ ขอบคุณครับ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | two | {s} walks up to {p}'s desk carrying two cups of coffee, hands one to him and speaks awkwardly, one hand tucking her hair behind her ear; {p} looks up, takes the cup and answers with a small surprised, relieved smile. Warm moment. | soft office ambience | n:1+",
+       "time": "",
+       "no": 19,
+       "fno": 19
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: มุกที่ดี ขำได้ทุกคน",
+     "scenes": [
+      {
+       "title": "เริ่มจากมุกเล็ก ๆ",
+       "desc": "เริ่มจากมุกเล็ก ๆ",
+       "visual": "ภาพย้อนแบบเงียบ สีซีดลงเล็กน้อย: พี่มายด์ทำหน้าล้อเลียนภูมิ เพื่อนรอบโต๊ะหัวเราะ ภูมิยิ้มแห้ง กล้องค่อย ๆ เคลื่อนเข้าหาภูมิ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "เรื่องแบบนี้ ไม่ได้เริ่มจากคนใจร้าย มันเริ่มจากมุกเล็ก ๆ ที่ทุกคนขำ ยกเว้นคนที่ถูกล้อ"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | Brief silent flashback with a soft, slightly faded look: at the sales desks {s} imitates {p} with a playful face while a few colleagues around her laugh (anonymous, far in the background, heavily out of focus with no recognisable faces; none of them is any saved Flow character from this project), and {p} gives a small stiff smile with his lips pressed together; the camera pushes in slowly toward {p}. {p}'s mouth stays fully closed and still for the whole clip: he never talks, mouths words or moves his lips. No one speaks; the laughter is seen, not heard. | muffled chuckles | n:1+",
+       "time": "",
+       "no": 20,
+       "fno": 20
+      },
+      {
+       "title": "ไม่ใช่แค่สำเนียง",
+       "desc": "ไม่ใช่แค่สำเนียง",
+       "visual": "บ่ายวันธรรมดาที่ออฟฟิศชั้น 12 ภูมิรับโทรศัพท์ลูกค้าอย่างมั่นใจ ยิ้มได้ พี่มายด์ทำงานที่โต๊ะข้าง ๆ อย่างสบายใจ ก้องเงยหน้าจากจอแล้วยิ้ม (ตัดต่อ: ข้อความ เพศ · ศาสนา · ภาษา · รูปร่างหน้าตา ขึ้นทีละคำ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ไม่ใช่แค่สำเนียง มุกเรื่องเพศ ศาสนา ภาษา หรือรูปร่างหน้าตา ถ้ามีคนเจ็บ ก็ไม่ใช่เรื่องเล่นแล้ว"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "เพศ · ศาสนา · ภาษา · รูปร่างหน้าตา"
+        ]
+       ],
+       "fx": "office | wide | An ordinary bright afternoon in the same 12th-floor office: {p} sits at his desk holding the desk phone receiver to his ear, listening to a client with an easy, confident smile; at the next desk {s} works on her laptop with a relaxed smile; across the aisle {j} glances over from his monitor and smiles. Calm, friendly, normal working mood. Mouths stay closed. | scattered laughter, office ambience | g: ข้อความ เพศ · ศาสนา · ภาษา · รูปร่างหน้าตา ขึ้นทีละคำ | n:1+",
+       "time": "",
+       "no": 21,
+       "fno": 21
+      }
+     ]
+    }
+   ]
+  },
+  "arc": "ก้อง เห็นภูมิโดนล้อสำเนียง ชวนน้องคุย แล้วแจ้งเรื่อง พี่มายด์ลบคลิปและมาขอโทษ ภูมิกลับมารับโทรศัพท์ได้อย่างมั่นใจ",
+  "summary": "มุกที่ดี ขำได้ทุกคน และถ้าต้องแจ้ง ชื่อคนแจ้งเป็นความลับ",
+  "pov": "แซวได้ ถ้าขำด้วยกันทุกคน",
+  "yt1": "มุกนี้ขำทุกคน… หรือขำแค่เรา? 🤔",
+  "script": "[0:00–0:35 | Opening: แค่แซวกันเล่น]\nผู้บรรยาย: สามเดือนแล้ว ที่น้องใหม่โดนแซวทุกเช้า ทั้งเรื่องหน้าตา ทรงผม และการแต่งตัว\nน้องเซลส์: “มาแล้ว ไอ้หัวเกรียน วันนี้แต่งตัวเหมือนนักเรียนอีกแล้ว”\nน้องใหม่: “ครับพี่…”\nพี่เซลส์: “แค่แซวกันเล่นน่า น้องเขาไม่ว่าอะไรหรอก”\nพี่บัญชี: “แต่หน้าน้องไม่ได้ขำเลยนะ”\nผู้บรรยาย: รูปน้องถูกส่งต่อในกลุ่มแชตทุกวัน ทุกคนว่าแค่เล่น แต่ไม่มีใครถามว่าน้องโอเคไหม\nผู้บรรยาย: เคยมีนักศึกษาฝึกงานที่ขอนแก่น แจ้งเรื่องทุจริตแล้วถูกกดดันหนัก แต่ตรวจแล้วพบความผิดจริง\nข้อความบนจอ: เรื่องจริง · จ.ขอนแก่น 2560–2561\nผู้บรรยาย: ถ้าคุณเป็นพี่บัญชี จะปล่อยไปเพราะแค่เล่นกัน หรือแจ้ง แล้วเรื่องจะไปไหนต่อ?\n\n[0:35–1:20 | Body: แจ้งแล้ว เรื่องไปไหนต่อ]\nพี่บัญชี: “ถ้าพี่แจ้ง เขาจะรู้ไหมว่าเป็นพี่ แล้วน้องจะโดนหนักกว่าเดิมไหม”\nพี่ Compliance: “ล้อหน้าตา เอารูปไปล้อในกลุ่ม คือการข่มเหงด้วยวาจา ขัดนโยบายสิทธิมนุษยชนค่ะ”\nพี่ Compliance: “ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง จดวันเวลา เก็บภาพหน้าจอ สอง แจ้งผ่านช่องทางบริษัท สาม เล่าตามจริง”\nพี่ Compliance: “แจ้งได้ทางเว็บไซต์ อีเมล หรือจดหมาย ชื่อคนแจ้งเป็นความลับ ใครตอบโต้คนแจ้ง ผิดจรรยาบรรณค่ะ”\nผู้บรรยาย: แจ้งผ่านเว็บไซต์ ได้อีเมลตอบรับในห้าวัน เรื่องถูกตรวจสอบ โดยไม่มีใครรู้ว่าใครแจ้ง\nผู้บรรยาย: ถ้าเคยหัวเราะตาม หรือส่งต่อรูปไปแล้ว ลบรูป หยุดส่งต่อ แล้วขอโทษเพื่อนตรง ๆ\nผู้บรรยาย: สัญญาณเตือน คือมุกล้อหน้าตา เพศ หรือสำเนียง คนโดนยิ้มแห้ง และได้ยินคำว่า แค่เล่นกันเอง\n\n[1:20–1:30 | Conclusion: แจ้งตามจริง ผ่านช่องทางของบริษัท]\nผู้บรรยาย: มุกทำร้ายใจไม่ใช่แค่เล่น แจ้งตามจริงผ่านช่องทางของบริษัท คนแจ้งโดยสุจริตได้รับความคุ้มครอง\nพี่บัญชี: “น้องใหม่เลือกก่อน คนอื่นต่อแถวจ้ะ”"
+ },
+ "2027-04-20": {
+  "title": "คู่แข่งชวนคุยราคา หรือขอข้อมูลไป Benchmark — เส้นอยู่ตรงไหน?",
+  "cast": [
+   "พี่เซลส์ (ญ)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "พี่เซลส์",
+  "est": 97,
+  "sb": {
+   "audience": "ฝ่ายขาย ฝ่ายการตลาด ผู้บริหาร และผู้แทนบริษัทที่เข้าร่วมสมาคมหรือพบคู่แข่ง",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: พี่เซลส์",
+   "music": "โทนสำนักงาน (Corporate) จังหวะกลาง ฟังสบาย ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: วงกาแฟหลังประชุมสมาคม",
+     "scenes": [
+      {
+       "title": "ชวนขึ้นราคา",
+       "desc": "ชวนขึ้นราคา",
+       "visual": "ตัวแทนคู่แข่งชายถือแก้วกาแฟ พูดเสียงเบากับวงสนทนา",
+       "audio": [
+        [
+         "ตัวแทนคู่แข่ง",
+         "“ปีนี้ทองแดงขึ้นกันหมด ขึ้นราคาตู้พร้อมกันสักห้าเปอร์เซ็นต์ดีไหม จะได้ไม่ต้องตัดราคากันเอง”"
+        ]
+       ],
+       "screen": [],
+       "fx": "hotel | med | {rival} holds his coffee cup and speaks in a low voice to a small circle that includes {s}. | n:1+",
+       "time": "0:00–0:07",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "แค่ฟัง",
+       "desc": "แค่ฟัง",
+       "visual": "พี่เซลส์ยืนอยู่ในวง พยักหน้าเล็กน้อยโดยไม่พูดอะไร",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "พี่เซลส์ยืนอยู่ในวง ไม่ได้ตอบอะไร คิดว่าแค่ยืนฟังคงไม่เป็นไร"
+        ]
+       ],
+       "screen": [],
+       "fx": "hotel | cu | {s} stands in the circle and gives a small nod without saying anything, uneasy. | n:1+",
+       "time": "0:07–0:13",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "แบบสำรวจ",
+       "desc": "แบบสำรวจ",
+       "visual": "สัปดาห์ต่อมา Email จากสมาคมแนบแบบสำรวจ ช่อง \"ราคาขายไตรมาสหน้า\" \"กำลังผลิต\" \"ลูกค้าเป้าหมาย\" แยกรายบริษัท",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สัปดาห์ต่อมา สมาคมส่งแบบสำรวจมา ขอราคาไตรมาสหน้า กำลังผลิต และลูกค้าเป้าหมาย แยกรายบริษัท"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | A week later: an email from the association with a survey form attached opens on {s}'s monitor (blurred). | notification ping | n:1+",
+       "time": "0:13–0:21",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "ผลที่ตามมา",
+       "desc": "ผลที่ตามมา",
+       "visual": "ภาพจำลอง: วงคุยข้างห้องจัดงานสัมมนา แก้วกาแฟในมือ ทุกคนสบตาและพยักหน้ากัน แล้วภาพค่อย ๆ มืดลง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ในยุโรป ผู้ผลิตรถบรรทุกห้ารายถูกปรับรวมเกือบสามพันล้านยูโร เริ่มจากการคุยราคาในงานแสดงสินค้า"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a hotel conference hall with rows of chairs facing a speaker at a lectern | med | At the side of a conference hall, a small circle of business people holding coffee cups exchange knowing glances and nod; the image slowly dims. | crowd murmur | n:1+",
+       "time": "0:21–0:29",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "จุดตัดสินใจ",
+       "desc": "จุดตัดสินใจ",
+       "visual": "ช็อตหยุดคิด (สร้างใน Flow): ภาพวงกาแฟ ตัดสลับกับแบบสำรวจบนจอ · ทุกคนในภาพนิ่ง กล้องค่อย ๆ ดันเข้า ผู้บรรยายถามคำถามชวนคิด",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "แค่ยืนฟัง หรือส่งข้อมูลเพราะใคร ๆ ก็ส่ง ปลอดภัยจริงเหรอ?"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of {s}'s monitor: an email from the association with a survey form attached, the cursor resting on the send button (blurred). The moment holds like a pause for thought: everyone in frame stays almost perfectly still, only a slow breath or a blink, and the camera pushes in very slowly. | quiet room tone, a soft clock tick | n:1+",
+       "time": "0:29–0:33",
+       "no": 5,
+       "fno": 5
+      }
+     ]
+    },
+    {
+     "name": "Body: นั่งฟังเงียบ ๆ ก็เสี่ยง",
+     "scenes": [
+      {
+       "title": "เงียบไม่ได้แปลว่าไม่เกี่ยว",
+       "desc": "เงียบไม่ได้แปลว่าไม่เกี่ยว",
+       "visual": "พี่เซลส์เดินมาถามพี่ Compliance ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่เซลส์",
+         "“แค่ยืนฟัง ผิดด้วยเหรอคะ”"
+        ],
+        [
+         "พี่ Compliance",
+         "“เงียบไม่ได้แปลว่าไม่เกี่ยวค่ะ ถ้าเราขึ้นราคาเท่าที่เขาพูด จะอธิบายยากมาก”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {s} walks up to {c} at the coffee corner and asks her a question; {c} turns to listen with a friendly look. Then, in the same continuous shot, at the coffee corner {c} talks with {s}, her expression serious, tapping a printed price list on the counter (blurred). | n:1+",
+       "time": "0:33–0:41",
+       "no": 6,
+       "fno": 6
+      },
+      {
+       "title": "ข้อมูลแบบไหนเสี่ยง",
+       "desc": "ข้อมูลแบบไหนเสี่ยง",
+       "visual": "พี่ Compliance คุยกับพี่เซลส์ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“เบนช์มาร์กทำได้ แต่ราคาอนาคต กำลังผลิต ลูกค้าเป้าหมายรายบริษัท ทำให้คู่แข่งเดาแผนกันได้”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | med | {c} draws a line down the middle of a napkin, ticking one side and crossing out the other; {s} leans in. | n:1+",
+       "time": "0:41–0:48",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "โทษทางอาญา",
+       "desc": "โทษทางอาญา",
+       "visual": "พี่ Compliance คุยกับพี่เซลส์ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ตกลงราคากับคู่แข่งผิดอาญา จำคุกไม่เกินสองปี หรือปรับไม่เกินร้อยละสิบของรายได้ค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | cu | {c} speaks firmly about the penalties; {s}'s eyes widen. | n:1+",
+       "time": "0:48–0:55",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "ทำตามขั้นตอน",
+       "desc": "ทำตามขั้นตอน",
+       "visual": "มุมกาแฟ พี่ Compliance ยกแท็บเล็ตที่มีขั้นตอน 3 ข้อ (จอเบลอ) อธิบายให้พี่เซลส์ฟัง",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง คัดค้านแล้วเดินออก สอง จดว่าใครคุยอะไร สาม ให้ฝ่ายกฎหมายตรวจแบบสำรวจก่อน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {c} holds up her tablet showing three short numbered steps (screen blurred) and explains them one by one to {s}, counting on her fingers; {s} listens closely and nods. | espresso machine hum | n:1+",
+       "time": "0:55–1:04",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "ถ้าพลาดไปแล้ว",
+       "desc": "ถ้าพลาดไปแล้ว",
+       "visual": "ห้องพักโรงแรม พี่เซลส์นั่งบันทึกเหตุการณ์ในวงคุยลงแท็บเล็ต (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ถ้าส่งข้อมูลไปแล้ว แจ้งฝ่ายกฎหมายทันที พร้อมไฟล์และอีเมลที่ส่ง อย่าส่งเพิ่ม อย่าลบหลักฐาน"
+        ]
+       ],
+       "screen": [],
+       "fx": "hotel | med | {s} sits on the edge of a hotel bed typing notes about the conversation on a tablet (screen blurred). | quiet hotel room tone | n:1+",
+       "time": "1:04–1:11",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "สัญญาณเตือน",
+       "desc": "สัญญาณเตือน",
+       "visual": "ภาพใกล้หน้าจอ แบบสำรวจของสมาคมที่ขอราคาไตรมาสหน้า เคอร์เซอร์อยู่ที่ปุ่มส่ง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สัญญาณเตือน คือคู่แข่งคุยราคาอนาคต แบ่งลูกค้าหรือพื้นที่ขาย และแบบสำรวจขอข้อมูลอนาคตแยกรายบริษัท"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of {s}'s monitor: an association survey asking for next-quarter prices per company (blurred), the cursor on the send button. | n:1+",
+       "time": "1:11–1:19",
+       "no": 11,
+       "fno": 11
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: คัดค้าน ออกจากวง แล้วแจ้ง",
+     "scenes": [
+      {
+       "title": "พูดให้ชัด แล้วออกจากวง",
+       "desc": "พูดให้ชัด แล้วออกจากวง",
+       "visual": "ย้อนภาพไปวงกาแฟ พี่เซลส์วางแก้ว พูดชัดเจนแล้วเดินออก",
+       "audio": [
+        [
+         "พี่เซลส์",
+         "“ขอไม่ร่วมคุยเรื่องราคานะคะ ขอตัวก่อนค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "hotel | med | Back in the coffee circle, {s} puts down her cup, says something clearly and walks away from the group. | n:1+",
+       "time": "1:19–1:23",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "แจ้งและตรวจก่อนส่ง",
+       "desc": "แจ้งและตรวจก่อนส่ง",
+       "visual": "พี่เซลส์ส่ง Email สรุปเหตุการณ์ถึงหน่วยงานกฎหมาย แนบแบบสำรวจไปด้วย",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "กลับมาแจ้งฝ่ายกฎหมาย แบบสำรวจให้ตรวจก่อนส่ง และส่งแค่ข้อมูลย้อนหลัง หรือข้อมูลรวมที่ไม่ระบุบริษัท"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {s} sends an email with the survey attached to the legal team (screen blurred), composed. | typing | n:1+",
+       "time": "1:23–1:30",
+       "no": 13,
+       "fno": 13
+      },
+      {
+       "title": "ปิดท้าย",
+       "desc": "ปิดท้าย",
+       "visual": "พี่เซลส์กลับเข้าห้องประชุมสมาคมช่วงบรรยายวิชาการ ข้อความสรุปบนจอ \"คู่แข่งคุยเรื่องราคา อย่านิ่งเฉย และอย่าแลกข้อมูลที่ทำให้เห็นแผนของกัน แม้จะเรียกว่า Benchmark\" · มุกท้ายตอน: พี่เซลส์ยกนิ้วโป้งให้กล้อง แล้วรีบหันไปรับสายลูกค้าต่อ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "คู่แข่งเริ่มคุยราคา อย่านิ่ง และอย่าแลกข้อมูลที่ทำให้เห็นแผนกัน ต่อให้เรียกว่าเบนช์มาร์ก"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a hotel conference hall with rows of chairs facing a speaker at a lectern | med | {s} slips back into the conference hall during a technical talk and takes a seat. Then, in the same continuous shot, {s} gives the camera a quick thumbs-up, then hurries out to answer a client's call. | lecture echo, soft applause | n:1+",
+       "time": "1:30–1:37",
+       "no": 14,
+       "fno": 14
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "คาร์เทลผู้ผลิตรถบรรทุก (สหภาพยุโรป 1997–2011, ปรับ 2016)",
+   "use": "ผู้ผลิต 5 รายแลกเปลี่ยนข้อมูลราคาเริ่มจากการคุยในงานแสดงสินค้า ถูกปรับรวม 2,930 ล้านยูโร รายที่แจ้งเบาะแสก่อนได้รับยกเว้นค่าปรับ ตรงกับวงกาแฟในงานสมาคม",
+   "sources": [
+    [
+     "CMS: European Commission imposes record fines on truck producers",
+     "https://cms.law/en/gbr/legal-updates/european-commission-imposes-record-fines-on-truck-producers-after-cartel-settlement"
+    ]
+   ]
+  },
+  "summary": "คู่แข่งคุยเรื่องราคา อย่านิ่งเฉย และอย่าแลกข้อมูลที่ทำให้เห็นแผนของกัน แม้จะเรียกว่า Benchmark",
+  "pov": "เมื่อคู่แข่งชวนคุยราคาในงานแสดงสินค้า",
+  "script": "[0:00–0:33 | Opening: วงกาแฟหลังประชุมสมาคม]\nตัวแทนคู่แข่ง: “ปีนี้ทองแดงขึ้นกันหมด ขึ้นราคาตู้พร้อมกันสักห้าเปอร์เซ็นต์ดีไหม จะได้ไม่ต้องตัดราคากันเอง”\nผู้บรรยาย: พี่เซลส์ยืนอยู่ในวง ไม่ได้ตอบอะไร คิดว่าแค่ยืนฟังคงไม่เป็นไร\nผู้บรรยาย: สัปดาห์ต่อมา สมาคมส่งแบบสำรวจมา ขอราคาไตรมาสหน้า กำลังผลิต และลูกค้าเป้าหมาย แยกรายบริษัท\nผู้บรรยาย: ในยุโรป ผู้ผลิตรถบรรทุกห้ารายถูกปรับรวมเกือบสามพันล้านยูโร เริ่มจากการคุยราคาในงานแสดงสินค้า\nผู้บรรยาย: แค่ยืนฟัง หรือส่งข้อมูลเพราะใคร ๆ ก็ส่ง ปลอดภัยจริงเหรอ?\n\n[0:33–1:19 | Body: นั่งฟังเงียบ ๆ ก็เสี่ยง]\nพี่เซลส์: “แค่ยืนฟัง ผิดด้วยเหรอคะ”\nพี่ Compliance: “เงียบไม่ได้แปลว่าไม่เกี่ยวค่ะ ถ้าเราขึ้นราคาเท่าที่เขาพูด จะอธิบายยากมาก”\nพี่ Compliance: “เบนช์มาร์กทำได้ แต่ราคาอนาคต กำลังผลิต ลูกค้าเป้าหมายรายบริษัท ทำให้คู่แข่งเดาแผนกันได้”\nพี่ Compliance: “ตกลงราคากับคู่แข่งผิดอาญา จำคุกไม่เกินสองปี หรือปรับไม่เกินร้อยละสิบของรายได้ค่ะ”\nพี่ Compliance: “ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง คัดค้านแล้วเดินออก สอง จดว่าใครคุยอะไร สาม ให้ฝ่ายกฎหมายตรวจแบบสำรวจก่อน”\nผู้บรรยาย: ถ้าส่งข้อมูลไปแล้ว แจ้งฝ่ายกฎหมายทันที พร้อมไฟล์และอีเมลที่ส่ง อย่าส่งเพิ่ม อย่าลบหลักฐาน\nผู้บรรยาย: สัญญาณเตือน คือคู่แข่งคุยราคาอนาคต แบ่งลูกค้าหรือพื้นที่ขาย และแบบสำรวจขอข้อมูลอนาคตแยกรายบริษัท\n\n[1:19–1:37 | Conclusion: คัดค้าน ออกจากวง แล้วแจ้ง]\nพี่เซลส์: “ขอไม่ร่วมคุยเรื่องราคานะคะ ขอตัวก่อนค่ะ”\nผู้บรรยาย: กลับมาแจ้งฝ่ายกฎหมาย แบบสำรวจให้ตรวจก่อนส่ง และส่งแค่ข้อมูลย้อนหลัง หรือข้อมูลรวมที่ไม่ระบุบริษัท\nผู้บรรยาย: คู่แข่งเริ่มคุยราคา อย่านิ่ง และอย่าแลกข้อมูลที่ทำให้เห็นแผนกัน ต่อให้เรียกว่าเบนช์มาร์ก"
+ },
+ "2027-06-01": {
+  "title": "หุ้นอยู่ในชื่อคู่สมรส ไม่ใช่ชื่อผม ยังต้องรายงานไหม?",
+  "cast": [
+   "หัวหน้า (ช)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "หัวหน้า",
+  "est": 118,
+  "sb": {
+   "audience": "กรรมการ ผู้บริหาร และพนักงานที่เข้าถึงข้อมูลสำคัญ เช่น งบการเงินก่อนประกาศ",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: หัวหน้า",
+   "music": "โทนตึงเครียดเบา ๆ (Suspense) จังหวะช้า-กลาง ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: หุ้นในชื่อภรรยา",
+     "scenes": [
+      {
+       "title": "เย็นวันอังคาร",
+       "desc": "เย็นวันอังคาร",
+       "visual": "บ้านพี่ต้น หลังมื้อเย็น ภรรยาดูแอปหุ้นบนมือถือ พี่ต้นนั่งข้าง ๆ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "เย็นวันอังคาร ที่บ้านพี่ต้น ผู้บริหารฝ่ายการเงินที่เพิ่งดูตัวเลขไตรมาส ภรรยากำลังดูแอปหุ้นหลังมื้อเย็น"
+        ]
+       ],
+       "screen": [],
+       "fx": "home | two | Tuesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] after dinner, {wife} scrolls a stock-trading app on her phone (screen blurred, no readable text) with interest; {h} sips tea beside her, relaxed. | quiet evening, cutlery being put away | n:1+",
+       "time": "0:00–0:08",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "ราคาลงมาเยอะ",
+       "desc": "ราคาลงมาเยอะ",
+       "visual": "ภรรยาหันมาคุยกับพี่ต้น ชี้จอมือถือ",
+       "audio": [
+        [
+         "ภรรยา",
+         "“หุ้นบริษัทคุณช่วงนี้ราคาลงมาเยอะเลยนะ ฉันจะซื้อเก็บไว้สักหน่อย ใช้บัญชีของฉันเอง ไม่เกี่ยวกับคุณหรอก”"
+        ]
+       ],
+       "screen": [],
+       "fx": "home | two | Tuesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] {wife} turns to {h} and tilts her phone toward him (screen blurred), cheerful and casual; {h} listens. | quiet evening | n:1+",
+       "time": "0:08–0:16",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "เอ๊ะ",
+       "desc": "เอ๊ะ",
+       "visual": "ใกล้หน้าพี่ต้น ตอบสบาย ๆ แล้วชะงัก นึกอะไรขึ้นได้",
+       "audio": [
+        [
+         "หัวหน้า",
+         "“บัญชีเธอเอง ไม่ใช่ชื่อผม ก็น่าจะได้นะ เอ๊ะ แต่ผมเพิ่งเห็นตัวเลขไตรมาสมา ขอเช็กพรุ่งนี้ก่อนดีกว่า”"
+        ]
+       ],
+       "screen": [],
+       "fx": "home | two | Tuesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] {h} answers easily at first, then pauses mid-thought, brows lifting as he remembers something, and says he will check tomorrow; {wife} nods, curious. | quiet evening, a soft clock tick | n:1+",
+       "time": "0:16–0:24",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "หยุดคิด",
+       "desc": "หยุดคิด",
+       "visual": "ช็อตหยุดคิด มือถือเปิดแอปหุ้นวางบนโต๊ะอาหาร ข้างแก้วชา",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ถ้าคุณเป็นพี่ต้น หุ้นในชื่อคู่สมรสนับเป็นของเราไหม แล้วการที่เพิ่งเห็นตัวเลขที่คนอื่นยังไม่เห็น เสี่ยงตรงไหน?"
+        ]
+       ],
+       "screen": [],
+       "fx": "home | ins | Tuesday evening, warm lamp light at home: close-up: a phone lies on the dining table showing a stock-trading app (screen blurred, no readable text) next to a cup of tea; nobody in frame. The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet room tone, a soft clock tick | n:1+",
+       "time": "0:24–0:32",
+       "no": 4,
+       "fno": 4
+      }
+     ]
+    },
+    {
+     "name": "Body: นับรวมครอบครัว และดูจังหวะเวลา",
+     "scenes": [
+      {
+       "title": "ถามก่อน",
+       "desc": "ถามก่อน",
+       "visual": "เช้าวันพุธ ห้องประชุมกระจก พี่ต้นมาถามพี่นุ่น",
+       "audio": [
+        [
+         "หัวหน้า",
+         "“พี่นุ่นครับ ภรรยาผมอยากซื้อหุ้นบริษัท ด้วยบัญชีของเขาเอง แบบนี้เกี่ยวกับผมไหมครับ”"
+        ],
+        [
+         "พี่ Compliance",
+         "“ดีแล้วที่ถามก่อนค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {h} leans forward and asks {c} a careful question; {c} smiles warmly and answers. | quiet room tone | n:1+",
+       "time": "0:32–0:40",
+       "no": 5,
+       "fno": 5
+      },
+      {
+       "title": "นับรวมครอบครัว",
+       "desc": "นับรวมครอบครัว",
+       "visual": "พี่นุ่นอธิบาย ใช้มือประกอบ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“เกี่ยวค่ะ ผู้บริหารต้องนับหุ้นของคู่สมรสและลูกที่ยังไม่บรรลุนิติภาวะ ตอนแจ้งบริษัทและ ก.ล.ต.”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {c} explains calmly with small open-hand gestures, drawing a little circle in the air to show 'the whole family'; {h} nods slowly. | quiet room tone | n:1+",
+       "time": "0:40–0:48",
+       "no": 6,
+       "fno": 6
+      },
+      {
+       "title": "ช่วงงดซื้อขาย",
+       "desc": "ช่วงงดซื้อขาย",
+       "visual": "พี่นุ่นเปิดปฏิทินบนแท็บเล็ตให้ดู",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“อีกเรื่องคือเวลา ตอนนี้ใกล้ประกาศงบ สามสิบวันก่อนถึงหนึ่งวันหลังประกาศ งดซื้อขายทั้งเราและครอบครัวค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {c} turns her tablet toward {h}, showing a calendar with a block of dates shaded (screen blurred, no readable text), and points to it as she explains; {h} looks at it, understanding. | quiet room tone | n:1+",
+       "time": "0:48–0:56",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "เคยเกิดขึ้นจริง",
+       "desc": "เคยเกิดขึ้นจริง",
+       "visual": "ภาพข่าวจำลอง: กราฟหุ้นบนจอ เส้นสีแดงดิ่งลง ไม่มีคน",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "เรื่องจริงในไทย กรรมการรายหนึ่งขายหุ้นผ่านบัญชีคนอื่นก่อนข่าวออก ก.ล.ต. ดูว่าใครรู้ข้อมูล ไม่ใช่ชื่อ"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Wednesday morning, bright natural daylight: close-up of a monitor showing a share-price chart with a red line dropping (blurred, no readable text or logos); nobody in frame. The camera pushes in slowly. | soft office ambience | n:1+",
+       "time": "0:56–1:04",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "เข้าใจผิดกันบ่อย",
+       "desc": "เข้าใจผิดกันบ่อย",
+       "visual": "พี่ต้นยิ้มเขิน พี่นุ่นยิ้มให้กำลังใจ",
+       "audio": [
+        [
+         "หัวหน้า",
+         "“ผมนึกว่าไม่ใช้ชื่อตัวเองก็พอ”"
+        ],
+        [
+         "พี่ Compliance",
+         "“หลายคนเข้าใจแบบนั้นค่ะ ลงทุนได้นะคะ แค่ต้องดูเวลาและแจ้งก่อน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {h} gives a small embarrassed smile and rubs the back of his neck; {c} reassures him kindly with a light, friendly gesture. | quiet room tone | n:1+",
+       "time": "1:04–1:12",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "ทำตามขั้นตอน",
+       "desc": "ทำตามขั้นตอน",
+       "visual": "พี่นุ่นนับนิ้วทีละข้อ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ทำแบบนี้นะคะ หนึ่ง เช็กว่าอยู่ในช่วงงดซื้อขายไหม สอง แจ้งเลขานุการบริษัทก่อนหนึ่งวัน สาม ซื้อแล้วรายงาน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | two | Wednesday morning, bright natural daylight: [blocking exactly as in the start image: {c} seated at the white table on the left with her tablet, {h} seated across the corner on the right] {c} counts three steps on her fingers one by one, glancing at her tablet (screen blurred); {h} listens closely and nods at each step. | quiet room tone | n:1+",
+       "time": "1:12–1:20",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "ถือยาวเป็นเรื่องดี",
+       "desc": "ถือยาวเป็นเรื่องดี",
+       "visual": "ภาพนิ่ง แท็บเล็ตกราฟหุ้นระยะยาวบนโต๊ะริมหน้าต่าง ข้างแก้วกาแฟ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "การถือหุ้นบริษัทที่เราทำงานแบบยาว ๆ เป็นเรื่องดี แค่เลือกจังหวะที่ข้อมูลประกาศแล้ว ทุกคนรู้เท่ากัน"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Wednesday, bright natural daylight: close-up of a tidy desk by the window: a tablet showing a long-term rising line chart (blurred, no readable text), a coffee mug and a small potted plant; nobody in frame. The camera pushes in slowly. | soft office ambience | n:1+",
+       "time": "1:20–1:28",
+       "no": 11,
+       "fno": 11
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: ถามก่อน แจ้งก่อน ลงทุนสบายใจ",
+     "scenes": [
+      {
+       "title": "เล่าให้ที่บ้านฟัง",
+       "desc": "เล่าให้ที่บ้านฟัง",
+       "visual": "เย็นวันพุธ บ้านพี่ต้น พี่ต้นเล่าให้ภรรยาฟัง",
+       "audio": [
+        [
+         "หัวหน้า",
+         "“พี่นุ่นบอกว่าตอนนี้ใกล้ประกาศงบ รอหลังประกาศสักวันนะ แล้วผมจะแจ้งบริษัทให้ก่อน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "home | two | Wednesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] {h} explains gently to {wife}, pointing at a date on a small desk calendar on the table; {wife} listens. | quiet evening | n:1+",
+       "time": "1:28–1:35",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "คนในบ้านก็ต้องรู้",
+       "desc": "คนในบ้านก็ต้องรู้",
+       "visual": "ภรรยายิ้ม พยักหน้า วางมือถือลง",
+       "audio": [
+        [
+         "ภรรยา",
+         "“ได้สิ ดีแล้วที่ถามก่อน เรื่องแบบนี้คนในบ้านก็ต้องรู้ด้วย ฉันไม่รีบหรอก ตั้งใจถือยาว ๆ อยู่แล้ว”"
+        ]
+       ],
+       "screen": [],
+       "fx": "home | two | Wednesday evening, warm lamp light at home: [blocking exactly as in the start image: {wife} seated at the dining table on the left with her phone, {h} seated on the right] {wife} smiles, nods and puts her phone face down on the table, relaxed; {h} smiles back, relieved. | quiet evening | n:1+",
+       "time": "1:35–1:42",
+       "no": 13,
+       "fno": 13
+      },
+      {
+       "title": "หลังประกาศงบ",
+       "desc": "หลังประกาศงบ",
+       "visual": "หลายวันต่อมา ออฟฟิศ พี่ต้นพิมพ์แจ้งเลขานุการบริษัทบนโน้ตบุ๊ก",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "หลังประกาศงบ พี่ต้นแจ้งเลขานุการบริษัทก่อนหนึ่งวัน ภรรยาซื้อหุ้นเก็บไว้ยาว ๆ แล้วรายงานครบตามกำหนด"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | A few days later, bright natural daylight: {h} sits at his desk in the open-plan office and types a short notification on his laptop (screen blurred, no readable text), calm and unhurried, then sends it with a small satisfied nod. | soft office ambience, keyboard clicks | n:1+",
+       "time": "1:42–1:51",
+       "no": 14,
+       "fno": 14
+      },
+      {
+       "title": "ปิดท้าย",
+       "desc": "ปิดท้าย",
+       "visual": "เย็นวันหนึ่ง บ้านพี่ต้น สองคนนั่งโซฟา ผ่อนคลาย",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "หุ้นจะอยู่ในชื่อใคร ก็นับรวมทั้งครอบครัว ดูจังหวะเวลา แจ้งก่อนซื้อขาย แล้วลงทุนได้อย่างสบายใจ"
+        ]
+       ],
+       "screen": [],
+       "fx": "home | two | Evening, warm lamp light at home: {h} and {wife} sit side by side on the sofa, relaxed, sharing a light laugh while she shows him something on her phone (screen blurred). Both keep their mouths closed. | quiet evening | n:1+",
+       "time": "1:51–1:58",
+       "no": 15,
+       "fno": 15
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "ก.ล.ต. ลงโทษทางแพ่งกรณีหุ้น TASCO (ไทย 2565)",
+   "use": "กรรมการขายหุ้นผ่านบัญชีคนอื่นก่อนข่าวร้ายเปิดเผย ถูกปรับและชดใช้รวม 12.6 ล้านบาท และเจ้าของบัญชีที่ให้ยืมก็ถูกลงโทษด้วย ตรงกับความเชื่อว่า \"ไม่ใช่ชื่อผม\"",
+   "sources": [
+    [
+     "ฐานเศรษฐกิจ: ก.ล.ต. ลงโทษทางแพ่งกรณีอินไซเดอร์หุ้น TASCO และให้ผู้อื่นใช้บัญชี (4 ก.ค. 2565)",
+     "https://www.thansettakij.com/finance/531349"
+    ]
+   ]
+  },
+  "summary": "การรายงานการถือหุ้นดูที่ความเกี่ยวข้อง ไม่ใช่แค่ชื่อในบัญชี",
+  "pov": "เมื่อหุ้นอยู่ในชื่อคู่สมรส ไม่ใช่ชื่อเรา",
+  "script": "[0:00–0:32 | Opening: หุ้นในชื่อภรรยา]\nผู้บรรยาย: เย็นวันอังคาร ที่บ้านพี่ต้น ผู้บริหารฝ่ายการเงินที่เพิ่งดูตัวเลขไตรมาส ภรรยากำลังดูแอปหุ้นหลังมื้อเย็น\nภรรยา: “หุ้นบริษัทคุณช่วงนี้ราคาลงมาเยอะเลยนะ ฉันจะซื้อเก็บไว้สักหน่อย ใช้บัญชีของฉันเอง ไม่เกี่ยวกับคุณหรอก”\nหัวหน้า: “บัญชีเธอเอง ไม่ใช่ชื่อผม ก็น่าจะได้นะ เอ๊ะ แต่ผมเพิ่งเห็นตัวเลขไตรมาสมา ขอเช็กพรุ่งนี้ก่อนดีกว่า”\nผู้บรรยาย: ถ้าคุณเป็นพี่ต้น หุ้นในชื่อคู่สมรสนับเป็นของเราไหม แล้วการที่เพิ่งเห็นตัวเลขที่คนอื่นยังไม่เห็น เสี่ยงตรงไหน?\n\n[0:32–1:28 | Body: นับรวมครอบครัว และดูจังหวะเวลา]\nหัวหน้า: “พี่นุ่นครับ ภรรยาผมอยากซื้อหุ้นบริษัท ด้วยบัญชีของเขาเอง แบบนี้เกี่ยวกับผมไหมครับ”\nพี่ Compliance: “ดีแล้วที่ถามก่อนค่ะ”\nพี่ Compliance: “เกี่ยวค่ะ ผู้บริหารต้องนับหุ้นของคู่สมรสและลูกที่ยังไม่บรรลุนิติภาวะ ตอนแจ้งบริษัทและ ก.ล.ต.”\nพี่ Compliance: “อีกเรื่องคือเวลา ตอนนี้ใกล้ประกาศงบ สามสิบวันก่อนถึงหนึ่งวันหลังประกาศ งดซื้อขายทั้งเราและครอบครัวค่ะ”\nผู้บรรยาย: เรื่องจริงในไทย กรรมการรายหนึ่งขายหุ้นผ่านบัญชีคนอื่นก่อนข่าวออก ก.ล.ต. ดูว่าใครรู้ข้อมูล ไม่ใช่ชื่อ\nหัวหน้า: “ผมนึกว่าไม่ใช้ชื่อตัวเองก็พอ”\nพี่ Compliance: “หลายคนเข้าใจแบบนั้นค่ะ ลงทุนได้นะคะ แค่ต้องดูเวลาและแจ้งก่อน”\nพี่ Compliance: “ทำแบบนี้นะคะ หนึ่ง เช็กว่าอยู่ในช่วงงดซื้อขายไหม สอง แจ้งเลขานุการบริษัทก่อนหนึ่งวัน สาม ซื้อแล้วรายงาน”\nผู้บรรยาย: การถือหุ้นบริษัทที่เราทำงานแบบยาว ๆ เป็นเรื่องดี แค่เลือกจังหวะที่ข้อมูลประกาศแล้ว ทุกคนรู้เท่ากัน\n\n[1:28–1:58 | Conclusion: ถามก่อน แจ้งก่อน ลงทุนสบายใจ]\nหัวหน้า: “พี่นุ่นบอกว่าตอนนี้ใกล้ประกาศงบ รอหลังประกาศสักวันนะ แล้วผมจะแจ้งบริษัทให้ก่อน”\nภรรยา: “ได้สิ ดีแล้วที่ถามก่อน เรื่องแบบนี้คนในบ้านก็ต้องรู้ด้วย ฉันไม่รีบหรอก ตั้งใจถือยาว ๆ อยู่แล้ว”\nผู้บรรยาย: หลังประกาศงบ พี่ต้นแจ้งเลขานุการบริษัทก่อนหนึ่งวัน ภรรยาซื้อหุ้นเก็บไว้ยาว ๆ แล้วรายงานครบตามกำหนด\nผู้บรรยาย: หุ้นจะอยู่ในชื่อใคร ก็นับรวมทั้งครอบครัว ดูจังหวะเวลา แจ้งก่อนซื้อขาย แล้วลงทุนได้อย่างสบายใจ"
+ },
+ "2027-10-05": {
+  "title": "รับงานเสริมวันหยุด ทำได้แค่ไหน?",
+  "cast": [
+   "พี่ช่าง (ช)",
+   "หัวหน้าช่าง (ช)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "พี่ช่าง",
+  "est": 105,
+  "sb": {
+   "audience": "ช่างและทีมติดตั้ง หัวหน้าทีม และพนักงานที่ทำธุรกิจส่วนตัวหรืองานเสริมนอกเวลางาน",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: พี่ช่าง",
+   "music": "โทนสำนักงาน (Corporate) จังหวะกลาง ฟังสบาย ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: งานเสริมวันหยุด",
+     "scenes": [
+      {
+       "title": "เพื่อนบ้านชวน",
+       "desc": "เพื่อนบ้านชวน",
+       "visual": "เย็นวันศุกร์ หน้าบ้านในหมู่บ้าน พี่ช่างเพิ่งกลับจากงาน ยังใส่เสื้อโปโลพนักงาน เพื่อนบ้านเดินมาที่รั้ว ชี้ไปที่ลานจอดรถหน้าบ้านตัวเองที่ยังไม่มีหลังคา แล้วผายมือไปทางบ้านอีกสองหลังในซอย ชวนให้มาทำหลังคาโรงรถเหล็กให้วันหยุด",
+       "audio": [
+        [
+         "เพื่อนบ้าน",
+         "“รู้ว่าคุณทำงานตัดพับเหล็ก มาทำหลังคาโรงรถให้บ้านผมวันหยุดได้ไหม อีกสองหลังในซอยก็อยากทำนะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a quiet Thai housing estate: two-storey houses, potted plants, cars in the driveways | two | Early evening in front of {f}'s house: {f} has just come home from work, still in his work polo; {nb} stands at the low front gate, points at the open, roofless car space in front of his own house, then gestures down the street toward two other houses with the same open car spaces, and talks to {f}, smiling and persuasive; {f} listens, tempted. Lighting: early evening after work, warm low sun, long soft shadows across the driveway, porch lights just switching on. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | evening neighbourhood ambience, birds, a distant motorbike | n:1+",
+       "time": "0:00–0:08",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "คิดเลขในใจ",
+       "desc": "คิดเลขในใจ",
+       "visual": "คืนวันศุกร์ที่บ้าน พี่ช่างนั่งบนโซฟา ยังใส่เสื้อโปโลพนักงาน เลื่อนดูรายการราคาเหล็กแผ่นและเหล็กรูปพรรณจาก Supplier ของบริษัทบนมือถือ แล้วกดเครื่องคิดเลข (จอเบลอ) ยิ้มกับตัวเอง คิดในใจ ปากปิด",
+       "audio": [
+        [
+         "พี่ช่าง (คิดในใจ)",
+         "“สามหลังในซอย ก็ได้เกือบเท่าเงินเดือนแล้ว เหล็กก็สั่งเจ้าเดิมของบริษัท ได้ราคาพิเศษอีก”"
+        ]
+       ],
+       "screen": [],
+       "fx": "home | med | Friday night at home: {f} sits on the sofa, still in his work polo, scrolling a steel sheet and steel section price list from the company's supplier on his phone and tapping numbers into the phone calculator (screen blurred, no readable text); he smiles to himself, tempted, lips closed the whole time. Lighting: night, warm table-lamp light, a ceiling fan turning slowly. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | quiet evening at home, a ceiling fan, soft phone taps | n:1+",
+       "time": "0:08–0:15",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "แผนของช่าง",
+       "desc": "แผนของช่าง",
+       "visual": "เช้าวันจันทร์ ลานจอดรถบริษัท หัวหน้าช่างกำลังขนเครื่องตัดเหล็กกับตู้เชื่อมขึ้นรถกระบะของทีม พี่ช่างเพิ่งหยิบกุญแจรถทีมจากตู้กุญแจ เดินมาขออย่างกระตือรือร้น หัวหน้าช่างหยุดมือ คิ้วขมวดเล็กน้อย",
+       "audio": [
+        [
+         "พี่ช่าง",
+         "“พี่ครับ ผมขอยืมรถกับเครื่องมือ ไปทำหลังคาโรงรถให้เพื่อนบ้านวันเสาร์ เดี๋ยววันจันทร์เอามาคืนครับ”"
+        ],
+        [
+         "หัวหน้าช่าง",
+         "“เดี๋ยวก่อน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "carpark | two | Monday morning: {h} is loading a portable metal cut-off saw and a compact welding machine into the back of the team's white pickup truck; {f}, who has just taken the team pickup key from the wall key cabinet, walks over with the key in his hand and eagerly asks him; {h} stops, puts a tool case down and frowns slightly. Lighting: bright early-morning daylight under the covered car-park roof, soft shade, sunlit yard beyond. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | tailgate thud, car-park ambience | n:1+",
+       "time": "0:15–0:22",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "เคยเกิดขึ้นจริง",
+       "desc": "เคยเกิดขึ้นจริง",
+       "visual": "ภาพจำลอง ไม่มีคน: ถนนชานเมืองในออสเตรเลีย หลังคาบ้านหลังหนึ่งมีช่องแสงที่เพิ่งติดเสร็จ บ้านข้าง ๆ มีบันไดพาดชายคากับกระเป๋าเครื่องมือมุงหลังคาวางอยู่ กล้องค่อย ๆ แพนจากหลังแรกไปหลังที่สอง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ในออสเตรเลีย พนักงานบริษัทช่องแสงบนหลังคา เปิดธุรกิจรับงานหลังคาของตัวเอง ทับซ้อนกับนายจ้าง"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "เรื่องจริง · ออสเตรเลีย 2558"
+        ]
+       ],
+       "fx": "~an Australian suburban street: single-storey brick houses with tiled roofs | est | Reconstruction, nobody anywhere in frame: on one roof a newly fitted skylight catches the sun; on the house next door an aluminium ladder leans against the gutter with a roofer's tool bag at its foot. The view moves slowly from the first roof to the second. Lighting: clear, dry mid-day daylight, crisp shadows. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | birds, distant suburban traffic | g: เรื่องจริง · ออสเตรเลีย 2558 | n:1+",
+       "time": "0:22–0:30",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "ผลที่ตามมา",
+       "desc": "ผลที่ตามมา",
+       "visual": "ภาพจำลอง ไม่เห็นหน้า: ชายใส่ชุดช่างหันหลัง ถือกล่องของส่วนตัวเดินออกจากประตูออฟฟิศ บัตรพนักงานกับถุงมือทำงานวางทิ้งไว้บนโต๊ะด้านหน้า",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "เขาโดนเลิกจ้างทันที และคณะกรรมการแรงงานเห็นว่าบริษัททำถูก งานเสริมไม่ผิด แต่ต้องไม่ทับซ้อน"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a small, plain roofing-company office in Australia, a reconstruction with no company branding: a desk near the camera and a glass door at the back | wide | Reconstruction: a man in a work shirt and work trousers, seen only from behind so his face is never visible, carries a cardboard box of personal belongings and walks slowly away through the glass door at the back of the office; in the foreground, on the empty desk, lie the staff ID lanyard and a pair of work gloves he has just left behind, in sharp focus while he stays soft in the background. Lighting: soft, even indoor daylight. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | quiet office, the door closing softly | n:1+",
+       "time": "0:30–0:37",
+       "no": 5,
+       "fno": 5
+      },
+      {
+       "title": "จุดตัดสินใจ",
+       "desc": "จุดตัดสินใจ",
+       "visual": "ช็อตหยุดคิด: ลานจอดรถบริษัท พี่ช่างยืนนิ่งหน้าตู้เก็บกุญแจ มองกุญแจรถทีมในมือ แล้วเงยหน้ามองกล้องเหมือนถามคนดู",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ทำงานเสริมงานวันหยุด ไม่ได้ใช้เวลางาน แล้วทับซ้อนตรงไหน?"
+        ]
+       ],
+       "screen": [],
+       "fx": "carpark | med | A pause for thought: {f} stands still in front of the open wall key cabinet, the team pickup key with its plastic tag in his open palm; he looks down at the key for a moment, then slowly raises his eyes and looks straight into the camera with a puzzled, questioning expression, as if asking the viewer, lips closed the whole time. Everything else stays almost perfectly still; the camera pushes in very slowly. This is the only shot in the episode where a character looks into the camera. Lighting: bright early-morning daylight under the covered car-park roof, soft shade, sunlit yard beyond. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | quiet car park, a soft clock tick | n:1+",
+       "time": "0:37–0:42",
+       "no": 6,
+       "fno": 6
+      }
+     ]
+    },
+    {
+     "name": "Body: นอกเวลางาน แต่ยังทับซ้อนได้",
+     "scenes": [
+      {
+       "title": "งานเสริมทำได้ แต่ต้องไม่ชน",
+       "desc": "งานเสริมทำได้ แต่ต้องไม่ชน",
+       "visual": "มุมกาแฟชั้น 12 ช่วงสาย พี่ช่างเดินมาหาพี่ Compliance บอกว่าหัวหน้าให้มาถาม แล้วยื่นมือถือให้ดูรูปลานจอดรถบ้านเพื่อนบ้าน พี่ Compliance ดูแล้ววางแท็บเล็ตลงบนโต๊ะสูงขณะตอบ",
+       "audio": [
+        [
+         "พี่ช่าง",
+         "“หัวหน้าให้มาถามพี่ครับ งานวันหยุดของผม ผิดตรงไหน”"
+        ],
+        [
+         "พี่ Compliance",
+         "“งานเสริมทำได้ค่ะ แต่ต้องไม่ชนกับงานบริษัท”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | Late morning: {f} stands with {c} at the coffee corner, shows her a photo of the neighbour's open car space on his phone (screen blurred) and asks her a question; {c} looks at it and answers him kindly, her tablet in her other hand. Lighting: late-morning daylight from the office windows, ceiling lights on. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | espresso machine hum | n:1+",
+       "time": "0:42–0:49",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "งานแบบเดียวกัน",
+       "desc": "งานแบบเดียวกัน",
+       "visual": "มุมกาแฟ พี่ Compliance เปิดหน้าบริการงานตัดพับและติดตั้งโครงหลังคาเหล็กของบริษัทบนแท็บเล็ต วางคู่กับรูปลานจอดรถบ้านเพื่อนบ้านในมือถือพี่ช่าง (จอเบลอ) พี่ช่างนิ่งไปเพราะเพิ่งเห็นว่าเป็นงานเดียวกัน",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“งานโครงเหล็กก็คืองานเดียวกับที่บริษัทขาย ถึงลูกค้าจะไม่เคยติดต่อเรา ก็เท่ากับแข่งกับบริษัทค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {c} holds her tablet showing the company's own steel cutting, bending and steel-roof installation service page with photos of steel carports (screen blurred, no readable text) next to the photo of the neighbour's open car space on {f}'s phone, comparing the two as she speaks to him; {f} goes quiet as he realises it is the same kind of job. Lighting: late-morning daylight from the office windows, ceiling lights on. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | espresso machine hum | n:1+",
+       "time": "0:49–0:57",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "ห้ามใช้ทรัพยากรของบริษัท",
+       "desc": "ห้ามใช้ทรัพยากรของบริษัท",
+       "visual": "มุมกาแฟ พี่ Compliance ชี้ไปที่กุญแจรถทีมที่ห้อยอยู่ในมือพี่ช่าง แล้วนับนิ้วสองข้อ พี่ช่างเกาหัว",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“รถกับเครื่องมือเป็นของบริษัท ห้ามเอาไปใช้ทำงานส่วนตัว ถึงยืมแล้วคืน ก็ไม่ได้ค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | med | {c} points at the team pickup key hanging from {f}'s hand, then counts two items off on her fingers as she speaks to him; {f} scratches the back of his head, a little embarrassed. Lighting: late-morning daylight from the office windows, ceiling lights on. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | espresso machine hum | n:1+",
+       "time": "0:57–1:03",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "ราคาพิเศษจาก Supplier",
+       "desc": "ราคาพิเศษจาก Supplier",
+       "visual": "มุมข้ามไหล่พี่ช่าง: พี่ช่างเปิดรายการราคาเหล็กจาก Supplier ที่ดูไว้คืนวันศุกร์บนมือถือให้ดู พี่ Compliance ชี้ที่ราคาพิเศษบรรทัดหนึ่ง (จอเบลอ) แล้วเงยหน้ามองพี่ช่าง",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ราคาพิเศษจากซัพพลายเออร์ อาจได้เพราะตำแหน่งเรา แล้วพี่จะเกรงใจเขาตอนตรวจรับงานค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | ots | Over {f}'s shoulder: {f} holds out his phone showing the supplier price list he was looking at on Friday night (screen blurred, no readable text); {c} points at one discounted price with her finger, then looks up at him as she speaks. Lighting: late-morning daylight from the office windows, ceiling lights on. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | espresso machine hum | n:1+",
+       "time": "1:03–1:10",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "สรุป 3 ข้อ",
+       "desc": "สรุป 3 ข้อ",
+       "visual": "มุมกาแฟ พี่ Compliance ยกแท็บเล็ตที่มีสรุป 3 ข้อ (จอเบลอ) นับนิ้วอธิบาย พี่ช่างตั้งใจฟังแล้วพยักหน้า",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“สรุปนะคะ หนึ่ง ไม่รับงานซ้ำกับบริษัท สอง ไม่ยืมของบริษัท สาม ไม่รับสินน้ำใจพิเศษจากซัพพลายเออร์”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {c} holds up her tablet showing three short numbered points (screen blurred) and explains them one by one to {f}, counting on her fingers; {f} listens closely and nods once. Lighting: late-morning daylight from the office windows, ceiling lights on. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | espresso machine hum | n:1+",
+       "time": "1:10–1:18",
+       "no": 11,
+       "fno": 11
+      },
+      {
+       "title": "ไม่ซ้ำ คือไม่ซ้ำกับทั้งกลุ่ม",
+       "desc": "ไม่ซ้ำ คือไม่ซ้ำกับทั้งกลุ่ม",
+       "visual": "ห้องพักช่างชั้น 12 ช่วงบ่าย พี่ช่างวางกุญแจรถทีมคืนบนโต๊ะตรงหน้าหัวหน้าช่าง หัวหน้าพยักหน้า ยิ้ม แล้วตบแขนพี่ช่างเบา ๆ พี่ช่างยิ้มโล่งใจ (ไม่มีแท็บเล็ต)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ไม่ซ้ำ คือไม่ขายสินค้าหรือบริการแบบเดียวกับบริษัทในกลุ่มเรา ไม่แน่ใจ ถามหัวหน้าหรือ Compliance ก่อน"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a small staff break room on the 12th floor of the same bright, modern office: white walls, a light-wood table, grey office chairs, white lockers along one wall, a water cooler, large windows with a city high-rise view | two | Early afternoon: {h} sits at the small table with nothing in his hands; {f} stands beside the table and places the team pickup key with its plastic tag on the table in front of {h}, sliding it over to return it; {h} looks up at {f}, nods once with a small, approving smile, then reaches up and pats {f} lightly on the upper arm; {f} smiles back, relieved. No tablet, laptop or phone in anyone's hands. Lighting: early-afternoon daylight through a high window, ceiling lights on. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | keys jingle on the table | n:1+",
+       "time": "1:18–1:25",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "งานเสริมที่ทำได้",
+       "desc": "งานเสริมที่ทำได้",
+       "visual": "ภาพตัดต่อ 4 ช่อง งานเสริมนอกเวลางานที่ไม่ชนกับบริษัท: (1) หญิงสาวไลฟ์ขายเสื้อผ้าออนไลน์ตอนค่ำ แพ็กกล่องพัสดุ (2) ชายหนุ่มสอนพิเศษเด็กผ่านแล็ปท็อปที่บ้าน (3) คุณป้าขายกับข้าวฝีมือตัวเองที่ตลาดนัดวันเสาร์ (4) ชายวัยทำงานถ่ายรูปงานแต่งงานวันอาทิตย์ ทุกคนยิ้ม มีความสุข",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "งานเสริมอย่างขายของออนไลน์ สอนพิเศษ หรือทำอาหารขาย ไม่ชนกับบริษัท ทำนอกเวลางานได้สบายใจ"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a bright, cheerful four-panel collage of weekend and evening side jobs, arranged as a 2-by-2 grid with thin white borders filling the tall frame | grid | Collage, four lively panels: top left, in the evening at home a young woman smiles at her phone on a tripod while live-selling clothes online, parcel boxes stacked beside her; top right, a young man at his dining table tutors a child through a video call on his laptop, both laughing; bottom left, on a Saturday morning at a busy Thai street market a cheerful middle-aged woman serves home-cooked curries from her own food stall; bottom right, on a Sunday a man in casual clothes photographs a happy couple at a garden wedding. Everyone looks relaxed and happy; each panel has gentle natural movement. Lighting: warm, natural light that suits each panel, evening lamp light at home and bright daylight outdoors. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | upbeat everyday ambience: market chatter, a child laughing, a camera shutter | n:1+",
+       "time": "1:25–1:33",
+       "no": 13,
+       "fno": 13
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: ส่งงานเข้าทางบริษัท",
+     "scenes": [
+      {
+       "title": "ส่งงานเข้าบริษัท",
+       "desc": "ส่งงานเข้าบริษัท",
+       "visual": "ห้องพักช่าง หัวหน้าช่างนั่งคุยกับพี่ช่างอย่างใจเย็น กุญแจรถวางอยู่บนโต๊ะระหว่างสองคน พี่ช่างพยักหน้า แล้วหยิบมือถือเตรียมโทรหาเพื่อนบ้าน",
+       "audio": [
+        [
+         "หัวหน้าช่าง",
+         "“โทรบอกเพื่อนบ้านเลย ว่าบริษัทรับงานนี้ แล้วอาทิตย์หน้า นายไปวัดหน้างานเองได้เลย”"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a small staff break room on the 12th floor of the same bright, modern office: white walls, a light-wood table, grey office chairs, white lockers along one wall, a water cooler, large windows with a city high-rise view | two | {h} and {f} sit facing each other at the same long, light-wood table with grey office chairs as in the earlier break-room shot, the returned pickup key lying on the table between them; {h} talks to {f} calmly and kindly with a small encouraging smile; {f}, his phone already in his hand, listens, relaxes, nods once and glances down at the phone, ready to call the neighbour. Lighting: early-afternoon daylight through a high window, ceiling lights on. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | quiet break-room ambience | n:1+",
+       "time": "1:33–1:39",
+       "no": 14,
+       "fno": 14
+      },
+      {
+       "title": "ปิดท้าย",
+       "desc": "ปิดท้าย",
+       "visual": "สัปดาห์ต่อมา วันทำงาน บ้านเพื่อนบ้าน ประตูรั้วเปิดอยู่ รถกระบะบริษัทจอดบนถนนหน้าประตู มีบันไดพิงข้างรถ กล่องข้าวลายดอกไม้สีชมพูวางบนท้ายกระบะ ในรั้วบ้าน ลานจอดรถหน้าบ้านยังโล่ง ไม่มีหลังคา พี่ช่างดึงตลับเมตรวัดพื้นที่ทำหลังคาโรงรถเหล็ก เพื่อนบ้านยืนดูอย่างพอใจ (ตัดต่อ: การ์ดสรุป)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "นอกเวลางาน ไม่ได้แปลว่าไม่ทับซ้อน ดูที่ธุรกิจ ทรัพยากร และคู่ค้าที่เกี่ยวข้อง"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "นอกเวลางานไม่ได้แปลว่าไม่ทับซ้อน"
+        ]
+       ],
+       "fx": "street | wide | A week later, on a workday, at the neighbour's house: the front gate in the fence is open and the company's white pickup is parked on the street just outside it, an aluminium ladder leaning against its side. Inside the fence, in the front yard between the gate and the house, is the parking area where the new carport will go: it is completely open to the sky, no carport, no canopy, no awning and no roof of any kind over it, only bare concrete, while the house itself has its normal roof. {f} stands inside the fence in this open parking area and stretches a tape measure across it to measure it for a new steel carport roof; {nb} stands beside him inside the yard, watching happily. Lighting: bright, clear mid-morning tropical daylight. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | birds, a ladder clank, a quiet neighbourhood | g: การ์ดสรุป | n:1+",
+       "time": "1:39–1:45",
+       "no": 15,
+       "fno": 15
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "Solarbright Country v Jones, Fair Work Commission (ออสเตรเลีย 2015)",
+   "use": "พนักงานเปิดธุรกิจรับงานหลังคาของตัวเองระหว่างเป็นลูกจ้าง ปฏิทินงานราว 40% เป็นงานส่วนตัว ถูกเลิกจ้างทันทีและคณะกรรมการเห็นว่าบริษัทมีเหตุผลเพียงพอ ใช้แทนภาพสมมติหลังคารั่ว",
+   "sources": [
+    [
+     "SmartCompany: Fair Work rules in favour of SME that sacked employee for working on his own competing business",
+     "https://www.smartcompany.com.au/business-advice/fair-work-rules-in-favour-of-sme-that-sacked-employee-for-spending-company-time-working-on-his-own-competing-business"
+    ]
+   ]
+  },
+  "summary": "นอกเวลางานไม่ได้แปลว่าไม่ทับซ้อน ดูที่ธุรกิจ ทรัพยากร และคู่ค้าที่เกี่ยวข้อง",
+  "pov": "รับงานเสริมวันหยุด ทำได้แค่ไหน?",
+  "script": "[0:00–0:42 | Opening: งานเสริมวันหยุด]\nเพื่อนบ้าน: “รู้ว่าคุณทำงานตัดพับเหล็ก มาทำหลังคาโรงรถให้บ้านผมวันหยุดได้ไหม อีกสองหลังในซอยก็อยากทำนะ”\nพี่ช่าง (คิดในใจ): “สามหลังในซอย ก็ได้เกือบเท่าเงินเดือนแล้ว เหล็กก็สั่งเจ้าเดิมของบริษัท ได้ราคาพิเศษอีก”\nพี่ช่าง: “พี่ครับ ผมขอยืมรถกับเครื่องมือ ไปทำหลังคาโรงรถให้เพื่อนบ้านวันเสาร์ เดี๋ยววันจันทร์เอามาคืนครับ”\nหัวหน้าช่าง: “เดี๋ยวก่อน”\nผู้บรรยาย: ในออสเตรเลีย พนักงานบริษัทช่องแสงบนหลังคา เปิดธุรกิจรับงานหลังคาของตัวเอง ทับซ้อนกับนายจ้าง\nข้อความบนจอ: เรื่องจริง · ออสเตรเลีย 2558\nผู้บรรยาย: เขาโดนเลิกจ้างทันที และคณะกรรมการแรงงานเห็นว่าบริษัททำถูก งานเสริมไม่ผิด แต่ต้องไม่ทับซ้อน\nผู้บรรยาย: ทำงานเสริมงานวันหยุด ไม่ได้ใช้เวลางาน แล้วทับซ้อนตรงไหน?\n\n[0:42–1:33 | Body: นอกเวลางาน แต่ยังทับซ้อนได้]\nพี่ช่าง: “หัวหน้าให้มาถามพี่ครับ งานวันหยุดของผม ผิดตรงไหน”\nพี่ Compliance: “งานเสริมทำได้ค่ะ แต่ต้องไม่ชนกับงานบริษัท”\nพี่ Compliance: “งานโครงเหล็กก็คืองานเดียวกับที่บริษัทขาย ถึงลูกค้าจะไม่เคยติดต่อเรา ก็เท่ากับแข่งกับบริษัทค่ะ”\nพี่ Compliance: “รถกับเครื่องมือเป็นของบริษัท ห้ามเอาไปใช้ทำงานส่วนตัว ถึงยืมแล้วคืน ก็ไม่ได้ค่ะ”\nพี่ Compliance: “ราคาพิเศษจากซัพพลายเออร์ อาจได้เพราะตำแหน่งเรา แล้วพี่จะเกรงใจเขาตอนตรวจรับงานค่ะ”\nพี่ Compliance: “สรุปนะคะ หนึ่ง ไม่รับงานซ้ำกับบริษัท สอง ไม่ยืมของบริษัท สาม ไม่รับสินน้ำใจพิเศษจากซัพพลายเออร์”\nผู้บรรยาย: ไม่ซ้ำ คือไม่ขายสินค้าหรือบริการแบบเดียวกับบริษัทในกลุ่มเรา ไม่แน่ใจ ถามหัวหน้าหรือ Compliance ก่อน\nผู้บรรยาย: งานเสริมอย่างขายของออนไลน์ สอนพิเศษ หรือทำอาหารขาย ไม่ชนกับบริษัท ทำนอกเวลางานได้สบายใจ\n\n[1:33–1:45 | Conclusion: ส่งงานเข้าทางบริษัท]\nหัวหน้าช่าง: “โทรบอกเพื่อนบ้านเลย ว่าบริษัทรับงานนี้ แล้วอาทิตย์หน้า นายไปวัดหน้างานเองได้เลย”\nผู้บรรยาย: นอกเวลางาน ไม่ได้แปลว่าไม่ทับซ้อน ดูที่ธุรกิจ ทรัพยากร และคู่ค้าที่เกี่ยวข้อง\nข้อความบนจอ: นอกเวลางานไม่ได้แปลว่าไม่ทับซ้อน"
+ },
+ "2027-11-16": {
+  "title": "Supplier ไม่ได้ให้เรา แต่ให้ส่วนลดพิเศษกับครอบครัว",
+  "cast": [
+   "พี่จัดซื้อ (ญ)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "พี่จัดซื้อ",
+  "est": 92,
+  "sb": {
+   "audience": "ผู้บริหาร ฝ่ายจัดซื้อ และพนักงานที่ติดต่อกับ Supplier",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: พี่จัดซื้อ",
+   "music": "โทนตึงเครียดเบา ๆ (Suspense) จังหวะช้า-กลาง ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: ส่วนลดพิเศษสำหรับครอบครัว",
+     "scenes": [
+      {
+       "title": "ข้อเสนอรีโนเวตบ้าน",
+       "desc": "ข้อเสนอรีโนเวตบ้าน",
+       "visual": "หลังประชุม Supplier เดินคุยกับพี่จัดซื้อที่ลานจอดรถ",
+       "audio": [
+        [
+         "Supplier",
+         "“แฟนพี่รีโนเวตบ้านใช่ไหม บริษัทในเครือผมลดให้สี่สิบเปอร์เซ็นต์”"
+        ],
+        [
+         "พี่จัดซื้อ",
+         "“แฟนจ่ายเองนะ ไม่เกี่ยวกับงานใช่ไหม”"
+        ]
+       ],
+       "screen": [],
+       "fx": "~an office car park with rows of cars under a covered roof | trk | After the meeting, {sup3} walks beside {a} through the car park, chatting warmly. Then, in the same continuous shot, {a} answers carefully, clutching her folder. | footsteps, distant traffic | n:1+",
+       "time": "0:00–0:08",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "ส่วนลดซื้อรถ",
+       "desc": "ส่วนลดซื้อรถ",
+       "visual": "โชว์รูมรถ ลูกของผู้บริหารรับกุญแจรถ ใบเสนอราคามีช่อง \"ส่วนลดพิเศษ\"",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "อาทิตย์เดียวกัน ซัพพลายเออร์รายเดิมจัดส่วนลดซื้อรถให้ลูกของผู้บริหาร คนที่อนุมัติการต่อสัญญารอบนี้"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a bright car showroom with new cars on display | med | At a car showroom, {kid} receives a set of car keys while a quotation sits on the desk (blurred). | showroom ambience | g: ช่อง \"ส่วนลดพิเศษ\" | n:1+",
+       "time": "0:08–0:16",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "คิดว่าเป็นเรื่องส่วนตัว",
+       "desc": "คิดว่าเป็นเรื่องส่วนตัว",
+       "visual": "ผู้บริหารนั่งมองใบเสนอราคารถของลูก สีหน้าลังเล",
+       "audio": [
+        [
+         "ผู้บริหาร",
+         "“ดีลของลูกผม เขาจ่ายเงินเองด้วย ต้องบอกบริษัทด้วยเหรอ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "exec | cu | {exe} sits looking at his son's car quotation, hesitant. | n:1+",
+       "time": "0:16–0:20",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "ผลที่ตามมา",
+       "desc": "ผลที่ตามมา",
+       "visual": "ภาพจำลอง: โชว์รูมรถ ใบเสนอราคาส่วนลดพิเศษบนแท็บเล็ตของพนักงานขาย (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ศาลไทยเคยลงโทษอดีตผู้บริหารรัฐกับลูกสาว เพราะเงินกว่าหนึ่งจุดแปดล้านดอลลาร์เข้าบัญชีลูก ได้มาจากตำแหน่งแม่"
+        ]
+       ],
+       "screen": [],
+       "fx": "~a bright car showroom with new cars on display | ins | Close-up: a salesperson's tablet in a car showroom shows a special-discount quotation with a large red figure (screen blurred, no readable text). | showroom ambience | n:1+",
+       "time": "0:20–0:28",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "จุดตัดสินใจ",
+       "desc": "จุดตัดสินใจ",
+       "visual": "ช็อตหยุดคิด (สร้างใน Flow): กุญแจรถและใบเสนอราคารีโนเวตวางเคียงกัน · ทุกคนในภาพนิ่ง กล้องค่อย ๆ ดันเข้า ผู้บรรยายถามคำถามชวนคิด",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ประโยชน์ที่ไปถึงครอบครัว เป็นเรื่องส่วนตัวจริงเหรอ?"
+        ]
+       ],
+       "screen": [],
+       "fx": "exec | ins | Close-up: a car key and a home-renovation quotation lie side by side on a desk (text blurred), held still. | g: หยุดภาพ + วงนับถอยหลัง 3 วินาที | n:1+",
+       "time": "0:28–0:32",
+       "no": 5,
+       "fno": 5
+      }
+     ]
+    },
+    {
+     "name": "Body: ดูว่าทำไมได้ ไม่ใช่แค่ใครได้",
+     "scenes": [
+      {
+       "title": "ไม่ต้องเข้ากระเป๋าเรา",
+       "desc": "ไม่ต้องเข้ากระเป๋าเรา",
+       "visual": "พี่จัดซื้อเดินมาถามพี่ Compliance ที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่จัดซื้อ",
+         "“ให้ส่วนลดแฟน ไม่ใช่เรานะคะ”"
+        ],
+        [
+         "พี่ Compliance",
+         "“ประโยชน์ไม่ต้องเข้ากระเป๋าเราตรง ๆ ค่ะ ส่วนลดให้ครอบครัว ก็ทำให้เกรงใจได้”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {a} walks up to {c} at the coffee corner and asks her a question; {c} turns to listen with a friendly look. Then, in the same continuous shot, at the coffee corner {c} talks with {a}, tracing a loop on the counter with her finger that comes back to where it started. | n:1+",
+       "time": "0:32–0:40",
+       "no": 6,
+       "fno": 6
+      },
+      {
+       "title": "ถามสองข้อ",
+       "desc": "ถามสองข้อ",
+       "visual": "พี่ Compliance คุยกับพี่จัดซื้อที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ถามตัวเองค่ะ ถ้าเราไม่ได้อยู่ตำแหน่งนี้ ครอบครัวจะยังได้ไหม ถ้าไม่ ก็แปลว่าได้เพราะตำแหน่งเรา”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | med | {c} holds up one finger, then two, asking two questions; {a} thinks. | n:1+",
+       "time": "0:40–0:48",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "จังหวะเวลาบอกอะไร",
+       "desc": "จังหวะเวลาบอกอะไร",
+       "visual": "พี่ Compliance คุยกับพี่จัดซื้อที่มุมกาแฟ",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ยิ่งช่วงต่อสัญญาหรือประมูล คนนอกจะมองว่าเป็นการตอบแทน ไม่ว่าเราจะตั้งใจหรือเปล่าค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | ots | Over {a}'s shoulder: {c} points to two dates in the same week on a desk calendar. | n:1+",
+       "time": "0:48–0:55",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "ทำตามขั้นตอน",
+       "desc": "ทำตามขั้นตอน",
+       "visual": "มุมกาแฟ พี่ Compliance ยกแท็บเล็ตที่มีขั้นตอน 3 ข้อ (จอเบลอ) อธิบายให้พี่จัดซื้อฟัง",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "“ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง ปฏิเสธสิทธิพิเศษ สอง เปิดเผย แม้คนรับเป็นครอบครัว สาม ให้คนอื่นดูแลแทน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | {c} holds up her tablet showing three short numbered steps (screen blurred) and explains them one by one to {a}, counting on her fingers; {a} listens closely and nods. | espresso machine hum | n:1+",
+       "time": "0:55–1:03",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "ถ้าพลาดไปแล้ว",
+       "desc": "ถ้าพลาดไปแล้ว",
+       "visual": "ลานจอดรถออฟฟิศ พี่จัดซื้อยืนข้างรถคันใหม่ของครอบครัว แล้วโทรหาหัวหน้า",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ถ้าครอบครัวรับไปแล้ว บอกหัวหน้าและคอมพลายแอนซ์ตรง ๆ ยื่นแบบเปิดเผย แล้วถอยออกจากการตัดสินใจเรื่องรายนั้น"
+        ]
+       ],
+       "screen": [],
+       "fx": "~an office car park with rows of cars under a covered roof | med | {a} stands beside a shiny new family car in the office car park, looks at it for a moment, then takes out a smartphone and dials. | distant traffic | n:1+",
+       "time": "1:03–1:11",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "สัญญาณเตือน",
+       "desc": "สัญญาณเตือน",
+       "visual": "ภาพใกล้ใบเสนอราคาส่วนลดสูง ข้างปฏิทินต่อสัญญาบนโต๊ะผู้บริหาร",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สัญญาณเตือน คือราคาพิเศษผิดปกติ สิทธิที่คนทั่วไปไม่ได้ และเกิดช่วงต่อสัญญาหรือประมูล"
+        ]
+       ],
+       "screen": [],
+       "fx": "exec | ins | Close-up: a renovation quotation with a large discount beside a contract-renewal calendar on an executive desk. | n:1+",
+       "time": "1:11–1:18",
+       "no": 11,
+       "fno": 11
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: ปฏิเสธ เปิดเผย และถอยออก",
+     "scenes": [
+      {
+       "title": "ปฏิเสธอย่างสุภาพ",
+       "desc": "ปฏิเสธอย่างสุภาพ",
+       "visual": "พี่จัดซื้อโทรหา Supplier",
+       "audio": [
+        [
+         "พี่จัดซื้อ",
+         "“ขอบคุณมากนะคะ แต่ครอบครัวเราขอจ่ายราคาปกติเหมือนลูกค้าทั่วไป ช่วงนี้เรากำลังต่อสัญญากันอยู่”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {a} phones the supplier, polite but firm. | n:1+",
+       "time": "1:18–1:26",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "ปิดท้าย",
+       "desc": "ปิดท้าย",
+       "visual": "ห้องประชุมจัดซื้อ คณะกรรมการพิจารณาแฟ้มต่อสัญญาโดยผู้ไม่มีส่วนได้เสีย ข้อความสรุปบนจอ \"อย่าดูแค่ว่าใครได้รับ ให้ดูว่าทำไมจึงได้รับ ถ้าเกิดเพราะตำแหน่งของเรา ต้องเปิดเผย\" · มุกท้ายตอน: พี่จัดซื้อเรียงแฟ้มสีชมพูเข้าตู้ตามสี แล้วแจกขนมให้ทั้งโต๊ะ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "อย่าดูแค่ใครได้ ให้ดูว่าทำไมถึงได้ ถ้าได้เพราะตำแหน่งเรา ต้องเปิดเผย"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | wide | In the procurement meeting room, a committee with no conflict of interest reviews the renewal file. | n:1+",
+       "time": "1:26–1:32",
+       "no": 13,
+       "fno": 13
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "คดีอดีตผู้ว่าการ ททท. รับสินบนผ่านบัญชีบุตรสาว (ไทย, ศาลอุทธรณ์ 2562)",
+   "use": "ผู้จัดเทศกาลภาพยนตร์โอนเงินกว่า 1.8 ล้านดอลลาร์เข้าบัญชีบุตรสาวและเพื่อนของผู้มีอำนาจ ศาลลงโทษทั้งแม่และลูก ตรงกับส่วนลดที่ให้คู่สมรสและลูกของผู้อนุมัติ",
+   "sources": [
+    [
+     "มติชน: ศาลอุทธรณ์ยืนคุก 50 ปี อดีตผู้ว่าการ ททท. รับสินบน",
+     "https://www.matichon.co.th/local/news_1485804"
+    ]
+   ]
+  },
+  "summary": "อย่าดูแค่ว่าใครได้รับ ให้ดูว่าทำไมจึงได้รับ ถ้าเกิดเพราะตำแหน่งของเรา ต้องเปิดเผย",
+  "pov": "เมื่อซัพพลายเออร์ให้ส่วนลดพิเศษกับครอบครัวเรา",
+  "script": "[0:00–0:32 | Opening: ส่วนลดพิเศษสำหรับครอบครัว]\nSupplier: “แฟนพี่รีโนเวตบ้านใช่ไหม บริษัทในเครือผมลดให้สี่สิบเปอร์เซ็นต์”\nพี่จัดซื้อ: “แฟนจ่ายเองนะ ไม่เกี่ยวกับงานใช่ไหม”\nผู้บรรยาย: อาทิตย์เดียวกัน ซัพพลายเออร์รายเดิมจัดส่วนลดซื้อรถให้ลูกของผู้บริหาร คนที่อนุมัติการต่อสัญญารอบนี้\nผู้บริหาร: “ดีลของลูกผม เขาจ่ายเงินเองด้วย ต้องบอกบริษัทด้วยเหรอ”\nผู้บรรยาย: ศาลไทยเคยลงโทษอดีตผู้บริหารรัฐกับลูกสาว เพราะเงินกว่าหนึ่งจุดแปดล้านดอลลาร์เข้าบัญชีลูก ได้มาจากตำแหน่งแม่\nผู้บรรยาย: ประโยชน์ที่ไปถึงครอบครัว เป็นเรื่องส่วนตัวจริงเหรอ?\n\n[0:32–1:18 | Body: ดูว่าทำไมได้ ไม่ใช่แค่ใครได้]\nพี่จัดซื้อ: “ให้ส่วนลดแฟน ไม่ใช่เรานะคะ”\nพี่ Compliance: “ประโยชน์ไม่ต้องเข้ากระเป๋าเราตรง ๆ ค่ะ ส่วนลดให้ครอบครัว ก็ทำให้เกรงใจได้”\nพี่ Compliance: “ถามตัวเองค่ะ ถ้าเราไม่ได้อยู่ตำแหน่งนี้ ครอบครัวจะยังได้ไหม ถ้าไม่ ก็แปลว่าได้เพราะตำแหน่งเรา”\nพี่ Compliance: “ยิ่งช่วงต่อสัญญาหรือประมูล คนนอกจะมองว่าเป็นการตอบแทน ไม่ว่าเราจะตั้งใจหรือเปล่าค่ะ”\nพี่ Compliance: “ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง ปฏิเสธสิทธิพิเศษ สอง เปิดเผย แม้คนรับเป็นครอบครัว สาม ให้คนอื่นดูแลแทน”\nผู้บรรยาย: ถ้าครอบครัวรับไปแล้ว บอกหัวหน้าและคอมพลายแอนซ์ตรง ๆ ยื่นแบบเปิดเผย แล้วถอยออกจากการตัดสินใจเรื่องรายนั้น\nผู้บรรยาย: สัญญาณเตือน คือราคาพิเศษผิดปกติ สิทธิที่คนทั่วไปไม่ได้ และเกิดช่วงต่อสัญญาหรือประมูล\n\n[1:18–1:32 | Conclusion: ปฏิเสธ เปิดเผย และถอยออก]\nพี่จัดซื้อ: “ขอบคุณมากนะคะ แต่ครอบครัวเราขอจ่ายราคาปกติเหมือนลูกค้าทั่วไป ช่วงนี้เรากำลังต่อสัญญากันอยู่”\nผู้บรรยาย: อย่าดูแค่ใครได้ ให้ดูว่าทำไมถึงได้ ถ้าได้เพราะตำแหน่งเรา ต้องเปิดเผย"
+ },
+ "2028-01-04": {
+  "title": "ลูกค้าอีเมลมาขอคืนเงินที่โอนเกิน เข้าบัญชีใหม่ — โอนได้ไหม?",
+  "cast": [
+   "พี่บัญชี (ญ)",
+   "น้องดิจิทัล (ญ)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "พี่บัญชี",
+  "est": 120,
+  "sb": {
+   "audience": "พนักงานทุกระดับที่ใช้ Email และระบบของบริษัท",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: พี่บัญชี",
+   "music": "โทนตึงเครียดเบา ๆ (Suspense) จังหวะช้า-กลาง ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: เงินปริศนาในวันปิดงบ",
+     "scenes": [
+      {
+       "title": "เงินสองแสนที่ไม่รู้ที่มา",
+       "desc": "เงินสองแสนที่ไม่รู้ที่มา",
+       "visual": "วันปิดงบ 16:52 แดดบ่ายลอดมู่ลี่ พี่บัญชีนั่งหน้าจอ รายการเดินบัญชีมียอดเงินเข้า 200,000 บาทไฮไลต์เหลือง ชื่อผู้โอนเป็นบริษัทต่างประเทศ เลื่อนดูรายชื่อลูกค้าในอีกจอก็หาไม่เจอ นาฬิกาผนังด้านหลัง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "บ่ายวันปิดงบ พี่อรเจอเงินสองแสนโอนเข้ามาจากต่างประเทศ ไม่ตรงกับลูกค้ารายไหนเลย"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | Month-end close at 4:52 pm: {a}, reading glasses on, sits at her desk; on her monitor a bank statement shows one incoming transfer highlighted in yellow (screen blurred, no readable text); she leans in, frowns, then scrolls through a customer list on a second monitor looking for the payer's name, finding nothing; a round wall clock behind her shows 4:52. Mouths stay closed. Lighting: late-afternoon daylight coming in from the side through half-closed blinds, soft slanted shadows on the desk. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | keyboard tapping, distant office chatter | n:1+",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "อีเมลที่มาถูกจังหวะ",
+       "desc": "อีเมลที่มาถูกจังหวะ",
+       "visual": "พี่บัญชีนั่งหน้าจอ อีเมลฉบับใหม่เด้งขึ้นมา เธออ่านเงียบ ๆ",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ไม่ถึงห้านาที ก็มีข้อความเข้ามา ขอให้จัดการเรื่องเงินก้อนนี้ภายในวันนี้"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "📧 อีเมลจาก \"ลูกค้า\" · ขอให้คืนเงินที่โอนเกิน เข้าบัญชีใหม่ ภายในวันนี้"
+        ]
+       ],
+       "fx": "office | med | {a} sits at her desk facing her monitor, which is angled so we see both her face and the screen: a new message has just appeared on her screen (screen blurred, no readable text); she reads it silently, lips closed, eyebrows rising a little. Mouths stay closed. Lighting: late-afternoon daylight coming in from the side through half-closed blinds, soft slanted shadows on the desk. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | notification ping | n:1+",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "มาทันพอดี",
+       "desc": "มาทันพอดี",
+       "visual": "พี่บัญชีเหลือบมองนาฬิกา แล้วยิ้มโล่ง มือเลื่อนเมาส์จะตอบอีเมล",
+       "audio": [
+        [
+         "พี่บัญชี (คิดในใจ)",
+         "มาทันพอดีเลย จัดการให้จบ ๆ งบจะได้ปิดทัน"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | med | {a} glances up at the wall clock, then back at her monitor (screen blurred) with a small relieved smile, her hand resting on the mouse. Lighting: late-afternoon daylight coming in from the side through half-closed blinds, soft slanted shadows on the desk. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | clock ticking, soft office hum | n:1+",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "ชื่อคนส่งแปลก ๆ",
+       "desc": "ชื่อคนส่งแปลก ๆ",
+       "visual": "พี่บัญชีถอดแว่นปล่อยห้อยสาย หยิบแท็บเล็ตที่เปิดใบแจ้งหนี้ ถือเทียบกับจอ ชี้ย่อหน้าในอีเมลที่ขอให้คืนเข้าบัญชีใหม่ น้องดิจิทัลยืนข้าง ๆ สีหน้าลังเล",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "น้องเบลเดินมาเห็นพอดี ทักว่าข้อความนี้แปลก ๆ ไม่เหมือนลูกค้าที่เคยคุย"
+        ],
+        [
+         "พี่บัญชี",
+         "เหรอ… แต่ยอดตรงเป๊ะเลยนะ"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "ชื่อผู้ส่งสะกดเกิน 1 ตัว · ไม่ใช่อีเมลลูกค้าจริง"
+        ]
+       ],
+       "fx": "office | two | {n} stands silently beside {a}'s desk at a normal, polite workplace distance and points toward the monitor (screen blurred), unsure; {a} puts her reading glasses back on, looks at the screen again, then glances at the tablet in her hand (screen blurred), puzzled. Lighting: late-afternoon daylight coming in from the side through half-closed blinds, soft slanted shadows on the desk. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | soft office hum | n:1+",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "เคยเกิดขึ้นจริง",
+       "desc": "เคยเกิดขึ้นจริง",
+       "visual": "ภาพข่าวจำลอง: ห้องเช่าโล่งในอาคารพาณิชย์ชานกรุงเทพฯ มือคนร้าย (ไม่เห็นหน้า) กำลังพิมพ์อีเมลปลอมให้เหมือนคู่ค้า ขอให้โอนเข้าบัญชีใหม่ ข้างโน้ตบุ๊กมีมือถือเปิดแอปธนาคาร ยอดเงินเข้าก้อนใหญ่ (จอเบลอ ไม่มีชื่อจริง ไม่มีตรา)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "เคสจริงปีก่อน บริษัทญี่ปุ่นเสียเงินกว่าสองร้อยล้านบาท เพราะข้อความปลอมฉบับเดียว"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "เรื่องจริง 2568 · อีเมลปลอมหลอกโอน 228 ล้านบาท ผ่านบัญชีในไทย"
+        ]
+       ],
+       "fx": "~a small, bare rented shophouse office on the outskirts of Bangkok, almost empty: one desk with a laptop and a phone, a roller shutter half down at the front | ins | Documentary-style reconstruction, nobody's face ever shown, only hands and objects in frame: anonymous hands type on the laptop, composing an email made to look exactly like a trading partner's message, with a company signature block and a request to pay into a new bank account (screen blurred, no readable text); beside the laptop a phone lights up with a banking app showing a very large incoming transfer (screen blurred, no readable numbers). Lighting: dim, flat daylight through the half-open shutter, plain and documentary-like. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | keyboard typing, a phone notification, quiet room hum | n:1+",
+       "no": 5,
+       "fno": 5
+      },
+      {
+       "title": "หยุดคิด",
+       "desc": "หยุดคิด",
+       "visual": "ช็อตหยุดคิด: จอพี่บัญชี อีเมลลูกค้าอยู่ซ้าย หน้าโอนเงินออนไลน์ที่กรอกเลขบัญชีใหม่ไว้แล้วอยู่ขวา (จอเบลอ) แดดบ่ายหายไปจากโต๊ะแล้ว",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ถ้าเป็นคุณ จะทำตามข้อความนี้เลยไหม?"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of {a}'s monitor, her hand resting on the mouse at the bottom of the frame and her face out of frame: the customer email on the left and an online bank transfer form already filled in on the right, the cursor resting on the confirm button (all screens blurred). The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. Lighting: the sun has dropped behind the building across the street; soft even daylight from the windows, the blinds' shadows gone from the desk. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | quiet room, a soft clock tick | n:1+",
+       "no": 6,
+       "fno": 6
+      }
+     ]
+    },
+    {
+     "name": "Body: เงินใคร ทำไมต้องผ่านเรา",
+     "scenes": [
+      {
+       "title": "ไม่แน่ใจ ทำยังไงดี",
+       "desc": "ไม่แน่ใจ ทำยังไงดี",
+       "visual": "17:20 มุมกาแฟ แสงข้างนอกเริ่มหมด พี่บัญชีถือแก้วชา เดินมาถามพี่ Compliance ที่กำลังชงกาแฟ",
+       "audio": [
+        [
+         "พี่บัญชี",
+         "นุ่น เงินก้อนนี้พี่ไม่แน่ใจเลย จะปิดงบวันนี้ซะด้วย ทำยังไงดี"
+        ]
+       ],
+       "screen": [],
+       "fx": "coffee | two | 5:20 pm: {a}, holding a mug of tea, has just stopped in front of {c} by the espresso machine and asks her, frustrated and unsure, with one small open-hand gesture; {c} turns fully toward her from the machine and listens, her hands resting on the counter. Lighting: late daylight fading outside the window, ceiling lights on, a pendant lamp over the counter. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | espresso machine hum | n:1+",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "ตรวจให้ชัดก่อน",
+       "desc": "ตรวจให้ชัดก่อน",
+       "visual": "พี่ Compliance หยิบแท็บเล็ต ใช้ปากกาสไตลัสวาดสามกล่องกับลูกศร: เงินโกงจากคนอื่น → บัญชีบริษัทเรา → บัญชีใหม่ของคนร้าย แล้วจิ้มกล่องกลาง (จอเบลอ)",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "เข้าใจเลยพี่ อยากให้จบไว ๆ แต่เงินที่ไม่รู้ที่มา เรายังไม่ต้องรีบนะคะ ตรวจให้ชัดก่อนดีกว่า"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "เงินไม่รู้ที่มา + เร่งให้โอนต่อ = อาจเป็นการฟอกเงิน · บริษัทกลายเป็นทางผ่าน"
+        ]
+       ],
+       "fx": "coffee | two | At the high table, {a}'s mug of tea set down beside her, {c} holds her tablet so {a} can see it and, with a stylus, quickly sketches three boxes linked by arrows on the screen (screen blurred, no readable text), then taps the middle box as she explains to {a}; {a} leans in over the table, slowly realising. Lighting: dusk outside the window, ceiling lights on, a pendant lamp over the counter. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | soft stylus taps on glass | n:1+",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "ไม่ยากค่ะพี่",
+       "desc": "ไม่ยากค่ะพี่",
+       "visual": "พี่ Compliance เปิดสามขั้นตอนต่อจากภาพสามกล่องบนแท็บเล็ต (จอเบลอ) นับนิ้วทีละข้อ พี่บัญชีหยิบมือถือถ่ายรูปหน้าจอเก็บไว้",
+       "audio": [
+        [
+         "พี่ Compliance",
+         "ไม่ยากค่ะพี่ พักยอดไว้ก่อน โทรหาลูกค้าจากเบอร์ในระบบ แล้วบอกหัวหน้า"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "1 พักยอดไว้ · 2 โทรเบอร์ลูกค้าในระบบ (ไม่ใช่เบอร์ในอีเมล) · 3 บอกหัวหน้า"
+        ]
+       ],
+       "fx": "coffee | two | {c} holds up her tablet, now showing three short numbered steps under the three-box sketch (screen blurred), and counts them off on her fingers as she tells {a}; {a}, her phone already in hand, listens closely and nods once; near the end she raises the phone and takes a photo of the tablet screen. Lighting: dusk outside the window, ceiling lights on, a pendant lamp over the counter. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | espresso machine hum | n:1+",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "ลูกค้าไม่ได้โอนมา",
+       "desc": "ลูกค้าไม่ได้โอนมา",
+       "visual": "17:40 พี่บัญชีเพิ่งโทรหาลูกค้าจากเบอร์ในระบบเสร็จ ค่อย ๆ วางหูโทรศัพท์ลง สีหน้าเคร่ง แล้วหันไปบอกน้องดิจิทัลที่นั่งเก้าอี้รออยู่ข้าง ๆ",
+       "audio": [
+        [
+         "พี่บัญชี",
+         "ลูกค้าบอกไม่ได้โอนมาเลย ข้อความนั้นก็ไม่ใช่ของเขา"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | two | 5:40 pm at her desk: {a} has just finished the call to the customer's number from the company system; at the start of the clip she slowly sets the desk phone receiver down, her face grave, and turns to tell {n}, who sits on an office chair pulled up beside her desk, listening, her expression darkening. Mouth of {n} stays closed. Lighting: evening, office ceiling lights on, a desk lamp on, the building across the street lit up outside the window. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | receiver set down, soft office hum | n:1+",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "ไม่ต้องอาย",
+       "desc": "ไม่ต้องอาย",
+       "visual": "ห้องไอที เจ้าหน้าที่ไอทีค้นระบบอีเมล พบอีเมลฉบับเดียวกันในกล่องของพนักงานอีกสามคน แล้วบล็อกผู้ส่งทั้งบริษัท (จอเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ไอทีเจอข้อความแบบเดียวกันในกล่องของอีกสามคน ใครเผลอเปิดไปแล้ว บอกไอทีได้เลย ไม่ต้องอาย"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "อีเมลเดียวกันส่งถึงอีก 3 คน · เผลอเปิดหรือกดไปแล้ว แจ้งไอทีทันที"
+        ]
+       ],
+       "fx": "~an IT helpdesk room with several monitors, blinds closed | med | {hd} reads the forwarded email, searches the mail system and finds the same message in three other inboxes, then blocks the sender's domain for the whole company (screens blurred, no readable text). Mouths stay closed. Lighting: blinds closed, ceiling lights on, the monitors lighting the officer's face softly. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | headset beep, fast typing | n:1+",
+       "no": 11,
+       "fno": 11
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: พักเงินไว้ แล้วเปลี่ยนนิสัยการทำงาน",
+     "scenes": [
+      {
+       "title": "ขอบคุณมากครับพี่อร",
+       "desc": "ขอบคุณมากครับพี่อร",
+       "visual": "18:30 หัวหน้าเพิ่งคุยกับธนาคารเสร็จ ยืนข้างโต๊ะพี่บัญชี ถือแท็บเล็ตที่เปิดอีเมลซึ่งวงสีแดงไว้ บอกพี่บัญชีกับน้องดิจิทัลว่าต้องทำอะไร พี่บัญชีพยักหน้าแล้วจดลงแท็บเล็ต น้องดิจิทัลพยักหน้าอยู่ข้าง ๆ",
+       "audio": [
+        [
+         "หัวหน้า",
+         "ขอบคุณมากครับพี่อร พักไว้ก่อนนะครับ ผมแจ้งธนาคารแล้ว เขาจะดูแลต่อเอง"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "ธนาคารตรวจที่มา แล้วคืนเข้าบัญชีต้นทาง · ไม่คืนเข้าบัญชีใหม่ตามอีเมล"
+        ]
+       ],
+       "fx": "office | full | 6:30 pm, all three faces clear in the tall frame: {a} seated at her desk in front, {n} standing just behind her shoulder, and {h}, who has just finished his call with the bank, stands by {a}'s desk holding a tablet that shows the email with the three red circles (screen blurred) and thanks {a} warmly and tells her calmly what happens next; {a} smiles, relieved, and nods once; {n} smiles beside her. Warm moment. Lighting: night, only the ceiling lights above this desk area are on, city lights outside the window. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | soft office ambience | n:1+",
+       "no": 12,
+       "fno": 12
+      },
+      {
+       "title": "สรุป",
+       "desc": "สรุป",
+       "visual": "เช้าวันรุ่งขึ้น ภาพกลาง ๆ ไม่มีคน: ขอบจอพี่บัญชีมีโพสต์อิท 'ชี้ก่อนคลิก' กับ 'โทรก่อนโอน' แปะคู่กัน แก้วกาแฟข้างคีย์บอร์ด ออฟฟิศยามเช้ายังว่าง เบลออยู่ด้านหลัง (ตัดต่อ: การ์ดสรุป)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "เงินแปลก ๆ เข้ามา แล้วมีคนเร่งให้รีบจัดการ แค่หยุดถามก่อน ก็ช่วยบริษัทไว้ได้แล้ว"
+        ]
+       ],
+       "screen": [
+        [
+         "ข้อความบนจอ",
+         "สัญญาณเตือน: เงินไม่รู้ที่มา · มีคนเร่ง · ขอให้โอนต่อ → หยุด · ถาม · บอกหัวหน้า"
+        ]
+       ],
+       "fx": "office | ins | The next morning, nobody anywhere in frame: close-up of the edge of a desk monitor with two yellow sticky notes stuck side by side (short handwritten notes, no readable text), a cup of coffee beside the keyboard, the empty open-plan office softly out of focus behind, sunlight just reaching the desks. The camera pushes in very slowly. Lighting: bright, soft morning daylight from the windows. Keep the series colour look; show the time of day only through the direction and softness of the light and the view outside. | soft morning office ambience | g: โพสต์อิท \"ชี้ก่อนคลิก\" + \"โทรก่อนโอน\" · การ์ดสรุปซ้อนบนภาพ | n:1+",
+       "no": 13,
+       "fno": 13
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "บริษัทญี่ปุ่นถูกหลอกโอน 228 ล้านบาท ผ่านอีเมลปลอมแอบอ้างคู่ค้า เข้าบัญชีบริษัทชื่อคล้ายกันในไทย (ไทย 2568)",
+   "use": "คนร้ายปลอมอีเมลให้เหมือนคู่ค้าในเกาหลีใต้ ส่งใบแจ้งหนี้อ้างว่าเปลี่ยนบัญชี ให้บริษัทญี่ปุ่นโอนเงินเข้าบัญชีบริษัทที่ตั้งชื่อเหมือนคู่ค้าในไทย ซึ่งไม่ได้ทำธุรกิจจริง ใช้ไทยเป็นฐานถอนและฟอกเงิน ธนาคารเห็นธุรกรรมผิดปกติ ตำรวจไซเบอร์อายัดคืนได้ 215 ล้านบาท ตรงกับอีเมลขอโอนคืนเข้าบัญชีใหม่ที่พี่บัญชีได้",
+   "sources": [
+    [
+     "มติชน: จับแก๊งแอฟริกัน แฮกอีเมล์คู่ค้า ส่งใบแจ้งหนี้ลวงบริษัทจ่าย 228 ล้าน ผ่านบัญชีในไทยฟอกเงิน",
+     "https://www.matichon.co.th/local/crime/news_5175406"
+    ],
+    [
+     "LINE TODAY: อายัดทัน! คืนเงิน บ.ดังญี่ปุ่น ถูกแฮกอีเมลหลอกโอน 228 ล้าน",
+     "https://today.line.me/th/v3/article/60lQGzX"
+    ]
+   ]
+  },
+  "summary": "เงินแปลก ๆ เข้ามา แล้วมีคนเร่งให้รีบจัดการ แค่หยุดถามก่อน ก็ช่วยบริษัทไว้ได้แล้ว",
+  "pov": "เงินเข้ามาแปลก ๆ หยุดถามก่อน",
+  "yt1": "สองแสนนี้ของใคร? 🤔",
+  "script": "[0:00–0:47 | Opening: เงินปริศนาในวันปิดงบ]\nผู้บรรยาย: วันปิดงบ ยอดยังกระทบไม่ลง เพราะมีเงินสองแสนโอนมาจากบัญชีต่างประเทศ ชื่อไม่ตรงกับลูกค้ารายไหนเลย\nพี่บัญชี (คิดในใจ): “อ๋อ ยอดสองแสนนี่เอง ลูกค้าประจำอีเมลมาบอกว่าชำระซ้ำ ขอให้เราคืนส่วนเกินภายในวันนี้”\nน้องดิจิทัล: “พี่คะ ชื่อผู้ส่งสะกดเกินมาหนึ่งตัว ไม่ใช่อีเมลลูกค้าจริง ลิงก์ในเมลก็พาไปเว็บอื่น อย่าเพิ่งกดนะคะ”\nพี่บัญชี: “แต่ยอดเข้ามาจริงนะ เลขใบแจ้งหนี้ก็ตรงทุกตัว เขาบอกบัญชีเดิมปิดไปแล้ว ขอให้คืนเข้าบัญชีใหม่”\nผู้บรรยาย: ปีก่อน คนร้ายปลอมอีเมลคู่ค้า หลอกบริษัทญี่ปุ่นโอนเงินกว่าสองร้อยล้าน เข้าบัญชีบริษัทชื่อคล้ายกันในไทย\nข้อความบนจอ: เรื่องจริง · ไทย–ญี่ปุ่น 2568\nผู้บรรยาย: อีเมลดูจริงทุกอย่าง แต่ชื่อผู้ส่งผิดไปตัวเดียว ลูกค้าก็รออยู่ ถ้าเป็นคุณ จะคืนเงินตามอีเมลนี้ไหม?\n\n[0:47–1:39 | Body: เงินใคร ทำไมต้องผ่านเรา]\nพี่บัญชี: “พี่คะ ยอดสองแสนนั้นไม่ใช่ของเราอยู่แล้ว คืนเขาไปเลย งบก็ปิดทันวันนี้ ไม่น่ามีปัญหานะคะ”\nพี่ Compliance: “เงินไม่รู้ที่มา อาจมีคนตั้งใจพักไว้ที่เรา ถ้ารีบคืนเข้าบัญชีอื่น เราก็กลายเป็นทางผ่านค่ะ”\nพี่ Compliance: “ใจเย็น ๆ ทำทีละข้อนะคะ หนึ่ง อย่ากดลิงก์ ส่งไอทีตรวจ สอง โทรหาลูกค้าจากเบอร์ในระบบ สาม แจ้งหัวหน้า”\nน้องดิจิทัล: “พี่คะ อย่าโทรเบอร์ท้ายอีเมลนะคะ ยังไม่รู้ว่าเบอร์ใคร ใช้เบอร์ลูกค้าในระบบเราดีกว่าค่ะ”\nพี่บัญชี: “ลูกค้าบอกไม่ได้ส่งเงินมา เมลนั้นไม่ใช่ของเขา ระบบอีเมลเขามีปัญหาเมื่ออาทิตย์ก่อน”\nผู้บรรยาย: ไอทีเจออีเมลฉบับเดียวกันในกล่องของอีกสามคน ใครเผลอกดไปแล้ว ไม่ต้องอาย รีบบอกไอทีนะ\nผู้บรรยาย: ยอดเข้ามาแบบไม่รู้ที่มา แล้วมีคนเร่งให้คืนเข้าบัญชีอื่นภายในวันนี้ เจอแบบนี้ ถามก่อนทุกครั้ง\n\n[1:39–1:55 | Conclusion: พักเงินไว้ แล้วเปลี่ยนนิสัยการทำงาน]\nหัวหน้า: “พักยอดสองแสนไว้ก่อนนะ ยังไม่ต้องคืนใคร ผมแจ้งธนาคารแล้ว เขาจะตรวจสอบ แล้วคืนให้บัญชีต้นทางเอง”\nผู้บรรยาย: เงินทุกบาทที่ผ่านบัญชีเรา โปร่งใสเพราะทุกคนช่วยกันดู สะดุดใจเมื่อไหร่ ถามก่อน เราคือด่านแรกที่หยุดการฟอกเงิน\nข้อความบนจอ: เงินทุกบาทโปร่งใส เพราะเราช่วยกันดู",
+  "ytnote": "ตอนนี้พูดถึงสัญญาณเตือนของการฟอกเงิน: เงินเข้ามาแบบไม่รู้ที่มา แล้วมีคนเร่งให้โอนต่อเข้าบัญชีอื่น บริษัทอาจกลายเป็นทางผ่านโดยไม่รู้ตัว (คู่มือจรรยาบรรณ: ไม่โอนเงินไปบัญชีที่ไม่รู้จัก และแจ้งหัวหน้าทันทีเมื่อพบธุรกรรมผิดปกติ)"
+ },
+ "2028-02-01": {
+  "title": "สัญญาผ่านฝ่ายกฎหมายแล้ว คนทำงานยังต้องอ่านเองอีกไหม?",
+  "cast": [
+   "น้องวิศวกร (ญ)",
+   "หัวหน้า (ช)",
+   "พี่ Compliance (ญ)"
+  ],
+  "lead": "น้องวิศวกร",
+  "est": 97,
+  "sb": {
+   "audience": "วิศวกร ทีมออกแบบ และผู้ที่แชร์ไฟล์ให้บุคคลภายนอก",
+   "theme": "ละครซีรีส์ \"ชั้น 12\" · ตัวเอกตอนนี้: น้องวิศวกร",
+   "music": "โทนตึงเครียดเบา ๆ (Suspense) จังหวะช้า-กลาง ตลอดช่วงสถานการณ์ · เงียบ 3 วินาทีช่วง \"หยุดคิด\" · ช่วงสัญญาณเตือนเพิ่มเสียงเบสต่ำเบา ๆ · ปิดท้ายเปลี่ยนเป็นโทนสว่าง มั่นใจ และเสียงโลโก้สั้นของซีรีส์",
+   "parts": [
+    {
+     "name": "Opening: ส่งงานไม่ผ่าน",
+     "scenes": [
+      {
+       "title": "วันส่งมอบงาน",
+       "desc": "วันส่งมอบงาน",
+       "visual": "เช้าวันศุกร์ หลังคาโรงงานลูกค้าเต็มไปด้วยแผงโซลาร์ วิศวกรลูกค้าถือคลิปบอร์ดเดินตรวจแถวอินเวอร์เตอร์ เบลกับพี่ต้นใส่หมวกนิรภัยเดินตาม",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "วันส่งมอบงานโซลาร์บนหลังคาโรงงานลูกค้า แผงครบ ไฟเดิน เหลือแค่ลายเซ็นรับงาน"
+        ]
+       ],
+       "screen": [],
+       "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | wide | Friday morning, bright tropical daylight on a food factory rooftop covered with long rows of solar panels, a row of wall-mounted grey inverters beside the stair door: {cli}, holding a clipboard, walks slowly along the row of inverters checking each one; {n} and {h}, in white helmets and high-visibility vests, follow a step behind, relaxed and confident. Everyone keeps their mouths closed. | wind on the rooftop, distant factory hum | n:1+",
+       "time": "0:00–0:06",
+       "no": 1,
+       "fno": 1
+      },
+      {
+       "title": "ยี่ห้อไม่ตรง",
+       "desc": "ยี่ห้อไม่ตรง",
+       "visual": "วิศวกรลูกค้าหยุดที่อินเวอร์เตอร์ ชี้ป้ายยี่ห้อ (เบลอ) หันมาบอกพี่ต้นกับเบล",
+       "audio": [
+        [
+         "วิศวกรลูกค้า",
+         "“อินเวอร์เตอร์ยี่ห้อนี้ไม่ตรงกับสัญญานะครับ ยังรับมอบงานไม่ได้”"
+        ]
+       ],
+       "screen": [],
+       "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | two | Friday morning, bright tropical daylight on a food factory rooftop covered with long rows of solar panels, a row of wall-mounted grey inverters beside the stair door: {cli} stops at an inverter, taps its nameplate (blurred, no readable text) with his pen and turns to {h}, polite but firm, not smiling; {h} stops short, serious. | wind on the rooftop | n:1+",
+       "time": "0:06–0:11",
+       "no": 2,
+       "fno": 2
+      },
+      {
+       "title": "สเปกเท่ากัน",
+       "desc": "สเปกเท่ากัน",
+       "visual": "เบลรีบอธิบาย พี่ต้นขมวดคิ้ว",
+       "audio": [
+        [
+         "น้องวิศวกร",
+         "“แต่สเปกเท่ากันทุกอย่าง ถูกกว่าแปดแสน ของมาเร็วกว่าด้วยค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | two | Friday morning, bright tropical daylight on a food factory rooftop covered with long rows of solar panels, a row of wall-mounted grey inverters beside the stair door: {n} steps forward and explains quickly, a little defensive, gesturing at the inverters; {h} beside her frowns, looking from the inverter to {cli} off-frame. | wind on the rooftop | n:1+",
+       "time": "0:11–0:16",
+       "no": 3,
+       "fno": 3
+      },
+      {
+       "title": "เคยเกิดขึ้นจริง",
+       "desc": "เคยเกิดขึ้นจริง",
+       "visual": "(ภาพจำลอง) ฟาร์มกังหันลมกลางทะเล ฐานสีเหลืองหลายสิบต้น วิศวกรในชุดกันน้ำบนเรือมองขึ้นไปที่ฐานที่ทรุดลง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ฟาร์มกังหันลมกลางทะเลที่อังกฤษ ผู้รับเหมาออกแบบฐานตามมาตรฐานสากลทุกข้อ แต่สร้างเสร็จไม่นาน ฐานก็เริ่มทรุด"
+        ]
+       ],
+       "screen": [],
+       "fx": "~an offshore wind farm in a grey northern sea, rows of white wind turbines on yellow transition-piece foundations rising from the water | wide | Documentary-style reconstruction: a slow aerial drift over dozens of offshore wind turbines; then closer on one yellow foundation where a thin gap shows the joint has slipped down a little; two engineers in orange survival suits on a small crew boat look up at it, serious and concerned. Nobody speaks; mouths stay closed. | wind, waves, distant boat engine | n:1+",
+       "time": "0:16–0:24",
+       "no": 4,
+       "fno": 4
+      },
+      {
+       "title": "สัญญาเขียนไว้แบบนั้น",
+       "desc": "สัญญาเขียนไว้แบบนั้น",
+       "visual": "(ภาพจำลอง) เรือซ่อมจอดข้างฐานกังหัน ช่างติดตั้งอุปกรณ์ยึดฐานใหม่ ตัดภาพเอกสารสัญญาเน้นข้อความ 20 years",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "มาตรฐานนั้นคำนวณพลาด แต่แนบท้ายสัญญาเขียนว่าฐานต้องอยู่ได้ยี่สิบปี ศาลจึงให้ผู้รับเหมาจ่ายราวพันล้านบาท"
+        ]
+       ],
+       "screen": [],
+       "fx": "~an offshore wind farm in a grey northern sea, rows of white wind turbines on yellow transition-piece foundations rising from the water | med | Documentary-style reconstruction: a large repair vessel with a crane is moored beside a yellow turbine foundation; workers in orange survival suits and helmets fit heavy steel brackets around the joint, serious and focused. Nobody speaks; mouths stay closed. | crane motor, waves, clanking steel | n:1+",
+       "time": "0:24–0:33",
+       "no": 5,
+       "fno": 5
+      },
+      {
+       "title": "ผิดตรงไหน",
+       "desc": "ผิดตรงไหน",
+       "visual": "ช็อตหยุดคิด แถวอินเวอร์เตอร์บนหลังคา ป้ายยี่ห้อ (เบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ของดีเท่ากัน แถมประหยัดให้บริษัท แล้วผิดตรงไหน?"
+        ]
+       ],
+       "screen": [],
+       "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | ins | Friday morning, bright tropical daylight on a food factory rooftop covered with long rows of solar panels, a row of wall-mounted grey inverters beside the stair door: close-up of the row of grey wall-mounted inverters, their brand nameplates blurred (no readable text); nobody in frame. The moment holds like a pause for thought: everything stays almost perfectly still, and the camera pushes in very slowly. | quiet wind, a soft clock tick | n:1+",
+       "time": "0:33–0:37",
+       "no": 6,
+       "fno": 6
+      }
+     ]
+    },
+    {
+     "name": "Body: คำตอบอยู่ในสัญญา",
+     "scenes": [
+      {
+       "title": "เอกสารแนบท้าย",
+       "desc": "เอกสารแนบท้าย",
+       "visual": "ห้องประชุมกระจก พี่กฎหมายหันแท็บเล็ตที่เปิดสัญญา ชี้หน้าเอกสารแนบท้าย เบล พี่มายด์นั่ง พี่ต้นยืนฟัง",
+       "audio": [
+        [
+         "พี่กฎหมาย",
+         "“เอกสารแนบท้ายระบุยี่ห้อที่ลูกค้ายอมรับ จะเปลี่ยน ต้องได้อนุมัติเป็นหนังสือก่อนค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | med | Tuesday afternoon, soft daylight in the glass meeting room: [blocking exactly as in the start image: {leg} standing at the left end of the glass meeting-room table with a tablet showing the contract, {n} seated in the middle with her laptop, {s} seated on the right, {h} standing on the right] {leg} turns her tablet around to face the others and points to a table on the contract's annex page on screen (blurred, no readable text), calm and clear; {n}, {s} and {h} lean in to look, serious. | air-conditioner hum, paper rustle | n:1+",
+       "time": "0:37–0:43",
+       "no": 7,
+       "fno": 7
+      },
+      {
+       "title": "ไม่เคยเห็นสัญญา",
+       "desc": "ไม่เคยเห็นสัญญา",
+       "visual": "เบลหันไปหาพี่มายด์ พี่มายด์ยอมรับ",
+       "audio": [
+        [
+         "น้องวิศวกร",
+         "“หนูไม่เคยเห็นสัญญาเลยค่ะ เห็นแต่ใบเสนอราคา”"
+        ],
+        [
+         "พี่เซลส์",
+         "“พี่ก็นึกว่าทีมโครงการรู้แล้ว”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | two | Tuesday afternoon, soft daylight in the glass meeting room: {n} seated on the left and {s} seated on the right at the glass meeting-room table; {n} turns to {s} and says it quietly, surprised; {s} answers, a little embarrassed, hand on her chest. | air-conditioner hum | n:1+",
+       "time": "0:43–0:49",
+       "no": 8,
+       "fno": 8
+      },
+      {
+       "title": "กฎหมายดูแล้วนี่",
+       "desc": "กฎหมายดูแล้วนี่",
+       "visual": "พี่ต้นถามพี่กฎหมาย พี่กฎหมายตอบชัด ชี้ไปที่เบลกับพี่ต้น",
+       "audio": [
+        [
+         "หัวหน้า",
+         "“ฝ่ายกฎหมายดูสัญญาแล้วไม่ใช่เหรอ”"
+        ],
+        [
+         "พี่กฎหมาย",
+         "“ดูค่ะ แต่คนสั่งของกับคนติดตั้ง ต้องรู้ว่าใช้ยี่ห้อไหน”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | med | Tuesday afternoon, soft daylight in the glass meeting room: [blocking exactly as in the start image: {leg} standing at the left end of the glass meeting-room table with a tablet showing the contract, {n} seated in the middle with her laptop, {s} seated on the right, {h} standing on the right] {h} folds his arms and asks {leg}, puzzled rather than angry; {leg} lowers the tablet and answers calmly, with an open hand toward {n} and then {h}; {n} and {h} exchange a look as it sinks in. | air-conditioner hum | n:1+",
+       "time": "0:49–0:56",
+       "no": 9,
+       "fno": 9
+      },
+      {
+       "title": "สามข้อ",
+       "desc": "สามข้อ",
+       "visual": "พี่กฎหมายนับนิ้วทีละข้อ เบลพิมพ์จดในแล็ปท็อป",
+       "audio": [
+        [
+         "พี่กฎหมาย",
+         "“หนึ่ง ขอสัญญามาอ่านส่วนที่เป็นงานเรา สอง จดเงื่อนไขที่ต้องทำ สาม สงสัยข้อไหน ถามก่อนลงมือค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | med | Tuesday afternoon, soft daylight in the glass meeting room: [blocking exactly as in the start image: {leg} standing at the left end of the glass meeting-room table with a tablet showing the contract, {n} seated in the middle with her laptop, {s} seated on the right, {h} standing on the right] {leg} counts the three points on her fingers, one by one; {n} types them into her laptop; {s} and {h} listen. | air-conditioner hum, soft keyboard clicks | n:1+",
+       "time": "0:56–1:04",
+       "no": 10,
+       "fno": 10
+      },
+      {
+       "title": "ถ้าพลาดไปแล้ว",
+       "desc": "ถ้าพลาดไปแล้ว",
+       "visual": "ภาพใกล้อีเมลแนบเอกสารเทียบสเปกอินเวอร์เตอร์ ส่งถึงลูกค้า (ข้อความเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "ถ้าใช้ของไม่ตรงสัญญาไปแล้ว แจ้งหัวหน้าทันที ส่งเอกสารเทียบสเปก แล้วขอลูกค้าอนุมัติเป็นหนังสือ"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of a monitor: an email with a spec-comparison attachment and photos of the inverters is being addressed to the client (all text blurred); a hand clicks to attach a signed letter. | soft keyboard clicks | n:1+",
+       "time": "1:04–1:11",
+       "no": 11,
+       "fno": 11
+      },
+      {
+       "title": "สัญญาณเตือน",
+       "desc": "สัญญาณเตือน",
+       "visual": "ภาพใกล้จอแล็ปท็อป ไฟล์สัญญาถูกลากเข้าโฟลเดอร์ที่มีไฟล์ PDF อีกหลายร้อยไฟล์ แล้วปิดหน้าต่าง (ข้อความเบลอ)",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สัญญาณเตือน คือเซ็นแล้วเก็บเข้าแฟ้ม ทีมทำงานไม่เคยเห็นสัญญา และคิดว่ากฎหมายดูให้แล้ว"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | ins | Close-up of a laptop screen: a contract PDF file is dragged into an archive folder holding hundreds of other PDF files, then the window is closed and the screen goes back to the desktop (all text blurred). | a soft click, quiet office hum | n:1+",
+       "time": "1:11–1:18",
+       "no": 12,
+       "fno": 12
+      }
+     ]
+    },
+    {
+     "name": "Conclusion: อ่านเอง ก่อนลงมือ",
+     "scenes": [
+      {
+       "title": "เปิดงานด้วยสัญญา",
+       "desc": "เปิดงานด้วยสัญญา",
+       "visual": "พี่ต้นตัดสินใจ ตั้งแท็บเล็ตที่เปิดสัญญาไว้กลางโต๊ะ",
+       "audio": [
+        [
+         "หัวหน้า",
+         "“ต่อไปทุกโครงการ เปิดงานด้วยการอ่านสัญญาด้วยกัน แล้วสรุปว่าใครต้องทำอะไร”"
+        ]
+       ],
+       "screen": [],
+       "fx": "glass | med | Tuesday afternoon, soft daylight in the glass meeting room: [blocking exactly as in the start image: {leg} standing at the left end of the glass meeting-room table with a tablet showing the contract, {n} seated in the middle with her laptop, {s} seated on the right, {h} standing on the right] {h} takes the tablet showing the contract from {leg} and stands it in the middle of the table, speaking with calm, firm determination; {n}, {s} and {leg} look at the tablet and agree. | air-conditioner hum | n:1+",
+       "time": "1:18–1:24",
+       "no": 13,
+       "fno": 13
+      },
+      {
+       "title": "ขออนุมัติเป็นหนังสือ",
+       "desc": "ขออนุมัติเป็นหนังสือ",
+       "visual": "ที่โต๊ะทำงาน เบลกดส่งอีเมล หันไปบอกพี่ต้นที่ยืนข้างโต๊ะ",
+       "audio": [
+        [
+         "น้องวิศวกร",
+         "“หนูส่งเอกสารเทียบสเปก ขอลูกค้าอนุมัติเป็นหนังสือแล้วค่ะ”"
+        ]
+       ],
+       "screen": [],
+       "fx": "office | two | Late afternoon in the open-plan office: {n} at her desk clicks send on an email (screen blurred), then turns to {h} standing beside her desk and tells him; {h} gives a small approving nod. | soft keyboard click, email whoosh | n:1+",
+       "time": "1:24–1:28",
+       "no": 14,
+       "fno": 14
+      },
+      {
+       "title": "รับมอบงาน",
+       "desc": "รับมอบงาน",
+       "visual": "สองสัปดาห์ต่อมา บนหลังคา วิศวกรลูกค้าเซ็นใบรับมอบงาน จับมือพี่ต้น เบลยิ้มโล่ง",
+       "audio": [
+        [
+         "ผู้บรรยาย",
+         "สองสัปดาห์ต่อมา ลูกค้าอนุมัติ งานผ่าน สัญญาไม่ได้จบที่ลายเซ็น อ่านเงื่อนไขของงานเราเอง ก่อนลงมือทุกครั้ง"
+        ]
+       ],
+       "screen": [],
+       "fx": "~the flat rooftop of a food factory covered with long rows of solar panels, a row of wall-mounted grey inverters beside a stair door, bright sky | wide | Two weeks later, bright morning: {cli} signs a handover sheet on his clipboard and shakes hands with {h}; {n} beside them smiles, relieved. Everyone keeps their mouths closed. The camera drifts very slowly. | wind on the rooftop, distant factory hum | n:1+",
+       "time": "1:28–1:37",
+       "no": 15,
+       "fno": 15
+      }
+     ]
+    }
+   ]
+  },
+  "ref": {
+   "case": "นักวิจัย Microsoft แชร์ลิงก์ที่เปิดสิทธิ์เกินจำเป็น ข้อมูล 38 TB (2566)",
+   "use": "ตั้งใจแชร์ชุดข้อมูลเดียว แต่ลิงก์เปิดสิทธิ์ทั้งที่เก็บข้อมูล รวมสำรองข้อมูลเครื่องพนักงาน รหัสผ่าน และข้อความภายในกว่า 30,000 ข้อความ ตรงกับการแชร์ทั้งโฟลเดอร์ให้ที่ปรึกษา",
+   "sources": [
+    [
+     "ThreatDown: Microsoft AI researchers accidentally exposed terabytes of sensitive data",
+     "https://www.threatdown.com/?p=3159"
+    ]
+   ]
+  },
+  "summary": "ส่งข้อมูลตามระดับชั้น เท่าที่ผู้รับจำเป็นต้องใช้ และได้รับอนุมัติจาก Data Owner",
+  "pov": "เมื่ออินเวอร์เตอร์ดีเท่ากัน ถูกกว่า แต่ไม่ตรงกับสัญญา",
+  "script": "[0:00–0:37 | Opening: ส่งงานไม่ผ่าน]\nผู้บรรยาย: วันส่งมอบงานโซลาร์บนหลังคาโรงงานลูกค้า แผงครบ ไฟเดิน เหลือแค่ลายเซ็นรับงาน\nวิศวกรลูกค้า: “อินเวอร์เตอร์ยี่ห้อนี้ไม่ตรงกับสัญญานะครับ ยังรับมอบงานไม่ได้”\nน้องวิศวกร: “แต่สเปกเท่ากันทุกอย่าง ถูกกว่าแปดแสน ของมาเร็วกว่าด้วยค่ะ”\nผู้บรรยาย: ฟาร์มกังหันลมกลางทะเลที่อังกฤษ ผู้รับเหมาออกแบบฐานตามมาตรฐานสากลทุกข้อ แต่สร้างเสร็จไม่นาน ฐานก็เริ่มทรุด\nผู้บรรยาย: มาตรฐานนั้นคำนวณพลาด แต่แนบท้ายสัญญาเขียนว่าฐานต้องอยู่ได้ยี่สิบปี ศาลจึงให้ผู้รับเหมาจ่ายราวพันล้านบาท\nผู้บรรยาย: ของดีเท่ากัน แถมประหยัดให้บริษัท แล้วผิดตรงไหน?\n\n[0:37–1:18 | Body: คำตอบอยู่ในสัญญา]\nพี่กฎหมาย: “เอกสารแนบท้ายระบุยี่ห้อที่ลูกค้ายอมรับ จะเปลี่ยน ต้องได้อนุมัติเป็นหนังสือก่อนค่ะ”\nน้องวิศวกร: “หนูไม่เคยเห็นสัญญาเลยค่ะ เห็นแต่ใบเสนอราคา”\nพี่เซลส์: “พี่ก็นึกว่าทีมโครงการรู้แล้ว”\nหัวหน้า: “ฝ่ายกฎหมายดูสัญญาแล้วไม่ใช่เหรอ”\nพี่กฎหมาย: “ดูค่ะ แต่คนสั่งของกับคนติดตั้ง ต้องรู้ว่าใช้ยี่ห้อไหน”\nพี่กฎหมาย: “หนึ่ง ขอสัญญามาอ่านส่วนที่เป็นงานเรา สอง จดเงื่อนไขที่ต้องทำ สาม สงสัยข้อไหน ถามก่อนลงมือค่ะ”\nผู้บรรยาย: ถ้าใช้ของไม่ตรงสัญญาไปแล้ว แจ้งหัวหน้าทันที ส่งเอกสารเทียบสเปก แล้วขอลูกค้าอนุมัติเป็นหนังสือ\nผู้บรรยาย: สัญญาณเตือน คือเซ็นแล้วเก็บเข้าแฟ้ม ทีมทำงานไม่เคยเห็นสัญญา และคิดว่ากฎหมายดูให้แล้ว\n\n[1:18–1:37 | Conclusion: อ่านเอง ก่อนลงมือ]\nหัวหน้า: “ต่อไปทุกโครงการ เปิดงานด้วยการอ่านสัญญาด้วยกัน แล้วสรุปว่าใครต้องทำอะไร”\nน้องวิศวกร: “หนูส่งเอกสารเทียบสเปก ขอลูกค้าอนุมัติเป็นหนังสือแล้วค่ะ”\nผู้บรรยาย: สองสัปดาห์ต่อมา ลูกค้าอนุมัติ งานผ่าน สัญญาไม่ได้จบที่ลายเซ็น อ่านเงื่อนไขของงานเราเอง ก่อนลงมือทุกครั้ง"
+ }
+}

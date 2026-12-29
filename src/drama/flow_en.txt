@@ -1095,3 +1095,59 @@ x sup6 = the supplier's sales rep: Thai man, about 40, gelled spiky hair, dark-r
 10 | site | two | {p} politely hands the invitation back to {sup6}.
 11 | sitebox | two | {p} shows {n} the result on his tablet (blurred); they both smile.
 12 | site | wide | At dusk, {n} and {p} walk the site together // [trk@office] The camera glides past every desk on the 12th floor, each with a question note stuck to it, and ends on {h}'s white mug // [ins] {p} writes everything down in his pocket notebook. | g: แก้วหัวหน้าสลักใหม่ "งานต้องเดิน...อย่างถูกต้อง"
+
+# ---- y2570 ----
+## 2027-01-06
+## 2027-01-20
+x it2 [พี่ IT] = the IT support officer: Thai man, about 29, hair tied in a small bun at the back, round black glasses, black zip jacket over a grey T-shirt, plain black lanyard
+## 2027-02-03
+x sup [ซัพพลายเออร์] = the supplier: Thai-Chinese man, about 50, neat side-parted hair, red polo shirt with a small gold pin, cheerful
+## 2027-02-17
+x wife [ภรรยา] = his wife: Thai woman, about 45, shoulder-length wavy hair, cream cardigan, reading glasses on her head
+## 2027-03-03
+x cand [ผู้สมัคร] = the job candidate: Thai woman, about 34, visibly pregnant, neat low ponytail, navy maternity dress with a cream blazer, confident and calm
+## 2027-03-17
+x cust2 [ลูกค้าใหม่] = the new customer: Thai man, about 42, cropped hair, black polo shirt, thick wrist chain, leather clutch bag under his arm, impatient
+## 2027-03-31
+x ctr [ผู้รับเหมา] = the contractor foreman: Thai man, about 48, deeply tanned, white hard hat, faded orange work shirt, tool belt
+## 2027-04-14
+## 2027-04-28
+x cp1 [คู่แข่งรายแรก] = the first competitor: Thai man, about 52, grey crew cut, navy suit, association name badge, loud laugh
+x cp2 [คู่แข่งรายที่สอง] = the second competitor: Thai woman, about 45, sleek bob haircut, burgundy blazer, association name badge
+## 2027-05-12
+## 2027-05-26
+## 2027-06-09
+x scrap [ร้านรับซื้อของเก่า] = the scrap dealer: Thai man, about 50, sun-faded cap, sleeveless shirt, rolled-up trousers, drives an old pickup
+## 2027-06-23
+x cli [ลูกค้า] = the client: Thai man, about 55, round glasses, white polo shirt with a factory logo (fictional, blurred), friendly
+x frd [เพื่อนผู้รับเหมา] = the contractor friend: Thai man, about 40, short spiky hair, black polo shirt with a small company logo (fictional, blurred), confident smile
+## 2027-07-07
+x cons [ที่ปรึกษา] = the consultant: Thai man, about 58, slicked-back grey hair, batik shirt, heavy gold ring, speaks in a low confident voice
+## 2027-07-21
+## 2027-08-04
+x sub [ผู้รับเหมาช่วง] = the subcontractor boss: Thai man, about 50, pot belly, checked short-sleeve shirt, thick gold necklace, clipboard under his arm
+x wk = a migrant worker: Southeast Asian man, about 28, thin, faded long-sleeve work shirt, cloth hat, tired eyes
+## 2027-08-18
+x agt [ตัวแทนขาย] = the overseas sales agent: Southeast Asian man, about 45, thin moustache, pale blue shirt with rolled sleeves, speaks politely and quickly
+## 2027-09-01
+## 2027-09-15
+x fake [เสียงปลายสาย] = the caller: never seen, heard only as a calm, authoritative Thai man's voice from a phone speaker
+## 2027-09-29
+x cp [คู่แข่ง] = the competitor: Thai man, about 50, thick black-rimmed glasses, grey suit without a tie, smooth talker
+## 2027-10-13
+## 2027-10-27
+## 2027-11-10
+## 2027-11-24
+## 2027-12-08
+## 2027-12-22
+x sup2 [ซัพพลายเออร์] = the supplier sales director: Thai man, about 48, tall, slick hair, tailored navy blazer, expensive watch, big smile
+x cm [กรรมการชุมชน] = the community committee member: Thai man, about 65, white hair, plain white shirt, cloth shoulder bag, gentle manner
+## 2028-04-12
+## 2028-08-16
+x old [เพื่อนเก่า] = the old friend: Thai man, about 36, neat undercut, mint-green shirt with rolled sleeves, smart watch, easy smile
+## 2029-04-11
+x rep [ตัวแทนพาร์ตเนอร์] = the partner's representative: foreign-educated Asian man, about 38, sharp grey suit, no tie, slim briefcase, polished smile
+## 2029-08-15
+## 2030-04-10
+x cu3 [ลูกค้า] = the small-business customer: Thai man, about 45, baseball cap, short-sleeve checked shirt, phone always in hand, talks fast
+## 2030-08-14
